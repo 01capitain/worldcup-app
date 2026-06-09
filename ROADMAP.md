@@ -86,7 +86,7 @@ The richest payoff for the country data we already have.
 - **Quiz** (from `quiz.json`): "Quiz starten" → MC flow, **all correct, unlimited retries**, instant feedback; passing sets `quizPassed`.
 - Checklist → Completed = read facts (explored) **+** found on map **+** quiz passed.
 
-### Milestone B — World Map (stylised collection album) ✅
+### Milestone B — World Map (real flat map + pins) ✅
 - **Continent-grouped sticker grid** (not a precise geo map). Each country sticker colored by state: Unknown→grey, Discovered→blue, Explored→green, Completed→gold.
 - **"Find this country" challenge**: prompt "Wo liegt X?" → Emma picks the right sticker from that continent → sets `foundOnMap`. Doubles as match mission "Land auf der Karte finden".
 - Global progress summary (counts + badges).
@@ -125,7 +125,7 @@ Keep the "no live scores" rule, but stop hand-editing finished results once the 
 
 | # | Topic | Decision |
 |---|-------|----------|
-| 1 | World map style | **Stylised collection album** by continent (sticker grid), not a precise geo map. "Find this country" = pick the right sticker from its continent. |
+| 1 | World map style | **Revised:** real **flat world map** (react-native-svg + d3-geo), countries filled by state, **flag pins** (discovered) / **❓ pins** (undiscovered), scrollable, view-only. "Find the country" mini-game moved into the passport. (Superseded the briefly-built sticker album, which wasn't the intent.) |
 | 2 | Persistence | **AsyncStorage** — single local progress blob. |
 | 3 | Discovery states | **Discovered** = open a match with the team · **Explored** = open passport page · **Completed** = Explored + found-on-map + quiz passed. States are monotonic. |
 | 4 | Mission triggers | Refine **each mission type individually** as introduced. Find-country → map challenge; capital → quiz. Goalkeeper/shirt-numbers later with Watching Mode. |
