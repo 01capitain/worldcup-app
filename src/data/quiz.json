@@ -1,0 +1,252 @@
+{
+  "_README": "Multiple-Choice-Fragen je Team-Kürzel. Alle Fragen sind auf Deutsch und für Kinder gedacht. correctAnswer muss exakt einer der choices-Werte sein.",
+  "quizzes": {
+    "MEX": [
+      { "question": "Wie heißt die Hauptstadt von Mexiko?", "choices": ["Mexiko-Stadt", "Ottawa", "Madrid", "Doha"], "correctAnswer": "Mexiko-Stadt" },
+      { "question": "Welche Sprache spricht man in Mexiko besonders viel?", "choices": ["Spanisch", "Japanisch", "Deutsch", "Norwegisch"], "correctAnswer": "Spanisch" },
+      { "question": "Warum spielen 2026 auch viele andere Teams in Mexiko?", "choices": ["Mexiko ist Gastgeber", "Mexiko ist eine Stadt", "Alle Teams wohnen dort", "Dort gibt es keinen Fußball"], "correctAnswer": "Mexiko ist Gastgeber" }
+    ],
+    "KOR": [
+      { "question": "Wie heißt die Hauptstadt von Südkorea?", "choices": ["Seoul", "Tokio", "Peking", "Bangkok"], "correctAnswer": "Seoul" },
+      { "question": "Wer ist ein sehr bekannter Spieler aus Südkorea?", "choices": ["Son Heung-min", "Toni Kroos", "Pelé", "Luka Modrić"], "correctAnswer": "Son Heung-min" },
+      { "question": "Wie weit kam Südkorea bei der WM 2002?", "choices": ["Bis ins Halbfinale", "Nur zum ersten Spiel", "Es wurde Weltmeister", "Es spielte nicht mit"], "correctAnswer": "Bis ins Halbfinale" }
+    ],
+    "RSA": [
+      { "question": "Was ist besonders an Südafrikas Hauptstädten?", "choices": ["Es hat drei Hauptstädte", "Es hat keine Hauptstadt", "Alle Städte heißen gleich", "Die Hauptstadt liegt in Europa"], "correctAnswer": "Es hat drei Hauptstädte" },
+      { "question": "Wie heißt Südafrikas Nationalteam?", "choices": ["Bafana Bafana", "Oranje", "La Roja", "Black Stars"], "correctAnswer": "Bafana Bafana" },
+      { "question": "Was war 2010 besonders an Südafrika?", "choices": ["Es richtete die WM aus", "Es spielte für Europa", "Es hatte keine Fans", "Es erfand den Ball"], "correctAnswer": "Es richtete die WM aus" }
+    ],
+    "CZE": [
+      { "question": "Wie heißt die Hauptstadt von Tschechien?", "choices": ["Prag", "Wien", "Bern", "Zagreb"], "correctAnswer": "Prag" },
+      { "question": "Welche Währung nutzt Tschechien?", "choices": ["Tschechische Krone", "Euro", "Yen", "Rand"], "correctAnswer": "Tschechische Krone" },
+      { "question": "Mit welchem Land war Tschechien früher in einem gemeinsamen Staat?", "choices": ["Slowakei", "Kanada", "Japan", "Marokko"], "correctAnswer": "Slowakei" }
+    ],
+    "CAN": [
+      { "question": "Welche zwei Sprachen sind in Kanada Amtssprachen?", "choices": ["Englisch und Französisch", "Deutsch und Spanisch", "Arabisch und Persisch", "Japanisch und Koreanisch"], "correctAnswer": "Englisch und Französisch" },
+      { "question": "Was sieht man auf Kanadas Flagge?", "choices": ["Ein Ahornblatt", "Eine Pyramide", "Einen Stern", "Eine Krone"], "correctAnswer": "Ein Ahornblatt" },
+      { "question": "Warum spielen 2026 WM-Spiele in Kanada?", "choices": ["Kanada ist Gastgeber", "Kanada ist eine Wüste", "Alle Teams kommen aus Kanada", "Kanada liegt in Europa"], "correctAnswer": "Kanada ist Gastgeber" }
+    ],
+    "SUI": [
+      { "question": "Wie heißt die Hauptstadt der Schweiz?", "choices": ["Bern", "Zürich", "Genf", "Basel"], "correctAnswer": "Bern" },
+      { "question": "Was gibt es in der Schweiz besonders viel?", "choices": ["Hohe Alpenberge", "Dschungel", "Pyramiden", "Vulkane im Meer"], "correctAnswer": "Hohe Alpenberge" },
+      { "question": "Wie heißt die Schweizer Nationalmannschaft oft kurz?", "choices": ["Nati", "Seleção", "El Tri", "Three Lions"], "correctAnswer": "Nati" }
+    ],
+    "QAT": [
+      { "question": "Wie heißt die Hauptstadt von Katar?", "choices": ["Doha", "Riad", "Bagdad", "Amman"], "correctAnswer": "Doha" },
+      { "question": "Auf welchem Kontinent liegt Katar?", "choices": ["Asien", "Europa", "Südamerika", "Ozeanien"], "correctAnswer": "Asien" },
+      { "question": "Was war Katar bei der WM 2022?", "choices": ["Gastgeber", "Schiedsrichter", "Weltmeister", "Nicht eingeladen"], "correctAnswer": "Gastgeber" }
+    ],
+    "BIH": [
+      { "question": "Wie heißt die Hauptstadt von Bosnien und Herzegowina?", "choices": ["Sarajevo", "Zagreb", "Belgrad", "Ljubljana"], "correctAnswer": "Sarajevo" },
+      { "question": "Was bedeutet der Spitzname Zmajevi ungefähr?", "choices": ["Drachen", "Adler", "Löwen", "Sterne"], "correctAnswer": "Drachen" },
+      { "question": "Welche Sportveranstaltung war 1984 in Sarajevo?", "choices": ["Olympische Winterspiele", "Sommer-WM", "Tennis-WM", "Formel-1-Finale"], "correctAnswer": "Olympische Winterspiele" }
+    ],
+    "BRA": [
+      { "question": "Welche Sprache spricht man in Brasilien?", "choices": ["Portugiesisch", "Spanisch", "Französisch", "Deutsch"], "correctAnswer": "Portugiesisch" },
+      { "question": "Wie oft wurde Brasilien schon Weltmeister?", "choices": ["5-mal", "1-mal", "2-mal", "Noch nie"], "correctAnswer": "5-mal" },
+      { "question": "Was ist besonders an Brasilien bei Männer-WMs?", "choices": ["Es war bei jeder WM dabei", "Es spielt immer zu Hause", "Es hat keine Fans", "Es spielt mit zwei Bällen"], "correctAnswer": "Es war bei jeder WM dabei" }
+    ],
+    "MAR": [
+      { "question": "Wie heißt die Hauptstadt von Marokko?", "choices": ["Rabat", "Kairo", "Dakar", "Tunis"], "correctAnswer": "Rabat" },
+      { "question": "Wie heißt Marokkos Team-Spitzname?", "choices": ["Atlas-Löwen", "Black Stars", "Oranje", "Socceroos"], "correctAnswer": "Atlas-Löwen" },
+      { "question": "Was schaffte Marokko 2022 als erstes afrikanisches Team?", "choices": ["Ein WM-Halbfinale", "Eine WM in Europa", "Ein Spiel auf dem Mond", "Alle Spiele ohne Ball"], "correctAnswer": "Ein WM-Halbfinale" }
+    ],
+    "SCO": [
+      { "question": "Schottland ist Teil von welchem Staat?", "choices": ["Vereinigtes Königreich", "Deutschland", "Kanada", "Brasilien"], "correctAnswer": "Vereinigtes Königreich" },
+      { "question": "Warum kann Schottland ein eigenes Fußballteam haben?", "choices": ["Es hat einen eigenen Fußballverband", "Es ist eine Stadt", "Es spielt nur Rugby", "Es gehört zu Südamerika"], "correctAnswer": "Es hat einen eigenen Fußballverband" },
+      { "question": "Wie heißt die Hauptstadt von Schottland?", "choices": ["Edinburgh", "London", "Cardiff", "Dublin"], "correctAnswer": "Edinburgh" }
+    ],
+    "HAI": [
+      { "question": "Wie heißt Haitis Hauptstadt?", "choices": ["Port-au-Prince", "Santo Domingo", "Havanna", "Praia"], "correctAnswer": "Port-au-Prince" },
+      { "question": "Mit welchem Land teilt Haiti eine Insel?", "choices": ["Dominikanische Republik", "Kanada", "Portugal", "Japan"], "correctAnswer": "Dominikanische Republik" },
+      { "question": "Wer schoss 1974 Haitis erstes WM-Tor?", "choices": ["Emmanuel Sanon", "Lionel Messi", "Pelé", "Harry Kane"], "correctAnswer": "Emmanuel Sanon" }
+    ],
+    "USA": [
+      { "question": "Wie heißt die Hauptstadt der USA?", "choices": ["Washington, D.C.", "New York", "Los Angeles", "Chicago"], "correctAnswer": "Washington, D.C." },
+      { "question": "Was sind die 50 Bundesstaaten der USA?", "choices": ["Teile eines Landes", "50 eigene WM-Teams", "Städte in Kanada", "Fußballstadien"], "correctAnswer": "Teile eines Landes" },
+      { "question": "Mit wem sind die USA 2026 Gastgeber?", "choices": ["Kanada und Mexiko", "Brasilien und Argentinien", "Japan und Korea", "Frankreich und Spanien"], "correctAnswer": "Kanada und Mexiko" }
+    ],
+    "AUS": [
+      { "question": "Wie heißt Australiens Hauptstadt?", "choices": ["Canberra", "Sydney", "Melbourne", "Perth"], "correctAnswer": "Canberra" },
+      { "question": "Was ist an Australien geografisch besonders?", "choices": ["Es ist Land und Kontinent", "Es liegt in Europa", "Es hat keine Küste", "Es ist eine Stadt"], "correctAnswer": "Es ist Land und Kontinent" },
+      { "question": "Wie heißt Australiens Team-Spitzname?", "choices": ["Socceroos", "Oranje", "La Tri", "Die Elefanten"], "correctAnswer": "Socceroos" }
+    ],
+    "PAR": [
+      { "question": "Wie heißt Paraguays Hauptstadt?", "choices": ["Asunción", "Montevideo", "Lima", "Quito"], "correctAnswer": "Asunción" },
+      { "question": "Welche zwei Sprachen sind in Paraguay wichtig?", "choices": ["Spanisch und Guaraní", "Deutsch und Englisch", "Arabisch und Französisch", "Japanisch und Koreanisch"], "correctAnswer": "Spanisch und Guaraní" },
+      { "question": "Was hat Paraguay nicht?", "choices": ["Meeresstrand", "Nachbarländer", "Fußballteam", "Hauptstadt"], "correctAnswer": "Meeresstrand" }
+    ],
+    "TUR": [
+      { "question": "Wie heißt die Hauptstadt der Türkei?", "choices": ["Ankara", "Istanbul", "Izmir", "Doha"], "correctAnswer": "Ankara" },
+      { "question": "Auf welchen Kontinenten liegt die Türkei?", "choices": ["Europa und Asien", "Afrika und Südamerika", "Nordamerika und Ozeanien", "Nur Antarktis"], "correctAnswer": "Europa und Asien" },
+      { "question": "Welchen Platz erreichte die Türkei bei der WM 2002?", "choices": ["3. Platz", "Weltmeister", "Vizeweltmeister", "Sie spielte nicht mit"], "correctAnswer": "3. Platz" }
+    ],
+    "GER": [
+      { "question": "Wie heißt die Hauptstadt von Deutschland?", "choices": ["Berlin", "München", "Hamburg", "Köln"], "correctAnswer": "Berlin" },
+      { "question": "Was ist Berlin?", "choices": ["Eine Stadt und die Hauptstadt", "Ein eigenes WM-Team", "Ein Nachbarland", "Ein Kontinent"], "correctAnswer": "Eine Stadt und die Hauptstadt" },
+      { "question": "Was sind die 16 Bundesländer?", "choices": ["Teile Deutschlands", "16 eigene Länder bei der WM", "Fußballvereine", "Stadien in den USA"], "correctAnswer": "Teile Deutschlands" },
+      { "question": "Welche Sprache spricht man in Deutschland?", "choices": ["Deutsch", "Spanisch", "Japanisch", "Arabisch"], "correctAnswer": "Deutsch" },
+      { "question": "Welche Währung nutzt Deutschland?", "choices": ["Euro", "Dollar", "Yen", "Pfund"], "correctAnswer": "Euro" },
+      { "question": "Wie oft wurde Deutschland Männer-Weltmeister?", "choices": ["4-mal", "1-mal", "2-mal", "Noch nie"], "correctAnswer": "4-mal" },
+      { "question": "In welchen Jahren wurde Deutschland Weltmeister?", "choices": ["1954, 1974, 1990 und 2014", "1966, 1998, 2010 und 2022", "1930, 1950, 1970 und 2002", "1982, 1986, 1994 und 2018"], "correctAnswer": "1954, 1974, 1990 und 2014" },
+      { "question": "Wer schoss 2014 im WM-Finale das Siegtor für Deutschland?", "choices": ["Mario Götze", "Toni Kroos", "Manuel Neuer", "Thomas Müller"], "correctAnswer": "Mario Götze" },
+      { "question": "Welches Land ist ein Nachbar von Deutschland?", "choices": ["Polen", "Brasilien", "Japan", "Kanada"], "correctAnswer": "Polen" },
+      { "question": "Warum spielt Deutschland 2026 in Nordamerika und nicht nur zu Hause?", "choices": ["Weil die WM in Gastgeberländern ausgetragen wird", "Weil Berlin kein Stadion hat", "Weil Deutschland kein Land ist", "Weil nur Auswärtsspiele zählen"], "correctAnswer": "Weil die WM in Gastgeberländern ausgetragen wird" }
+    ],
+    "ECU": [
+      { "question": "Wie heißt die Hauptstadt von Ecuador?", "choices": ["Quito", "Bogotá", "Lima", "Santiago"], "correctAnswer": "Quito" },
+      { "question": "Warum heißt Ecuador so?", "choices": ["Der Äquator läuft durch das Land", "Es liegt in Europa", "Es hat keine Berge", "Es ist eine Stadt"], "correctAnswer": "Der Äquator läuft durch das Land" },
+      { "question": "Was gehört zu Ecuador?", "choices": ["Galápagos-Inseln", "Azoren", "Kanaren", "Hawaii"], "correctAnswer": "Galápagos-Inseln" }
+    ],
+    "CIV": [
+      { "question": "Wie heißt die Hauptstadt der Elfenbeinküste?", "choices": ["Yamoussoukro", "Accra", "Dakar", "Rabat"], "correctAnswer": "Yamoussoukro" },
+      { "question": "Wie heißt der Team-Spitzname der Elfenbeinküste?", "choices": ["Die Elefanten", "Die Pharaonen", "Die Adler", "Oranje"], "correctAnswer": "Die Elefanten" },
+      { "question": "Wofür ist die Elfenbeinküste besonders bekannt?", "choices": ["Kakao", "Polarlichter", "Fjorde", "Sushi"], "correctAnswer": "Kakao" }
+    ],
+    "CUW": [
+      { "question": "Wie heißt die Hauptstadt von Curaçao?", "choices": ["Willemstad", "Amsterdam", "Havanna", "Tunis"], "correctAnswer": "Willemstad" },
+      { "question": "Was ist Curaçao?", "choices": ["Eine Karibikinsel", "Ein Bergland in Europa", "Eine Wüste in Asien", "Ein Bundesland von Deutschland"], "correctAnswer": "Eine Karibikinsel" },
+      { "question": "Was zeigt Curaçao im Fußball besonders gut?", "choices": ["Auch kleine Orte können ein eigenes Team haben", "Nur große Länder dürfen spielen", "Inseln spielen nie Fußball", "Alle Teams müssen aus Europa sein"], "correctAnswer": "Auch kleine Orte können ein eigenes Team haben" }
+    ],
+    "NED": [
+      { "question": "Wie heißt die Hauptstadt der Niederlande?", "choices": ["Amsterdam", "Rotterdam", "Brüssel", "Bern"], "correctAnswer": "Amsterdam" },
+      { "question": "Welche Farbe tragen viele niederländische Fans?", "choices": ["Orange", "Lila", "Schwarz", "Rosa"], "correctAnswer": "Orange" },
+      { "question": "Was ist an Teilen der Niederlande besonders?", "choices": ["Sie liegen sehr niedrig", "Sie liegen im Regenwald", "Sie haben keine Fahrräder", "Sie sind in Afrika"], "correctAnswer": "Sie liegen sehr niedrig" }
+    ],
+    "JPN": [
+      { "question": "Wie heißt Japans Hauptstadt?", "choices": ["Tokio", "Seoul", "Peking", "Hanoi"], "correctAnswer": "Tokio" },
+      { "question": "Aus was besteht Japan?", "choices": ["Vielen Inseln", "Nur Wüste", "Einem einzigen Berg", "50 Bundesstaaten"], "correctAnswer": "Vielen Inseln" },
+      { "question": "Wie heißt Japans Team-Spitzname?", "choices": ["Samurai Blue", "La Roja", "Black Stars", "El Tri"], "correctAnswer": "Samurai Blue" }
+    ],
+    "TUN": [
+      { "question": "Wie heißt Tunesiens Hauptstadt?", "choices": ["Tunis", "Kairo", "Algier", "Dakar"], "correctAnswer": "Tunis" },
+      { "question": "Wie heißt Tunesiens Team-Spitzname?", "choices": ["Adler von Karthago", "Atlas-Löwen", "Wüstenfüchse", "Three Lions"], "correctAnswer": "Adler von Karthago" },
+      { "question": "Wo liegt Tunesien?", "choices": ["Am Mittelmeer in Afrika", "In Ozeanien", "In Südamerika", "In Nordeuropa"], "correctAnswer": "Am Mittelmeer in Afrika" }
+    ],
+    "SWE": [
+      { "question": "Wie heißt Schwedens Hauptstadt?", "choices": ["Stockholm", "Oslo", "Helsinki", "Kopenhagen"], "correctAnswer": "Stockholm" },
+      { "question": "Was bedeutet Blågult?", "choices": ["Blau-Gelb", "Rot-Weiß", "Grün-Gold", "Schwarz-Rot"], "correctAnswer": "Blau-Gelb" },
+      { "question": "Wer ist ein bekannter schwedischer Fußballer?", "choices": ["Zlatan Ibrahimović", "Son Heung-min", "Mohamed Salah", "Pelé"], "correctAnswer": "Zlatan Ibrahimović" }
+    ],
+    "BEL": [
+      { "question": "Wie heißt Belgiens Hauptstadt?", "choices": ["Brüssel", "Amsterdam", "Paris", "Luxemburg"], "correctAnswer": "Brüssel" },
+      { "question": "Wie heißt Belgiens Team-Spitzname?", "choices": ["Rote Teufel", "Les Bleus", "Oranje", "Socceroos"], "correctAnswer": "Rote Teufel" },
+      { "question": "Welche Leckerei passt gut zu Belgien?", "choices": ["Waffeln", "Sushi", "Tacos", "Kimchi"], "correctAnswer": "Waffeln" }
+    ],
+    "IRN": [
+      { "question": "Wie heißt Irans Hauptstadt?", "choices": ["Teheran", "Bagdad", "Riad", "Doha"], "correctAnswer": "Teheran" },
+      { "question": "Welche Sprache spricht man im Iran?", "choices": ["Persisch", "Spanisch", "Deutsch", "Schwedisch"], "correctAnswer": "Persisch" },
+      { "question": "Wie heißt Irans Team oft?", "choices": ["Team Melli", "La Tri", "El Tri", "Nati"], "correctAnswer": "Team Melli" }
+    ],
+    "EGY": [
+      { "question": "Wie heißt Ägyptens Hauptstadt?", "choices": ["Kairo", "Tunis", "Rabat", "Accra"], "correctAnswer": "Kairo" },
+      { "question": "Welche berühmten Bauwerke stehen in Ägypten?", "choices": ["Pyramiden", "Eiffelturm", "Big Ben", "Oper von Sydney"], "correctAnswer": "Pyramiden" },
+      { "question": "Wie heißt Ägyptens Team-Spitzname?", "choices": ["Die Pharaonen", "Die Elefanten", "Oranje", "Grüne Falken"], "correctAnswer": "Die Pharaonen" }
+    ],
+    "NZL": [
+      { "question": "Wie heißt Neuseelands Hauptstadt?", "choices": ["Wellington", "Auckland", "Sydney", "Canberra"], "correctAnswer": "Wellington" },
+      { "question": "Was ist ein Kiwi in Neuseeland?", "choices": ["Ein Vogel und ein Spitzname", "Ein Stadion", "Eine Währung", "Ein Nachbarland"], "correctAnswer": "Ein Vogel und ein Spitzname" },
+      { "question": "Was war 2010 besonders an Neuseelands WM?", "choices": ["Es schied ungeschlagen aus", "Es wurde Weltmeister", "Es verlor jedes Spiel", "Es spielte ohne Torwart"], "correctAnswer": "Es schied ungeschlagen aus" }
+    ],
+    "ESP": [
+      { "question": "Wie heißt Spaniens Hauptstadt?", "choices": ["Madrid", "Barcelona", "Lissabon", "Paris"], "correctAnswer": "Madrid" },
+      { "question": "Wie heißt Spaniens Team-Spitzname?", "choices": ["La Roja", "La Celeste", "El Tri", "Oranje"], "correctAnswer": "La Roja" },
+      { "question": "Wann wurde Spanien Weltmeister?", "choices": ["2010", "2014", "1998", "1966"], "correctAnswer": "2010" }
+    ],
+    "URU": [
+      { "question": "Wie heißt Uruguays Hauptstadt?", "choices": ["Montevideo", "Buenos Aires", "Asunción", "Santiago"], "correctAnswer": "Montevideo" },
+      { "question": "Was gewann Uruguay 1930?", "choices": ["Die erste Fußball-WM", "Die erste EM", "Die erste Champions League", "Die erste Winter-WM"], "correctAnswer": "Die erste Fußball-WM" },
+      { "question": "Wie heißt Uruguays Team-Spitzname?", "choices": ["La Celeste", "La Roja", "Seleção", "Black Stars"], "correctAnswer": "La Celeste" }
+    ],
+    "KSA": [
+      { "question": "Wie heißt Saudi-Arabiens Hauptstadt?", "choices": ["Riad", "Doha", "Amman", "Bagdad"], "correctAnswer": "Riad" },
+      { "question": "Wie heißt Saudi-Arabiens Team-Spitzname?", "choices": ["Grüne Falken", "Die Pharaonen", "Atlas-Löwen", "All Whites"], "correctAnswer": "Grüne Falken" },
+      { "question": "Wogegen gewann Saudi-Arabien 2022 überraschend?", "choices": ["Argentinien", "Deutschland", "Japan", "Kanada"], "correctAnswer": "Argentinien" }
+    ],
+    "CPV": [
+      { "question": "Wie heißt die Hauptstadt von Kap Verde?", "choices": ["Praia", "Dakar", "Accra", "Tunis"], "correctAnswer": "Praia" },
+      { "question": "Was ist Kap Verde?", "choices": ["Ein Inselstaat", "Ein Binnenland", "Eine Stadt in Spanien", "Ein Bundesland"], "correctAnswer": "Ein Inselstaat" },
+      { "question": "Was ist 2026 für Kap Verde besonders?", "choices": ["Erste WM-Teilnahme", "Fünfter WM-Titel", "Heim-WM in Europa", "Letztes Fußballspiel"], "correctAnswer": "Erste WM-Teilnahme" }
+    ],
+    "FRA": [
+      { "question": "Wie heißt Frankreichs Hauptstadt?", "choices": ["Paris", "Lyon", "Marseille", "Brüssel"], "correctAnswer": "Paris" },
+      { "question": "Welches berühmte Bauwerk steht in Paris?", "choices": ["Eiffelturm", "Pyramiden", "Petra", "Panamakanal"], "correctAnswer": "Eiffelturm" },
+      { "question": "Wie oft wurde Frankreich Weltmeister?", "choices": ["2-mal", "5-mal", "4-mal", "Noch nie"], "correctAnswer": "2-mal" }
+    ],
+    "SEN": [
+      { "question": "Wie heißt Senegals Hauptstadt?", "choices": ["Dakar", "Accra", "Rabat", "Kairo"], "correctAnswer": "Dakar" },
+      { "question": "Wie heißt Senegals Team-Spitzname?", "choices": ["Löwen der Teranga", "Black Stars", "Wüstenfüchse", "Oranje"], "correctAnswer": "Löwen der Teranga" },
+      { "question": "Wen besiegte Senegal 2002 im Eröffnungsspiel?", "choices": ["Frankreich", "Brasilien", "Deutschland", "Japan"], "correctAnswer": "Frankreich" }
+    ],
+    "NOR": [
+      { "question": "Wie heißt Norwegens Hauptstadt?", "choices": ["Oslo", "Stockholm", "Helsinki", "Bern"], "correctAnswer": "Oslo" },
+      { "question": "Was sind Fjorde?", "choices": ["Meeresarme zwischen Bergen", "Wüsten aus Sand", "Fußballschuhe", "Städte in Amerika"], "correctAnswer": "Meeresarme zwischen Bergen" },
+      { "question": "Wer ist ein bekannter norwegischer Stürmer?", "choices": ["Erling Haaland", "Cristiano Ronaldo", "Pelé", "Kevin De Bruyne"], "correctAnswer": "Erling Haaland" }
+    ],
+    "IRQ": [
+      { "question": "Wie heißt Iraks Hauptstadt?", "choices": ["Bagdad", "Teheran", "Riad", "Doha"], "correctAnswer": "Bagdad" },
+      { "question": "Zwischen welchen Flüssen liegt das alte Mesopotamien?", "choices": ["Euphrat und Tigris", "Rhein und Elbe", "Nil und Kongo", "Amazonas und Paraná"], "correctAnswer": "Euphrat und Tigris" },
+      { "question": "Wie heißt Iraks Team-Spitzname?", "choices": ["Löwen von Mesopotamien", "Three Lions", "Atlas-Löwen", "Rote Teufel"], "correctAnswer": "Löwen von Mesopotamien" }
+    ],
+    "ARG": [
+      { "question": "Wie heißt Argentiniens Hauptstadt?", "choices": ["Buenos Aires", "Montevideo", "Santiago", "Lima"], "correctAnswer": "Buenos Aires" },
+      { "question": "Wer führte Argentinien 2022 zum WM-Titel?", "choices": ["Lionel Messi", "Pelé", "Toni Kroos", "Harry Kane"], "correctAnswer": "Lionel Messi" },
+      { "question": "Wie oft wurde Argentinien Weltmeister?", "choices": ["3-mal", "1-mal", "5-mal", "Noch nie"], "correctAnswer": "3-mal" }
+    ],
+    "AUT": [
+      { "question": "Wie heißt Österreichs Hauptstadt?", "choices": ["Wien", "Berlin", "Bern", "Prag"], "correctAnswer": "Wien" },
+      { "question": "Welche Sprache spricht man in Österreich?", "choices": ["Deutsch", "Spanisch", "Französisch", "Japanisch"], "correctAnswer": "Deutsch" },
+      { "question": "Warum treten Österreich und Deutschland getrennt an?", "choices": ["Es sind eigene Länder", "Sie sind dieselbe Stadt", "Sie haben keinen Fußball", "Sie teilen immer ein Team"], "correctAnswer": "Es sind eigene Länder" }
+    ],
+    "ALG": [
+      { "question": "Wie heißt Algeriens Hauptstadt?", "choices": ["Algier", "Tunis", "Rabat", "Kairo"], "correctAnswer": "Algier" },
+      { "question": "Was ist Algerien nach Fläche?", "choices": ["Das größte Land Afrikas", "Das kleinste Land Europas", "Eine Insel", "Eine Stadt"], "correctAnswer": "Das größte Land Afrikas" },
+      { "question": "Wie heißt Algeriens Team-Spitzname?", "choices": ["Wüstenfüchse", "Atlas-Löwen", "Black Stars", "All Whites"], "correctAnswer": "Wüstenfüchse" }
+    ],
+    "JOR": [
+      { "question": "Wie heißt Jordaniens Hauptstadt?", "choices": ["Amman", "Bagdad", "Riad", "Doha"], "correctAnswer": "Amman" },
+      { "question": "Welche berühmte Felsenstadt liegt in Jordanien?", "choices": ["Petra", "Pompeji", "Machu Picchu", "Karthago"], "correctAnswer": "Petra" },
+      { "question": "Was ist 2026 für Jordanien besonders?", "choices": ["Erste WM-Teilnahme", "Vierter WM-Titel", "Heim-WM in Amman", "Es spielt für Europa"], "correctAnswer": "Erste WM-Teilnahme" }
+    ],
+    "POR": [
+      { "question": "Wie heißt Portugals Hauptstadt?", "choices": ["Lissabon", "Madrid", "Paris", "Rom"], "correctAnswer": "Lissabon" },
+      { "question": "Wer ist ein berühmter Spieler aus Portugal?", "choices": ["Cristiano Ronaldo", "Lionel Messi", "Son Heung-min", "Pelé"], "correctAnswer": "Cristiano Ronaldo" },
+      { "question": "An welchem Ozean liegt Portugal?", "choices": ["Atlantik", "Pazifik", "Indischer Ozean", "Arktischer Ozean"], "correctAnswer": "Atlantik" }
+    ],
+    "COL": [
+      { "question": "Wie heißt Kolumbiens Hauptstadt?", "choices": ["Bogotá", "Quito", "Lima", "Caracas"], "correctAnswer": "Bogotá" },
+      { "question": "An welchen zwei Meeren/Ozeanen hat Kolumbien Küsten?", "choices": ["Pazifik und Karibik", "Nordsee und Ostsee", "Mittelmeer und Atlantik", "Kein Meer"], "correctAnswer": "Pazifik und Karibik" },
+      { "question": "Wer schoss 2014 ein berühmtes Volley-Tor?", "choices": ["James Rodríguez", "Toni Kroos", "Harry Kane", "Akram Afif"], "correctAnswer": "James Rodríguez" }
+    ],
+    "UZB": [
+      { "question": "Wie heißt Usbekistans Hauptstadt?", "choices": ["Taschkent", "Astana", "Bischkek", "Teheran"], "correctAnswer": "Taschkent" },
+      { "question": "An welcher alten Handelsroute lag Usbekistan?", "choices": ["Seidenstraße", "Panamakanal", "Route 66", "Rheinweg"], "correctAnswer": "Seidenstraße" },
+      { "question": "Was ist 2026 für Usbekistan besonders?", "choices": ["Erste WM-Teilnahme", "Zehnter WM-Titel", "Heim-WM", "Es spielt ohne Verband"], "correctAnswer": "Erste WM-Teilnahme" }
+    ],
+    "COD": [
+      { "question": "Wie heißt die Hauptstadt der DR Kongo?", "choices": ["Kinshasa", "Brazzaville", "Dakar", "Accra"], "correctAnswer": "Kinshasa" },
+      { "question": "Wie hieß das Land früher bei der WM 1974?", "choices": ["Zaire", "Karthago", "Rhodesien", "Persien"], "correctAnswer": "Zaire" },
+      { "question": "Wie heißt der Team-Spitzname der DR Kongo?", "choices": ["Leoparden", "Elefanten", "Pharaonen", "Socceroos"], "correctAnswer": "Leoparden" }
+    ],
+    "ENG": [
+      { "question": "Wie heißt Englands Hauptstadt?", "choices": ["London", "Edinburgh", "Cardiff", "Belfast"], "correctAnswer": "London" },
+      { "question": "Warum kann England getrennt von Schottland spielen?", "choices": ["Es hat einen eigenen Fußballverband", "Es ist ein Kontinent", "Es liegt in Südamerika", "Es spielt nur zu Hause"], "correctAnswer": "Es hat einen eigenen Fußballverband" },
+      { "question": "Wann wurde England Weltmeister?", "choices": ["1966", "2014", "2022", "1930"], "correctAnswer": "1966" }
+    ],
+    "CRO": [
+      { "question": "Wie heißt Kroatiens Hauptstadt?", "choices": ["Zagreb", "Sarajevo", "Prag", "Wien"], "correctAnswer": "Zagreb" },
+      { "question": "Welches Muster erkennt man auf Kroatiens Trikots oft?", "choices": ["Schachbrettmuster", "Sterne", "Streifen wie ein Zebra", "Punkte"], "correctAnswer": "Schachbrettmuster" },
+      { "question": "Wie weit kam Kroatien 2018?", "choices": ["Bis ins WM-Finale", "Nur in die Gruppenphase", "Es wurde nicht eingeladen", "Es gewann die EM"], "correctAnswer": "Bis ins WM-Finale" }
+    ],
+    "PAN": [
+      { "question": "Wie heißt Panamas Hauptstadt?", "choices": ["Panama-Stadt", "San José", "Bogotá", "Asunción"], "correctAnswer": "Panama-Stadt" },
+      { "question": "Was verbindet der Panamakanal?", "choices": ["Atlantik und Pazifik", "Rhein und Donau", "Nordsee und Ostsee", "Zwei Fußballstadien"], "correctAnswer": "Atlantik und Pazifik" },
+      { "question": "Wann spielte Panama erstmals bei einer WM?", "choices": ["2018", "1930", "1990", "2022"], "correctAnswer": "2018" }
+    ],
+    "GHA": [
+      { "question": "Wie heißt Ghanas Hauptstadt?", "choices": ["Accra", "Dakar", "Kairo", "Kinshasa"], "correctAnswer": "Accra" },
+      { "question": "Wie heißt Ghanas Team-Spitzname?", "choices": ["Black Stars", "All Whites", "La Roja", "Oranje"], "correctAnswer": "Black Stars" },
+      { "question": "Wie weit kam Ghana 2010?", "choices": ["Viertelfinale", "Weltmeister", "Es spielte nicht mit", "Finale"], "correctAnswer": "Viertelfinale" }
+    ]
+  }
+}

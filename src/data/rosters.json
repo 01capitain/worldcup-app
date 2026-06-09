@@ -1,0 +1,6429 @@
+{
+  "_README": "Aktuelle WM-2026-Kader je Team-Kürzel. jerseyNumber ist die Rückennummer; primaryPosition ist die Hauptposition aus der veröffentlichten Kaderliste.",
+  "_source": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
+  "_sourceNote": "Wikipedia-Seite mit Kaderlisten nach offiziellen FIFA-Listen; Stand beim Abruf: 2026-06-09.",
+  "rosters": {
+    "MEX": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Raúl Rangel",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Jorge Sánchez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "César Montes",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Edson Álvarez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Johan Vásquez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Érik Lira",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Luis Romo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Álvaro Fidalgo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Raúl Jiménez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Alexis Vega",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Santiago Giménez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Carlos Acevedo",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Guillermo Ochoa",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Armando González",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Israel Reyes",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Julián Quiñones",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Orbelín Pineda",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Obed Vargas",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Gilberto Mora",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Mateo Chávez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "César Huerta",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Guillermo Martínez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Jesús Gallardo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Luis Chávez",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Roberto Alvarado",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Brian Gutiérrez",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "KOR": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Kim Seung-gyu",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Lee Han-beom",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Lee Gi-hyuk",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Kim Min-jae",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Kim Tae-hyeon",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Hwang In-beom",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Son Heung-min",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Paik Seung-ho",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Cho Gue-sung",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Lee Jae-sung",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Hwang Hee-chan",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Song Bum-keun",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Lee Tae-seok",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Cho Wi-je",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Kim Moon-hwan",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Park Jin-seob",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Bae Jun-ho",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Oh Hyeon-gyu",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Lee Kang-in",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Yang Hyun-jun",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Jo Hyeon-woo",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Seol Young-woo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Jens Castrop",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Kim Jin-gyu",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Eom Ji-sung",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Lee Dong-gyeong",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "RSA": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Ronwen Williams",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Thabang Matuludi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Khulumani Ndamane",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Teboho Mokoena",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Thalente Mbatha",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Aubrey Modiba",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Oswin Appollis",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Tshepang Moremi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Lyle Foster",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Relebohile Mofokeng",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Themba Zwane",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Thapelo Maseko",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Sphephelo Sithole",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Mbekezeli Mbokazi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Iqraam Rayners",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Sipho Chaine",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Evidence Makgopa",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Samukele Kabini",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Nkosinathi Sibisi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Khuliso Mudau",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Ime Okon",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Ricardo Goss",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Jayden Adams",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Olwethu Makhanya",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Kamogelo Sebelebele",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Bradley Cross",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "CZE": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Matěj Kovář",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "David Zima",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Tomáš Holeš",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Robin Hranáč",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Vladimír Coufal",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Štěpán Chaloupek",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Ladislav Krejčí",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Vladimír Darida",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Adam Hložek",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Patrik Schick",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Jan Kuchta",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Lukáš Červ",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Mojmír Chytil",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "David Jurásek",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Pavel Šulc",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Jindřich Staněk",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Lukáš Provod",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Michal Sadílek",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Tomáš Chorý",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Jaroslav Zelený",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "David Douděra",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Tomáš Souček",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Lukáš Horníček",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Alexandr Sojka",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Hugo Sochůrek",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Denis Višinský",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "CAN": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Dayne St. Clair",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Alistair Johnston",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Alfie Jones",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Luc de Fougerolles",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Joel Waterman",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Mathieu Choinière",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Stephen Eustáquio",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Ismaël Koné",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Cyle Larin",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Jonathan David",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Liam Millar",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Tani Oluwaseyi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Derek Cornelius",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Jacob Shaffelburg",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Moïse Bombito",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Maxime Crépeau",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Tajon Buchanan",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Owen Goodman",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Alphonso Davies",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Ali Ahmed",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Jonathan Osorio",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Richie Laryea",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Niko Sigur",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Promise David",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Nathan Saliba",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Jayden Nelson",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "SUI": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Gregor Kobel",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Miro Muheim",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Silvan Widmer",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Nico Elvedi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Manuel Akanji",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Denis Zakaria",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Breel Embolo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Remo Freuler",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Johan Manzambi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Granit Xhaka",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Dan Ndoye",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Yvon Mvogo",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Ricardo Rodriguez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Ardon Jashari",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Djibril Sow",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Christian Fassnacht",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Rubén Vargas",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Eray Cömert",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Noah Okafor",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Michel Aebischer",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Marvin Keller",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Fabian Rieder",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Zeki Amdouni",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Aurèle Amenda",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Luca Jaquez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Cedric Itten",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "QAT": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Mahmud Abunada",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Pedro Miguel",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Lucas Mendes",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Issa Laye",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Jassem Gaber",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Abdulaziz Hatem",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Ahmed Alaaeldin",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Edmilson Junior",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Mohammed Muntari",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Hassan Al-Haydos",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Akram Afif",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Karim Boudiaf",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Ayoub Al-Oui",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Homam Ahmed",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Yusuf Abdurisag",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Boualem Khoukhi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Ahmed Al-Ganehi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Sultan Al-Brake",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Almoez Ali",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Ahmed Fathy",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Salah Zakaria",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Meshaal Barsham",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Assim Madibo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Tahsin Jamshid",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Al-Hashmi Al-Hussain",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Mohamed Manai",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "BIH": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Nikola Vasilj",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Nihad Mujakić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Dennis Hadžikadunić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Tarik Muharemović",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Sead Kolašinac",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Benjamin Tahirović",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Amar Dedić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Armin Gigović",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Samed Baždar",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Ermedin Demirović",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Edin Džeko",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Mladen Jurkas",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Ivan Bašić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Ivan Šunjić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Amar Memić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Amir Hadžiahmetović",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Dženis Burnić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Nikola Katić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Kerim Alajbegović",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Esmir Bajraktarević",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Stjepan Radeljić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Martin Zlomislić",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Haris Tabaković",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Nidal Čelik",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Jovo Lukić",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Ermin Mahmić",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "BRA": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Alisson",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Éderson Silva",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Gabriel Magalhães",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Marquinhos",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Casemiro",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Alex Sandro",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Vinícius Júnior",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Bruno Guimarães",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Matheus Cunha",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Neymar",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Raphinha",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Weverton",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Danilo Luiz",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Bremer",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Léo Pereira",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Douglas Santos",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Fabinho",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Danilo Santos",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Endrick",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Lucas Paquetá",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Luiz Henrique",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Gabriel Martinelli",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Ederson Moraes",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Roger Ibañez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Igor Thiago",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Rayan",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "MAR": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Yassine Bounou",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Achraf Hakimi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Noussair Mazraoui",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Sofyan Amrabat",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Nayef Aguerd",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Ayyoub Bouaddi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Chemsdine Talbi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Azzedine Ounahi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Soufiane Rahimi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Brahim Díaz",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Ismael Saibari",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Munir Mohamedi",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Zakaria El Ouahdi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Issa Diop",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Samir El Mourabet",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Gessime Yassine",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Abde Ezzalzouli",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Chadi Riad",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Youssef Belammari",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Ayoub El Kaabi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Ayoube Amaimouni",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Ahmed Reda Tagnaouti",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Bilal El Khannouss",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Neil El Aynaoui",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Redouane Halhal",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Anass Salah-Eddine",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "SCO": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Angus Gunn",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Aaron Hickey",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Andy Robertson",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Scott McTominay",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Grant Hanley",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Kieran Tierney",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "John McGinn",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Tyler Fletcher",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Lyndon Dykes",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Ché Adams",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Ryan Christie",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Liam Kelly",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Jack Hendry",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Ross Stewart",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "John Souttar",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Dominic Hyam",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Ben Gannon-Doak",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "George Hirst",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Lewis Ferguson",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Lawrence Shankland",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Craig Gordon",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Nathan Patterson",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Kenny McLean",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Anthony Ralston",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Findlay Curtis",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Scott McKenna",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "HAI": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Johny Placide",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Carlens Arcus",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Keeto Thermoncy",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Ricardo Adé",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Hannes Delcroix",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Carl Sainté",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Derrick Etienne Jr.",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Martin Expérience",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Duckens Nazon",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Jean-Ricner Bellegarde",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Louicius Deedson",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Alexandre Pierre",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Duke Lacroix",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Leverton Pierre",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Ruben Providence",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Lenny Joseph",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Danley Jean Jacques",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Wilson Isidor",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Yassin Fortuné",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Frantzdy Pierrot",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Josué Casimir",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Jean-Kévin Duverne",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Josué Duverger",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Wilguens Paugain",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Dominique Simon",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Woodensky Pierre",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "USA": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Matt Turner",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Sergiño Dest",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Chris Richards",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Tyler Adams",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Antonee Robinson",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Auston Trusty",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Giovanni Reyna",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Weston McKennie",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Ricardo Pepi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Christian Pulisic",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Brenden Aaronson",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Miles Robinson",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Tim Ream",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Sebastian Berhalter",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Cristian Roldan",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Alex Freeman",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Malik Tillman",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Max Arfsten",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Haji Wright",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Folarin Balogun",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Timothy Weah",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Mark McKenzie",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Joe Scally",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Matt Freese",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Chris Brady",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Alejandro Zendejas",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "AUS": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Mathew Ryan",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Miloš Degenek",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Alessandro Circati",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Jacob Italiano",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Jordan Bos",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Jason Geria",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Mathew Leckie",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Connor Metcalfe",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Mohamed Touré",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Ajdin Hrustic",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Awer Mabil",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Paul Izzo",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Aiden O'Neill",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Cammy Devlin",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Kai Trewin",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Aziz Behich",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Nestory Irankunda",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Patrick Beach",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Harry Souttar",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Cristian Volpato",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Cameron Burgess",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Jackson Irvine",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Nishan Velupillay",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Paul Okon-Engstler",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Lucas Herrington",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Tete Yengi",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "PAR": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Gatito Fernández",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Gustavo Velázquez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Omar Alderete",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Juan José Cáceres",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Fabián Balbuena",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Júnior Alonso",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Ramón Sosa",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Diego Gómez",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Antonio Sanabria",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Miguel Almirón",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Maurício",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Orlando Gill",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "José Canale",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Andrés Cubas",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Gustavo Gómez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Damián Bobadilla",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Kaku",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Álex Arce",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Julio Enciso",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Braian Ojeda",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Gabriel Ávalos",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Gastón Olveira",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Matías Galarza",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Gustavo Caballero",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Isidro Pitta",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Alexandro Maidana",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "TUR": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Mert Günok",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Zeki Çelik",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Merih Demiral",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Çağlar Söyüncü",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Salih Özcan",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Orkun Kökçü",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Kerem Aktürkoğlu",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Arda Güler",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Deniz Gül",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Hakan Çalhanoğlu",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Kenan Yıldız",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Altay Bayındır",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Eren Elmalı",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Abdülkerim Bardakcı",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Ozan Kabak",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "İsmail Yüksek",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "İrfan Can Kahveci",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Mert Müldür",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Yunus Akgün",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Ferdi Kadıoğlu",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Barış Alper Yılmaz",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Kaan Ayhan",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Uğurcan Çakır",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Oğuz Aydın",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Samet Akaydin",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Can Uzun",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "GER": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Manuel Neuer",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Antonio Rüdiger",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Waldemar Anton",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Jonathan Tah",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Aleksandar Pavlović",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Joshua Kimmich",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Kai Havertz",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Leon Goretzka",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Jamie Leweling",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Jamal Musiala",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Nick Woltemade",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Oliver Baumann",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Pascal Groß",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Maximilian Beier",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Nico Schlotterbeck",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Angelo Stiller",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Florian Wirtz",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Nathaniel Brown",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Leroy Sané",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Nadiem Amiri",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Alexander Nübel",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "David Raum",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Felix Nmecha",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Malick Thiaw",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Assan Ouédraogo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Deniz Undav",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "ECU": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Hernán Galíndez",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Félix Torres",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Piero Hincapié",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Joel Ordóñez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Jordy Alcívar",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Willian Pacho",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Pervis Estupiñán",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Anthony Valencia",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "John Yeboah",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Kendry Páez",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Kevin Rodríguez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Moisés Ramírez",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Enner Valencia",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Alan Minda",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Pedro Vite",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Jordy Caicedo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Ángelo Preciado",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Denil Castillo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Gonzalo Plata",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Nilson Angulo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Alan Franco",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Gonzalo Valle",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Moisés Caicedo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Jeremy Arévalo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Jackson Porozo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Yaimar Medina",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "CIV": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Yahia Fofana",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Ousmane Diomande",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Ghislain Konan",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Jean Michaël Seri",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Wilfried Singo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Seko Fofana",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Odilon Kossounou",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Franck Kessié",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Ange-Yoan Bonny",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Simon Adingra",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Yan Diomande",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Elye Wahi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Christopher Opéri",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Oumar Diakité",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Amad Diallo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Mohamed Koné",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Guéla Doué",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Ibrahim Sangaré",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Nicolas Pépé",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Emmanuel Agbadou",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Evan Ndicka",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Evann Guessand",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Alban Lafont",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Bazoumana Touré",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Parfait Guiagon",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Christ Inao Oulaï",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "CUW": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Eloy Room",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Shurandy Sambo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Juriën Gaari",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Roshon van Eijma",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Sherel Floranus",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Godfried Roemeratoe",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Juninho Bacuna",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Livano Comenencia",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Jürgen Locadia",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Leandro Bacuna",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Jeremy Antonisse",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Sontje Hansen",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Tyrese Noslin",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Kenji Gorré",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Ar'jany Martha",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Jearl Margaritha",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Brandley Kuwas",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Armando Obispo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Gervane Kastaneer",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Joshua Brenet",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Tahith Chong",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Kevin Felida",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Riechedly Bazoer",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Deveron Fonville",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Tyrick Bodak",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Trevor Doornbusch",
+          "primaryPosition": "Torwart"
+        }
+      ]
+    },
+    "NED": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Bart Verbruggen",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Lutsharel Geertruida",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Marten de Roon",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Virgil van Dijk",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Nathan Aké",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Jan Paul van Hecke",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Justin Kluivert",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Ryan Gravenberch",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Wout Weghorst",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Memphis Depay",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Cody Gakpo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Mats Wieffer",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Robin Roefs",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Tijjani Reijnders",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Micky van de Ven",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Guus Til",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Noa Lang",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Donyell Malen",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Brian Brobbey",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Teun Koopmeiners",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Frenkie de Jong",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Denzel Dumfries",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Mark Flekken",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Crysencio Summerville",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Jorrel Hato",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Quinten Timber",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "JPN": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Zion Suzuki",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Yukinari Sugawara",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Shōgo Taniguchi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Kō Itakura",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Yūto Nagatomo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Wataru Endo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Ao Tanaka",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Takefusa Kubo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Keisuke Gotō",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Ritsu Dōan",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Daizen Maeda",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Keisuke Ōsako",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Keito Nakamura",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Junya Itō",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Daichi Kamada",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Tsuyoshi Watanabe",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Yuito Suzuki",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Ayase Ueda",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Kōki Ogawa",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Ayumu Seko",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Hiroki Itō",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Takehiro Tomiyasu",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Tomoki Hayakawa",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Kaishū Sano",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Junnosuke Suzuki",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Kento Shiogai",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "TUN": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Mouhib Chamakh",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Ali Abdi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Montassar Talbi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Omar Rekik",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Adem Arous",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Dylan Bronn",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Elias Achouri",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Elias Saad",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Hazem Mastouri",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Hannibal Mejbri",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Ismaël Gharbi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Mortadha Ben Ouanes",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Rani Khedira",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Khalil Ayari",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Hadj Mahmoud",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Aymen Dahmen",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Ellyes Skhiri",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Rayan Elloumi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Firas Chaouat",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Yan Valery",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Mohamed Amine Ben Hamida",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Sabri Ben Hessen",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Moutaz Neffati",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Raed Chikhaoui",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Anis Ben Slimane",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Sebastian Tounekti",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "SWE": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Jacob Widell Zetterström",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Gustaf Lagerbielke",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Victor Lindelöf",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Isak Hien",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Gabriel Gudmundsson",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Herman Johansson",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Lucas Bergvall",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Daniel Svensson",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Alexander Isak",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Benjamin Nygren",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Anthony Elanga",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Viktor Johansson",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Ken Sema",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Hjalmar Ekdal",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Carl Starfelt",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Jesper Karlström",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Viktor Gyökeres",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Yasin Ayari",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Mattias Svanberg",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Eric Smith",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Alexander Bernhardsson",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Besfort Zeneli",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Kristoffer Nordfeldt",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Elliot Stroud",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Gustaf Nilsson",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Taha Ali",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "BEL": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Thibaut Courtois",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Zeno Debast",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Arthur Theate",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Brandon Mechele",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Maxim De Cuyper",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Axel Witsel",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Kevin De Bruyne",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Youri Tielemans",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Romelu Lukaku",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Leandro Trossard",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Jérémy Doku",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Senne Lammens",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Mike Penders",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Dodi Lukébakio",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Thomas Meunier",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Koni De Winter",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Charles De Ketelaere",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Joaquin Seys",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Diego Moreira",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Hans Vanaken",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Timothy Castagne",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Alexis Saelemaekers",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Nicolas Raskin",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Amadou Onana",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Nathan Ngoy",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Matias Fernandez-Pardo",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "IRN": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Alireza Beiranvand",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Saleh Hardani",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Ehsan Hajsafi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Shojae Khalilzadeh",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Milad Mohammadi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Saeid Ezatolahi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Alireza Jahanbakhsh",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Mohammad Mohebi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Mehdi Taremi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Mehdi Ghayedi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Ali Alipour",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Payam Niazmand",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Hossein Kanaanizadegan",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Saman Ghoddos",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Rouzbeh Cheshmi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Mehdi Torabi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Aria Yousefi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Amirhossein Hosseinzadeh",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Ali Nemati",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Shahriyar Moghanlou",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Mohammad Ghorbani",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Hossein Hosseini",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Ramin Rezaeian",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Dennis Eckert",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Danial Eiri",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Amirmohammad Razzaghinia",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "EGY": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Mohamed El Shenawy",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Yasser Ibrahim",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Mohamed Hany",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Hossam Abdelmaguid",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Ramy Rabia",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Mohamed Abdelmonem",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Trézéguet",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Emam Ashour",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Hamza Abdelkarim",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Mohamed Salah",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Mostafa Ziko",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Haissem Hassan",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Ahmed Fatouh",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Hamdy Fathy",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Karim Hafez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "El Mahdy Soliman",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Mohanad Lasheen",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Nabil Emad",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Marwan Attia",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Ibrahim Adel",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Mahmoud Saber",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Omar Marmoush",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Mostafa Shobeir",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Tarek Alaa",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Zizo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Mohamed Alaa",
+          "primaryPosition": "Torwart"
+        }
+      ]
+    },
+    "NZL": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Max Crocombe",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Tim Payne",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Francis de Vries",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Tyler Bindon",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Michael Boxall",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Joe Bell",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Matthew Garbett",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Marko Stamenić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Chris Wood",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Sarpreet Singh",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Elijah Just",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Alex Paulsen",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Liberato Cacace",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Alex Rufer",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Nando Pijnaker",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Finn Surman",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Kosta Barbarouses",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Ben Waine",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Ben Old",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Callum McCowatt",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Jesse Randall",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Michael Woud",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Ryan Thomas",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Callan Elliot",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Lachlan Bayliss",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Tommy Smith",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "ESP": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "David Raya",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Marc Pubill",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Álex Grimaldo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Eric García",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Marcos Llorente",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Mikel Merino",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Ferran Torres",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Fabián Ruiz",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Gavi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Dani Olmo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Yéremy Pino",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Pedro Porro",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Joan Garcia",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Aymeric Laporte",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Álex Baena",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Rodri",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Nico Williams",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Martín Zubimendi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Lamine Yamal",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Pedri",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Mikel Oyarzabal",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Pau Cubarsí",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Unai Simón",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Marc Cucurella",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Víctor Muñoz",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Borja Iglesias",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "URU": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Sergio Rochet",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "José Giménez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Sebastián Cáceres",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Ronald Araújo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Manuel Ugarte",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Rodrigo Bentancur",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Nicolás de la Cruz",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Federico Valverde",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Darwin Núñez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Giorgian de Arrascaeta",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Facundo Pellistri",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Santiago Mele",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Guillermo Varela",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Agustín Canobbio",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Emiliano Martínez",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Mathías Olivera",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Matías Viña",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Brian Rodríguez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Rodrigo Aguirre",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Maximiliano Araújo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Federico Viñas",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Joaquín Piquerez",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Fernando Muslera",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Santiago Bueno",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Juan Manuel Sanabria",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Rodrigo Zalazar",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "KSA": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Nawaf Al-Aqidi",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Ali Majrashi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Ali Lajami",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Abdulelah Al-Amri",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Hassan Al-Tambakti",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Nasser Al-Dawsari",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Musab Al-Juwayr",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Ayman Yahya",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Firas Al-Buraikan",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Salem Al-Dawsari",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Saleh Al-Shehri",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Saud Abdulhamid",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Nawaf Boushal",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Hassan Kadesh",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Abdullah Al-Khaibari",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Ziyad Al-Johani",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Khalid Al-Ghannam",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Alaa Al-Hejji",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Abdullah Al-Hamdan",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Sultan Mandash",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Mohammed Al-Owais",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Ahmed Al-Kassar",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Mohamed Kanno",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Moteb Al-Harbi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Jehad Thakri",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Mohammed Abu Al-Shamat",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "CPV": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Vozinha",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Stopira",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Diney",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Roberto Lopes",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Logan Costa",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Kevin Pina",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Jovane Cabral",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "João Paulo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Gilson Benchimol",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Jamiro Monteiro",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Garry Rodrigues",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Márcio Rosa",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Sidny Lopes Cabral",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Deroy Duarte",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Laros Duarte",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Yannick Semedo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Willy Semedo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Telmo Arcanjo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Dailon Livramento",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Ryan Mendes",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Nuno da Costa",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Steven Moreira",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "CJ dos Santos",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Wagner Pina",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Kelvin Pires",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Hélio Varela",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "FRA": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Brice Samba",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Malo Gusto",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Lucas Digne",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Dayot Upamecano",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Jules Koundé",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Manu Koné",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Ousmane Dembélé",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Aurélien Tchouaméni",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Marcus Thuram",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Kylian Mbappé",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Michael Olise",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Bradley Barcola",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "N'Golo Kanté",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Adrien Rabiot",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Ibrahima Konaté",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Mike Maignan",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "William Saliba",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Warren Zaïre-Emery",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Théo Hernandez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Désiré Doué",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Lucas Hernandez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Jean-Philippe Mateta",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Robin Risser",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Rayan Cherki",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Maghnes Akliouche",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Maxence Lacroix",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "SEN": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Yehvann Diouf",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Mamadou Sarr",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Kalidou Koulibaly",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Abdoulaye Seck",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Idrissa Gueye",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Pathé Ciss",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Assane Diao",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Lamine Camara",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Bamba Dieng",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Sadio Mané",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Nicolas Jackson",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Cherif Ndiaye",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Iliman Ndiaye",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Ismail Jakobs",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Krépin Diatta",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Édouard Mendy",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Pape Matar Sarr",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Ismaïla Sarr",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Moussa Niakhaté",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Ibrahim Mbaye",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Habib Diarra",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Bara Sapoko Ndiaye",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Mory Diaw",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Antoine Mendy",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "El Hadji Malick Diouf",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Pape Gueye",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "NOR": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Ørjan Nyland",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Morten Thorsby",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Kristoffer Ajer",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Leo Østigård",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "David Møller Wolfe",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Patrick Berg",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Alexander Sørloth",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Sander Berge",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Erling Haaland",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Martin Ødegaard",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Jørgen Strand Larsen",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Sander Tangvik",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Egil Selvik",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Fredrik Aursnes",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Fredrik André Bjørkan",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Marcus Holmgren Pedersen",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Torbjørn Heggem",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Kristian Thorstvedt",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Thelo Aasgaard",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Antonio Nusa",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Andreas Schjelderup",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Oscar Bobb",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Jens Petter Hauge",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Sondre Langås",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Henrik Falchener",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Julian Ryerson",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "IRQ": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Fahad Talib",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Rebin Sulaka",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Hussein Ali",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Zaid Tahseen",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Akam Hashim",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Manaf Younis",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Youssef Amyn",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Ibrahim Bayesh",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Ali Al-Hamadi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Mohanad Ali",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Ahmed Qasem",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Jalal Hassan",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Ali Yousif",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Zidane Iqbal",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Ahmed Maknzi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Amir Al-Ammari",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Ali Jasim",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Aymen Hussein",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Kevin Yakob",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Aimar Sher",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Marko Farji",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Ahmed Basil",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Merchas Doski",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Zaid Ismail",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Mustafa Saadoon",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Frans Putros",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "ARG": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Juan Musso",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Nicolás Tagliafico",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Gonzalo Montiel",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Leandro Paredes",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Lisandro Martínez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Rodrigo De Paul",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Valentín Barco",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Julián Alvarez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Lionel Messi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Giovani Lo Celso",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Gerónimo Rulli",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Cristian Romero",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Exequiel Palacios",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Nicolás González",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Thiago Almada",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Giuliano Simeone",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Nico Paz",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Nicolás Otamendi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Alexis Mac Allister",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "José Manuel López",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Lautaro Martínez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Emiliano Martínez",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Enzo Fernández",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Facundo Medina",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Nahuel Molina",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "AUT": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Alexander Schlager",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "David Affengruber",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Kevin Danso",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Xaver Schlager",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Stefan Posch",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Nicolas Seiwald",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Marko Arnautović",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "David Alaba",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Marcel Sabitzer",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Florian Grillitsch",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Michael Gregoritsch",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Florian Wiegele",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Patrick Pentz",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Saša Kalajdžić",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Philipp Lienhart",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Phillipp Mwene",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Carney Chukwuemeka",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Romano Schmid",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Konrad Laimer",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Patrick Wimmer",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Alexander Prass",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Marco Friedl",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Paul Wanner",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Michael Svoboda",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Alessandro Schöpf",
+          "primaryPosition": "Mittelfeld"
+        }
+      ]
+    },
+    "ALG": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Melvin Mastil",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Aïssa Mandi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Achref Abada",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Mohamed Amine Tougai",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Zineddine Belaïd",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Ramiz Zerrouki",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Riyad Mahrez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Houssem Aouar",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Amine Gouiri",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Farès Chaïbi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Anis Hadj Moussa",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Nadhir Benbouali",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Jaouen Hadjam",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Hicham Boudaoui",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Rayan Aït-Nouri",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Oussama Benbot",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Rafik Belghali",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Mohamed Amoura",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Nabil Bentaleb",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Adil Boulbina",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Ramy Bensebaini",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Ibrahim Maza",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Luca Zidane",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Yacine Titraoui",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Farès Ghedjemis",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Samir Chergui",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "JOR": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Yazeed Abulaila",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Mohammad Abu Hashish",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Abdallah Nasib",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Husam Abu Dahab",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Yazan Al-Arab",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Amer Jamous",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Mohammad Abu Zrayq",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Noor Al-Rawabdeh",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Ali Olwan",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Musa Al-Taamari",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Odeh Al-Fakhouri",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Nour Bani Attiah",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Mahmoud Al-Mardi",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Rajaei Ayed",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Ibrahim Sadeh",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Mo Abualnadi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Salim Obaid",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Mohammad Taha",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Saed Al-Rosan",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Mohannad Abu Taha",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Nizar Al-Rashdan",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Abdallah Al-Fakhouri",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Ihsan Haddad",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Ali Azaizeh",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Mohammad Al-Dawoud",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Anas Badawi",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "POR": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Diogo Costa",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Nélson Semedo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Rúben Dias",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Tomás Araújo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Diogo Dalot",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Matheus Nunes",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Cristiano Ronaldo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Bruno Fernandes",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Gonçalo Ramos",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Bernardo Silva",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "João Félix",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "José Sá",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Renato Veiga",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Gonçalo Inácio",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "João Neves",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Francisco Trincão",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Rafael Leão",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Pedro Neto",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Gonçalo Guedes",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "João Cancelo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Rúben Neves",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Rui Silva",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Vitinha",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Samú Costa",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Nuno Mendes",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Francisco Conceição",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "COL": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "David Ospina",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Daniel Muñoz",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Jhon Lucumí",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Santiago Arias",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Kevin Castaño",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Richard Ríos",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Luis Díaz",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Jorge Carrascal",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Jhon Córdoba",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "James Rodríguez",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Jhon Arias",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Camilo Vargas",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Yerry Mina",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Gustavo Puerta",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Juan Portilla",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Jefferson Lerma",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Johan Mojica",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Willer Ditta",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Cucho Hernández",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Juan Fernando Quintero",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Jaminton Campaz",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Deiver Machado",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Davinson Sánchez",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Álvaro Montero",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Luis Suárez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Andrés Gómez",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "UZB": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Utkir Yusupov",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Abdukodir Khusanov",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Khojiakbar Alijonov",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Farrukh Sayfiev",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Rustam Ashurmatov",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Akmal Mozgovoy",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Otabek Shukurov",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Jamshid Iskanderov",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Odiljon Hamrobekov",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Jaloliddin Masharipov",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Oston Urunov",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Abduvohid Nematov",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Sherzod Nasrullaev",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Eldor Shomurodov",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Umar Eshmurodov",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Botirali Ergashev",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Dostonbek Khamdamov",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Abdulla Abdullaev",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Azizjon Ganiev",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Azizbek Amonov",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Igor Sergeev",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Abbosbek Fayzullaev",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Sherzod Esanov",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Bekhruz Karimov",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Avazbek Ulmasaliev",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Jakhongir Urozov",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "COD": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Lionel Mpasi",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Aaron Wan-Bissaka",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Steve Kapuadi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Axel Tuanzebe",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Dylan Batubinsika",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Ngal'ayel Mukau",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Nathanaël Mbuku",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Samuel Moutoussamy",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Brian Cipenga",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Théo Bongonda",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Gaël Kakuta",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Joris Kayembe",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Meschak Elia",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Noah Sadiki",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Aaron Tshibola",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Timothy Fayulu",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Cédric Bakambu",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Charles Pickel",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Fiston Mayele",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Yoane Wissa",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Matthieu Epolo",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Chancel Mbemba",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Simon Banza",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Gédéon Kalulu",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Edo Kayembe",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Arthur Masuaku",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "ENG": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Jordan Pickford",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Ezri Konsa",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Nico O'Reilly",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Declan Rice",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "John Stones",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Marc Guéhi",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Bukayo Saka",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Elliot Anderson",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Harry Kane",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Jude Bellingham",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Marcus Rashford",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Tino Livramento",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Dean Henderson",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Jordan Henderson",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Dan Burn",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Kobbie Mainoo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Morgan Rogers",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Anthony Gordon",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Ollie Watkins",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Noni Madueke",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Eberechi Eze",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Ivan Toney",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "James Trafford",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Reece James",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Djed Spence",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Jarell Quansah",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "CRO": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Dominik Livaković",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Josip Stanišić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Marin Pongračić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Joško Gvardiol",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Duje Ćaleta-Car",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Josip Šutalo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Nikola Moro",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Mateo Kovačić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Andrej Kramarić",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Luka Modrić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Ante Budimir",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Ivor Pandur",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Nikola Vlašić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Ivan Perišić",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Mario Pašalić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Martin Baturina",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Petar Sučić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Kristijan Jakić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Toni Fruk",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Igor Matanović",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Luka Sučić",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Luka Vušković",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Dominik Kotarski",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Marco Pašalić",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Martin Erlić",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Petar Musa",
+          "primaryPosition": "Angriff"
+        }
+      ]
+    },
+    "PAN": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Luis Mejía",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "César Blackman",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "José Córdoba",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Fidel Escobar",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Edgardo Fariña",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Cristian Martínez",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "José Luis Rodríguez",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Adalberto Carrasquilla",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Tomás Rodríguez",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Ismael Díaz",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Yoel Bárcenas",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "César Samudio",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Jiovany Ramos",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Carlos Harvey",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Eric Davis",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Andrés Andrade",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "José Fajardo",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Cecilio Waterman",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Alberto Quintero",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Aníbal Godoy",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "César Yanis",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Orlando Mosquera",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Michael Amir Murillo",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Azarias Londoño",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Roderick Miller",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Jorge Gutiérrez",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    },
+    "GHA": {
+      "players": [
+        {
+          "jerseyNumber": 1,
+          "name": "Lawrence Ati-Zigi",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 2,
+          "name": "Alidu Seidu",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 3,
+          "name": "Caleb Yirenkyi",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 4,
+          "name": "Jonas Adjetey",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 5,
+          "name": "Thomas Partey",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 6,
+          "name": "Abdul Mumin",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 7,
+          "name": "Abdul Fatawu",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 8,
+          "name": "Kwasi Sibo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 9,
+          "name": "Jordan Ayew",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 10,
+          "name": "Brandon Thomas-Asante",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 11,
+          "name": "Antoine Semenyo",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 12,
+          "name": "Joseph Anang",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 13,
+          "name": "Christopher Bonsu Baah",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 14,
+          "name": "Gideon Mensah",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 15,
+          "name": "Elisha Owusu",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 16,
+          "name": "Benjamin Asare",
+          "primaryPosition": "Torwart"
+        },
+        {
+          "jerseyNumber": 17,
+          "name": "Abdul Rahman Baba",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 18,
+          "name": "Jerome Opoku",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 19,
+          "name": "Iñaki Williams",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 20,
+          "name": "Augustine Boakye",
+          "primaryPosition": "Mittelfeld"
+        },
+        {
+          "jerseyNumber": 21,
+          "name": "Kojo Peprah Oppong",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 22,
+          "name": "Kamaldeen Sulemana",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 23,
+          "name": "Derrick Luckassen",
+          "primaryPosition": "Abwehr"
+        },
+        {
+          "jerseyNumber": 24,
+          "name": "Ernest Nuamah",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 25,
+          "name": "Prince Kwabena Adu",
+          "primaryPosition": "Angriff"
+        },
+        {
+          "jerseyNumber": 26,
+          "name": "Marvin Senaya",
+          "primaryPosition": "Abwehr"
+        }
+      ]
+    }
+  }
+}
