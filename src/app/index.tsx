@@ -64,9 +64,6 @@ export default function HomeScreen() {
             end={{ x: 1, y: 1 }}
             style={styles.hero}>
             <View style={styles.heroRow}>
-              <Pill bg="rgba(255,255,255,0.2)" color="#fff">
-                🇩🇪 {ui.home.germanyNext}
-              </Pill>
               <Text style={styles.heroGroup}>Gruppe {gm.group}</Text>
             </View>
 
@@ -179,6 +176,9 @@ function MatchCard({ match, onPress }: { match: Match; onPress?: () => void }) {
         <Text style={styles.mcardTimeBig} numberOfLines={1}>
           {match.time}
         </Text>
+        <Text style={styles.mcardGroup} numberOfLines={1}>
+          Gruppe {match.group}
+        </Text>
       </View>
       <View style={styles.mcardTeams}>
         <TeamRow code={match.home} score={finished ? match.score.home : null} />
@@ -245,6 +245,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   mcardTimeBig: { fontSize: 16, fontWeight: '800', color: colors.ink },
+  mcardGroup: { fontSize: 10, fontWeight: '800', color: colors.inkSoft, marginTop: 3 },
   mcardTeams: { flex: 1, gap: 8 },
   teamRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   teamName: { fontSize: 15, fontWeight: '800', color: colors.ink, flexShrink: 1 },
