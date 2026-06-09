@@ -38,6 +38,7 @@ score-prediction app. Feel: travel passport + sticker album.
 ### ✅ Data layer (`src/data/`)
 - `schedule.json` — full WM 2026: 48 teams (with group), 16 venues, 72 matches. Times pre-converted to Europe/Berlin.
 - `countries.json` — facts for **all 48** countries (continent, capital, population, language, currency, neighbors, funFacts[], football{}).
+- `quiz.json` — per-team-code MC quizzes: `{ question, choices[], correctAnswer }` (correctAnswer = exact choice string). Authored by Stephan.
 - `index.ts` — selectors: today/yesterday/next matchday, Germany's next match & opponent, group-by-day, `matchById`, `team`/`venue`/`country` lookups, device-date logic, German date formatting.
 
 ### ✅ Home (`/`)
@@ -58,54 +59,63 @@ score-prediction app. Feel: travel passport + sticker album.
 
 ## 5. What's next (proposed order)
 
+> Build order rationale: **Persistence + discovery-state engine first** (Milestone 0), since the
+> passport, map, and missions all read/write through it. Then Passport (A) and Map (B), which
+> together make a country reach **Completed** (Explored + found-on-map + quiz).
+
+### Milestone 0 — Persistence + discovery-state engine ⬜ (prerequisite)
+- **AsyncStorage** progress blob: `{ countries: { [code]: { discovered, explored, foundOnMap, quizPassed } }, badges: [], missions: {}, numbers: {} }`.
+- Derived state per country: `completed` if explored && foundOnMap && quizPassed; else `explored`; else `discovered`; else `unknown`.
+- Actions: `openMatch(id)` → mark home & away **discovered**; `openPassport(code)` → **explored**; `markFoundOnMap(code)`; `markQuizPassed(code)`.
+- React context/provider so all screens read live state.
+
 ### Milestone A — Country Explorer (passport) ⬜
 The richest payoff for the country data we already have.
-- Per-country passport page: facts grid, geography (neighbors), football section, fun facts.
-- Progress checklist + a collectible badge per country.
-- Route model: `/pass` overview (collection) + `/pass/[code]` detail. Wire existing "Land entdecken" buttons to `/pass/[code]`.
-- 🔶 Needs: progress persistence (see Cross-cutting) and the checklist criteria (what counts as "explored" vs "completed").
+- Routes: `/pass` overview (collection by continent + global progress) + `/pass/[code]` detail. Wire existing "Land entdecken" buttons (Home + match detail) to `/pass/[code]`. Opening a detail marks **explored**.
+- Detail: facts grid, geography (neighbors), football section, fun facts, progress checklist, collectible badge.
+- **Quiz** (from `quiz.json`): "Quiz starten" → MC flow, **all correct, unlimited retries**, instant feedback; passing sets `quizPassed`.
+- Checklist → Completed = read facts (explored) **+** found on map **+** quiz passed.
 
-### Milestone B — World Map ⬜
-The collection album / progression view.
-- Tappable countries colored by discovery state (Unknown→grey, Discovered→blue, Explored→green, Completed→gold).
+### Milestone B — World Map (stylised collection album) ⬜
+- **Continent-grouped sticker grid** (not a precise geo map). Each country sticker colored by state: Unknown→grey, Discovered→blue, Explored→green, Completed→gold.
+- **"Find this country" challenge**: prompt "Wo liegt X?" → Emma picks the right sticker from that continent → sets `foundOnMap`. Doubles as match mission "Land auf der Karte finden".
 - Global progress summary (counts + badges).
-- 🔶 **Decision needed**: real interactive world map (SVG / `react-native-svg`, heavier) vs. the stylised continent-blob map from the mockups (lighter, more playful, less geographically precise). For a 9-year-old the stylised version may be better — confirm.
 
 ### Milestone C — Watching Mode ⬜
-Second-screen live experience from `/spiele/[id]`.
+Second-screen live experience from `/spiele/[id]` (CTA currently marked *Bald*).
 - Big 1–11 number trackers per team, tap-to-found, progress saved, badge on full set ("Squad Spotter").
-- 🔶 Needs: persistence per match+team; decide whether it's a full-screen route (`/spiele/[id]/watch`) or modal.
+- 🔶 Decide: full-screen route (`/spiele/[id]/watch`) vs modal.
 
 ### Milestone D — Interactive missions ⬜
-Make the match missions real and rewarding.
-- Tappable completion, persisted per match, feeds the "Match Master" badge.
-- 🔶 Some missions depend on other screens (e.g. "Find the country on the map" needs World Map; "Learn the capital" could link to the passport). Define each mission's completion trigger before building.
+- Refine **each mission type individually** as introduced (decided). Find-country (→ map challenge) and capital (→ quiz/passport) are covered; goalkeeper / shirt-numbers come with Watching Mode.
+- Completion persisted per match; feeds the "Match Master" badge.
 
 ---
 
 ## 6. Cross-cutting (needed before A–D feel real)
 
-- **Persistence** ⬜🔶 — discovered/explored/completed states, badges, mission/number progress. Likely `expo-sqlite` or `AsyncStorage` (@react-native-async-storage). Pick one and define the storage shape. This unblocks most gamification.
-- **Discovery-state engine** ⬜🔶 — single source of truth that derives a country's state from actions (encountered in a match = Discovered; opened passport = Explored; all objectives = Completed). Both Passport and World Map read from it.
-- **Badges model** ⬜ — list of badges, unlock rules, where they're displayed.
-- **Fonts** ⬜ — currently system font. Add the rounded playful font (Baloo 2 / Nunito via `@expo-google-fonts`) to match the mockups' feel. Low effort, high visual impact.
+- **Persistence** ✅ decided — **AsyncStorage** (see Milestone 0 for shape). ⬜ to implement.
+- **Discovery-state engine** ✅ decided — rules locked (see Milestone 0). ⬜ to implement.
+- **Badges model** ⬜ — list of badges + unlock rules + where shown. Known so far: per-country "Länder-Abzeichen" (Completed), "Squad Spotter" (all 11 numbers), "Match Master" (all match missions).
+- **Fonts** ⬜ — currently system font. Add rounded playful font (Baloo 2 / Nunito via `@expo-google-fonts`) to match the mockups. Low effort, high impact.
 - **Android pass** ⬜ — verify layouts on Emma's Android (Expo Go), not just iPhone.
 
 ---
 
-## 7. Open questions / refinements to resolve first
+## 7. Resolved decisions (grilled 2026-06-09)
 
-| # | Topic | Question |
+| # | Topic | Decision |
 |---|-------|----------|
-| 1 | World map style | Real SVG map vs. stylised blob map? (Milestone B blocker) |
-| 2 | Persistence tech | `expo-sqlite` vs `AsyncStorage`? (blocks all progress features) |
-| 3 | Discovery states | Exact rules for Discovered / Explored / Completed per country |
-| 4 | Mission triggers | What action completes each of the 4 match missions? |
-| 5 | Early-morning kickoffs | Some games are 03:00 Berlin — how to present to a 9-year-old? (hide / "nachts" badge / show in local US time?) |
-| 6 | Match-day hero color | Hero turns gold on match day — but gold is the reward color. Keep, or use a different treatment? |
-| 7 | Teams in match detail | Show both countries, or opponent-only for Germany matches? (currently both) |
-| 8 | Detail navigation | Match detail inside the Spiele tab stack (current) vs full-screen modal from Home |
-| 9 | Country assets | Do we want per-country images/illustrations? If so, where do they come from? |
+| 1 | World map style | **Stylised collection album** by continent (sticker grid), not a precise geo map. "Find this country" = pick the right sticker from its continent. |
+| 2 | Persistence | **AsyncStorage** — single local progress blob. |
+| 3 | Discovery states | **Discovered** = open a match with the team · **Explored** = open passport page · **Completed** = Explored + found-on-map + quiz passed. States are monotonic. |
+| 4 | Mission triggers | Refine **each mission type individually** as introduced. Find-country → map challenge; capital → quiz. Goalkeeper/shirt-numbers later with Watching Mode. |
+| 5 | Early-morning kickoffs | Show the real Berlin time with a 🌙 **moon icon** next to it (00:00–06:00). |
+| 6 | Match-day hero | **Festive but NOT gold** — gold stays rewards-only. "Heute Spieltag!" badge + livelier treatment + Std/Min countdown. |
+| 7 | Teams in match detail | Keep **both** teams, but give each country **double the space** for a richer intro. |
+| 8 | Detail navigation | Keep current; must behave **identically** whether opened from Home or the schedule. Revisit modal only if it feels off on device. |
+| 9 | Country assets | **No images** for MVP — emoji + flags only. Revisit later. |
+| 10 | Quiz | New feature. Data in `quiz.json` (per team code). **Pass = all correct, unlimited retries**, instant feedback. Lives on the passport page. |
 
 ## 8. Later / nice-to-have
 
