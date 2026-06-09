@@ -6,7 +6,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button, Card, Flag, Pill, SectionTitle } from '@/components/kit';
 import { matchMissions, ui } from '@/content/de';
-import { country, formatGermanDate, kickoffDate, matchById, team, venue } from '@/data';
+import { country, formatGermanDate, isNightKickoff, kickoffDate, matchById, team, venue } from '@/data';
 import { useCountdown } from '@/hooks/use-countdown';
 import { useProgress } from '@/state/progress';
 import { colors, fonts, radius } from '@/theme';
@@ -64,7 +64,10 @@ export default function MatchScreen() {
                 ) : (
                   <>
                     <Text style={styles.kickoff}>{match.time}</Text>
-                    <Text style={styles.centerSub}>{ui.match.kickoff}</Text>
+                    <Text style={styles.centerSub}>
+                      {ui.match.kickoff}
+                      {isNightKickoff(match.time) ? ' · 🌙' : ''}
+                    </Text>
                   </>
                 )}
               </View>

@@ -172,6 +172,12 @@ export function kickoffDate(m: Match): Date {
   return new Date(`${m.date}T${m.time}:00+02:00`);
 }
 
+/** Nachtspiel: Anstoß zwischen 22:00 und 05:59 (Berliner Zeit). */
+export function isNightKickoff(time: string): boolean {
+  const hour = parseInt(time.slice(0, 2), 10);
+  return Number.isFinite(hour) && (hour >= 22 || hour < 6);
+}
+
 /** Alle Spiele nach Tag gruppiert (chronologisch). */
 export function matchesByDay(): { date: string; matches: Match[] }[] {
   const days = [...new Set(data.matches.map((m) => m.date))].sort();

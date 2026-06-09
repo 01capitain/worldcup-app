@@ -1,7 +1,7 @@
 import { StyleSheet, Text, View } from 'react-native';
 
 import { Card, Flag } from '@/components/kit';
-import { team, type Match } from '@/data';
+import { isNightKickoff, team, type Match } from '@/data';
 import { colors, fonts } from '@/theme';
 
 export function MatchCard({ match, onPress }: { match: Match; onPress?: () => void }) {
@@ -12,6 +12,7 @@ export function MatchCard({ match, onPress }: { match: Match; onPress?: () => vo
         <Text style={styles.mcardTimeBig} numberOfLines={1}>
           {match.time}
         </Text>
+        {isNightKickoff(match.time) && <Text style={styles.mcardNight}>🌙 nachts</Text>}
       </View>
       <View style={styles.mcardTeams}>
         <TeamRow code={match.home} score={finished ? match.score.home : null} />
@@ -51,6 +52,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   mcardTimeBig: { fontFamily: fonts.display, fontSize: 17, color: colors.ink },
+  mcardNight: { fontFamily: fonts.body, fontSize: 9, color: colors.inkSoft, marginTop: 2 },
   mcardTeams: { flex: 1, gap: 8 },
   teamRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   teamName: { fontFamily: fonts.body, fontSize: 15, color: colors.ink, flexShrink: 1 },
