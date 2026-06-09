@@ -5,6 +5,7 @@ import { Tabs } from 'expo-router';
 import { Text, View } from 'react-native';
 
 import { ui } from '@/content/de';
+import { ProgressProvider } from '@/state/progress';
 import { colors, fonts } from '@/theme';
 
 function TabIcon({ emoji, focused }: { emoji: string; focused: boolean }) {
@@ -24,7 +25,8 @@ export default function TabLayout() {
   if (!loaded) return <View style={{ flex: 1, backgroundColor: colors.paper }} />;
 
   return (
-    <Tabs
+    <ProgressProvider>
+      <Tabs
       screenOptions={{
         headerShown: false,
         tabBarActiveTintColor: colors.skyDeep,
@@ -65,6 +67,7 @@ export default function TabLayout() {
           tabBarIcon: ({ focused }) => <TabIcon emoji="🗺️" focused={focused} />,
         }}
       />
-    </Tabs>
+      </Tabs>
+    </ProgressProvider>
   );
 }

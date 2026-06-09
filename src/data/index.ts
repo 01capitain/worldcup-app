@@ -7,6 +7,7 @@
  * `date`/`time` sind bereits Europe/Berlin. Spielstände nur bei status "finished".
  */
 import countriesRaw from './countries.json';
+import quizRaw from './quiz.json';
 import raw from './schedule.json';
 
 export type Team = { name: string; flag: string; group: string };
@@ -69,6 +70,35 @@ const countries = (countriesRaw as { countries: Record<string, Country> }).count
 /** Länder-Infos per Team-Kürzel; undefined wenn noch nicht erfasst. */
 export function country(code: string): Country | undefined {
   return countries[code];
+}
+
+export type QuizQuestion = { question: string; choices: string[]; correctAnswer: string };
+const quizzes = (quizRaw as { quizzes: Record<string, QuizQuestion[]> }).quizzes;
+export function quiz(code: string): QuizQuestion[] {
+  return quizzes[code] ?? [];
+}
+
+/** Alle Team-/Länder-Kürzel. */
+export const allCountryCodes: string[] = Object.keys(data.teams);
+
+/** Basis-Kontinent (ohne Klammer-Zusatz wie „(Karibik)"). */
+export function continentOf(code: string): string {
+  return (country(code)?.continent ?? 'Andere').split(' (')[0];
+}
+
+/** Länder nach Kontinent gruppiert (alphabetisch, Codes nach Teamname sortiert). */
+export function countriesByContinent(): { continent: string; codes: string[] }[] {
+  const map: Record<string, string[]> = {};
+  for (const code of allCountryCodes) {
+    const cont = continentOf(code);
+    (map[cont] ??= []).push(code);
+  }
+  return Object.keys(map)
+    .sort()
+    .map((continent) => ({
+      continent,
+      codes: map[continent].sort((a, b) => team(a).name.localeCompare(team(b).name)),
+    }));
 }
 export function venue(key: string): Venue {
   return data.venues[key] ?? UNKNOWN_VENUE;

@@ -105,7 +105,7 @@ Keep the "no live scores" rule, but stop hand-editing finished results once the 
 
 - **Persistence** ✅ decided — **AsyncStorage** (see Milestone 0 for shape). ⬜ to implement.
 - **Discovery-state engine** ✅ decided — rules locked (see Milestone 0). ⬜ to implement.
-- **Badges model** ⬜ — list of badges + unlock rules + where shown. Known so far: per-country "Länder-Abzeichen" (Completed), "Squad Spotter" (all 11 numbers), "Match Master" (all match missions).
+- **Badges model** ⬜ — list of badges + unlock rules + where shown. Follow **[badge-design-system.md](./badge-design-system.md)**. Known so far: per-country "Länder-Abzeichen" (Completed), "Squad Spotter" (all 11 numbers), "Match Master" (all match missions).
 - **Official data refresh scripts** ⬜ — roster refresh exists; add results refresh before the first match and validate it once real finished scores exist.
 - **Fonts** ✅ — **Fredoka** (display: headings, numbers, banners, buttons) + **Nunito** (body), via `@expo-google-fonts`, loaded in `_layout.tsx`, tokens in `theme.ts`. Bundled = identical on iOS/Android.
 - **Android pass** ⬜ — verify layouts on Emma's Android (Expo Go), not just iPhone.

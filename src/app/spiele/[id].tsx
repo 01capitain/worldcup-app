@@ -1,5 +1,6 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { router, useLocalSearchParams } from 'expo-router';
+import { useEffect } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -7,6 +8,7 @@ import { Button, Card, Flag, Pill, SectionTitle } from '@/components/kit';
 import { matchMissions, ui } from '@/content/de';
 import { country, formatGermanDate, kickoffDate, matchById, team, venue } from '@/data';
 import { useCountdown } from '@/hooks/use-countdown';
+import { useProgress } from '@/state/progress';
 import { colors, fonts, radius } from '@/theme';
 
 export default function MatchScreen() {
@@ -14,6 +16,12 @@ export default function MatchScreen() {
   const match = id ? matchById(id) : undefined;
   const finished = match?.status === 'finished';
   const countdown = useCountdown(match && !finished ? kickoffDate(match) : undefined);
+
+  // Spiel geöffnet → beide Teams sind „entdeckt".
+  const { markDiscovered } = useProgress();
+  useEffect(() => {
+    if (match) markDiscovered([match.home, match.away]);
+  }, [match, markDiscovered]);
 
   if (!match) {
     return (
@@ -171,7 +179,11 @@ function TeamInfoCard({ code }: { code: string }) {
         <Text style={styles.infoFact}>Mehr Infos folgen bald. ✨</Text>
       )}
 
-      <Button label={`🧭 ${ui.match.exploreCountry}`} variant="grass" onPress={() => router.push('/pass')} />
+      <Button
+        label={`🧭 ${ui.match.exploreCountry}`}
+        variant="grass"
+        onPress={() => router.push({ pathname: '/pass/[code]', params: { code } })}
+      />
     </Card>
   );
 }

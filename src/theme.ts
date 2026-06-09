@@ -12,6 +12,7 @@ export const colors = {
   grassDeep: '#63ad84',
   grassTint: '#e7f5ee',
   coral: '#efa59b',
+  grape: '#9b8fe0',
   grapeTint: '#eee9fb',
 
   // Reward gold — kept rich on purpose (badges, Completed state, match day)

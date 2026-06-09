@@ -52,6 +52,53 @@ export const ui = {
   },
 };
 
+export const pass = {
+  title: 'Mein Reisepass',
+  subtitle: 'Sammle Länder und Abzeichen',
+  stats: { discovered: 'Entdeckt', explored: 'Erkundet', completed: 'Geschafft', badges: 'Abzeichen' },
+  facts: { capital: 'Hauptstadt', population: 'Einwohner', language: 'Sprache', currency: 'Währung', continent: 'Kontinent' },
+  geography: 'Geografie',
+  neighbors: 'Nachbarländer',
+  noNeighbors: 'Insel – keine direkten Nachbarn 🏝️',
+  football: 'Fußball',
+  nickname: 'Spitzname',
+  famousPlayer: 'Star-Spieler',
+  bestWorldCup: 'Beste WM',
+  funFacts: 'Wusstest du?',
+  checklist: 'Dein Fortschritt',
+  cl: { read: 'Steckbrief gelesen', map: 'Auf der Karte gefunden', quiz: 'Quiz bestanden' },
+  findOnMap: '🗺️ Auf der Karte suchen',
+  startQuiz: '❓ Quiz starten',
+  badgeName: (name: string) => `${name}-Entdecker`,
+  badgeHint: 'Schließe alle 3 Aufgaben ab und hol dir das Abzeichen!',
+  states: { unknown: 'Unbekannt', discovered: 'Entdeckt', explored: 'Erkundet', completed: 'Geschafft' },
+  locked: 'Noch nicht entdeckt',
+};
+
+export const quizUi = {
+  title: 'Länder-Quiz',
+  progress: (i: number, n: number) => `Frage ${i} von ${n}`,
+  correct: 'Richtig! 🎉',
+  wrong: 'Fast! Versuch es nochmal. 💪',
+  done: 'Quiz geschafft! 🏆',
+  doneHint: 'Du hast alle Fragen richtig beantwortet.',
+  close: 'Schließen',
+  next: 'Weiter',
+};
+
+export const mapUi = {
+  title: 'Weltkarte',
+  subtitle: 'Tippe ein Land an und entdecke es',
+  legend: { unknown: 'Unbekannt', discovered: 'Entdeckt', explored: 'Erkundet', completed: 'Geschafft' },
+  findTitle: 'Finde das Land! 🔍',
+  findPrompt: (name: string) => `Wo liegt ${name}?`,
+  findStart: '🔍 Finde ein Land',
+  findCorrect: 'Super, gefunden! 🎉',
+  findWrong: 'Daneben – versuch es nochmal!',
+  findDoneAll: 'Du hast schon alle Länder auf der Karte gefunden! 🏅',
+  cancel: 'Abbrechen',
+};
+
 /** Statische Match-Missionen (noch nicht interaktiv). */
 export const matchMissions = [
   { icon: '📍', title: 'Finde das Land auf der Karte' },

@@ -125,7 +125,11 @@ export default function HomeScreen() {
             <Button
               label={`🧭 ${ui.home.exploreCountry}`}
               variant="grass"
-              onPress={() => router.push('/pass')}
+              onPress={() =>
+                germanyNextOpponentCode
+                  ? router.push({ pathname: '/pass/[code]', params: { code: germanyNextOpponentCode } })
+                  : router.push('/pass')
+              }
             />
           </View>
         </Card>
