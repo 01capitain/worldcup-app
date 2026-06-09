@@ -50,11 +50,20 @@ score-prediction app. Feel: travel passport + sticker album.
 - **Schedule** (`/spiele`) — all matches grouped by matchday.
 - **Detail** (`/spiele/[id]`) — header (teams, kickoff+countdown or final score, venue), "Die Teams" with real country facts, 🟡 static missions, 🟡 "Schau-Modus" CTA marked *Bald*.
 
-### 🟡 Placeholders
-- **Pass** (`/pass`) — Country Explorer: placeholder screen only.
-- **Karte** (`/karte`) — World Map: placeholder screen only.
-- Match **missions** — visible but not interactive.
-- **Watching Mode** — not built.
+### ✅ Progress engine (Milestone 0)
+- AsyncStorage store + `ProgressProvider` (`src/state/progress.tsx`); state ladder live (open match → discovered, open passport → explored, found-on-map + quiz → completed); number tracking for Watching Mode.
+
+### ✅ Country Explorer (Milestone A)
+- `/pass` overview (stats + continents via `CountryChip`) + `/pass/[code]` detail (facts, geography, football, fun facts, checklist, badge). Country quiz modal (all-correct, retries). Badge system per `badge-design-system.md` (`badges.ts` + `BadgeView`).
+
+### ✅ World Map (Milestone B)
+- `/karte` stylised continent sticker album (colored by state, legend, shared `ProgressStats`) + "Finde ein Land" challenge (sets found-on-map; deep-linked from passport).
+
+### ✅ Watching Mode (Milestone C)
+- `/spiele/[id]/watch` dark second screen: team toggle, 1–11 trackers (persisted, player names from `rosters.json`), Squad-Spotter badge.
+
+### 🟡 Placeholders / not yet
+- Match **missions** — visible but not interactive (Milestone D).
 
 ---
 
@@ -64,28 +73,28 @@ score-prediction app. Feel: travel passport + sticker album.
 > passport, map, and missions all read/write through it. Then Passport (A) and Map (B), which
 > together make a country reach **Completed** (Explored + found-on-map + quiz).
 
-### Milestone 0 — Persistence + discovery-state engine ⬜ (prerequisite)
+### Milestone 0 — Persistence + discovery-state engine ✅ (prerequisite)
 - **AsyncStorage** progress blob: `{ countries: { [code]: { discovered, explored, foundOnMap, quizPassed } }, badges: [], missions: {}, numbers: {} }`.
 - Derived state per country: `completed` if explored && foundOnMap && quizPassed; else `explored`; else `discovered`; else `unknown`.
 - Actions: `openMatch(id)` → mark home & away **discovered**; `openPassport(code)` → **explored**; `markFoundOnMap(code)`; `markQuizPassed(code)`.
 - React context/provider so all screens read live state.
 
-### Milestone A — Country Explorer (passport) ⬜
+### Milestone A — Country Explorer (passport) ✅
 The richest payoff for the country data we already have.
 - Routes: `/pass` overview (collection by continent + global progress) + `/pass/[code]` detail. Wire existing "Land entdecken" buttons (Home + match detail) to `/pass/[code]`. Opening a detail marks **explored**.
 - Detail: facts grid, geography (neighbors), football section, fun facts, progress checklist, collectible badge.
 - **Quiz** (from `quiz.json`): "Quiz starten" → MC flow, **all correct, unlimited retries**, instant feedback; passing sets `quizPassed`.
 - Checklist → Completed = read facts (explored) **+** found on map **+** quiz passed.
 
-### Milestone B — World Map (stylised collection album) ⬜
+### Milestone B — World Map (stylised collection album) ✅
 - **Continent-grouped sticker grid** (not a precise geo map). Each country sticker colored by state: Unknown→grey, Discovered→blue, Explored→green, Completed→gold.
 - **"Find this country" challenge**: prompt "Wo liegt X?" → Emma picks the right sticker from that continent → sets `foundOnMap`. Doubles as match mission "Land auf der Karte finden".
 - Global progress summary (counts + badges).
 
-### Milestone C — Watching Mode ⬜
+### Milestone C — Watching Mode ✅
 Second-screen live experience from `/spiele/[id]` (CTA currently marked *Bald*).
 - Big 1–11 number trackers per team, tap-to-found, progress saved, badge on full set ("Squad Spotter").
-- 🔶 Decide: full-screen route (`/spiele/[id]/watch`) vs modal.
+- Built as a full-screen route (`/spiele/[id]/watch`).
 
 ### Milestone D — Interactive missions ⬜
 - Refine **each mission type individually** as introduced (decided). Find-country (→ map challenge) and capital (→ quiz/passport) are covered; goalkeeper / shirt-numbers come with Watching Mode.
@@ -103,8 +112,8 @@ Keep the "no live scores" rule, but stop hand-editing finished results once the 
 
 ## 6. Cross-cutting (needed before A–D feel real)
 
-- **Persistence** ✅ decided — **AsyncStorage** (see Milestone 0 for shape). ⬜ to implement.
-- **Discovery-state engine** ✅ decided — rules locked (see Milestone 0). ⬜ to implement.
+- **Persistence** ✅ — **AsyncStorage** store in `src/state/progress.tsx`.
+- **Discovery-state engine** ✅ — implemented in `ProgressProvider`.
 - **Badges model** ⬜ — list of badges + unlock rules + where shown. Follow **[badge-design-system.md](./badge-design-system.md)**. Known so far: per-country "Länder-Abzeichen" (Completed), "Squad Spotter" (all 11 numbers), "Match Master" (all match missions).
 - **Official data refresh scripts** ⬜ — roster refresh exists; add results refresh before the first match and validate it once real finished scores exist.
 - **Fonts** ✅ — **Fredoka** (display: headings, numbers, banners, buttons) + **Nunito** (body), via `@expo-google-fonts`, loaded in `_layout.tsx`, tokens in `theme.ts`. Bundled = identical on iOS/Android.
