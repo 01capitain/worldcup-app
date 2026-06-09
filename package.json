@@ -32,6 +32,7 @@
     "@types/d3-geo": "^3.1.0",
     "@types/react": "~19.1.0",
     "@types/topojson-client": "^3.1.5",
+    "gh-pages": "^6.3.0",
     "typescript": "~5.9.2"
   },
   "scripts": {
@@ -39,7 +40,9 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "predeploy": "expo export --platform web && touch dist/.nojekyll && cp dist/index.html dist/404.html",
+    "deploy": "gh-pages -d dist --dotfiles -b gh-pages -m \"Deploy web build\""
   },
   "private": true
 }
