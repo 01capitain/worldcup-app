@@ -238,7 +238,7 @@ const styles = StyleSheet.create({
   mcard: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 13 },
   mcardFinished: { backgroundColor: '#fbfcfe' },
   mcardTime: {
-    width: 48,
+    width: 64,
     borderRightWidth: 1,
     borderRightColor: colors.line,
     paddingRight: 12,
