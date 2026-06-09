@@ -141,6 +141,7 @@ Keep the "no live scores" rule, but stop hand-editing finished results once the 
 - Onboarding (name entry, pick favourite team — currently hard-coded "Emma").
 - Notifications before Germany matches (Phase 2, needs standalone build).
 - Tournament progression beyond group stage (knockout bracket) — `schedule.json` `stage` field is ready.
+- **Future game: Flaggen-Memory / Flaggen-Zuordnung nach der Gruppenphase** — show upcoming knockout games as country pairings and let Emma drag/select the correct flags for each match. Reinforces country names, flags, and the idea that a match is country/team vs country/team.
 - Sound / haptics on rewards.
 
 ## 9. Phase 2 — getting it onto Emma's phone

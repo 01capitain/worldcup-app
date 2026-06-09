@@ -6,6 +6,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { BadgeView } from '@/components/badge-view';
 import { CountryQuiz } from '@/components/country-quiz';
+import { FindChallenge } from '@/components/find-challenge';
 import { Button, Card, Flag, Pill, SectionTitle } from '@/components/kit';
 import { pass } from '@/content/de';
 import { country, quiz, team } from '@/data';
@@ -17,6 +18,7 @@ export default function PassportDetail() {
   const { code } = useLocalSearchParams<{ code: string }>();
   const { openPassport, markQuizPassed, countryState, progressOf } = useProgress();
   const [quizVisible, setQuizVisible] = useState(false);
+  const [findVisible, setFindVisible] = useState(false);
 
   // Pass geöffnet → „erkundet".
   useEffect(() => {
@@ -145,11 +147,7 @@ export default function PassportDetail() {
             <CheckItem done={!!p.explored} label={pass.cl.read} />
             <CheckItem done={!!p.foundOnMap} label={pass.cl.map} />
             {!p.foundOnMap && (
-              <Button
-                label={pass.findOnMap}
-                variant="sky"
-                onPress={() => router.push({ pathname: '/karte', params: { find: code } })}
-              />
+              <Button label={pass.findOnMap} variant="sky" onPress={() => setFindVisible(true)} />
             )}
             <CheckItem done={!!p.quizPassed} label={pass.cl.quiz} />
             {!p.quizPassed && questions.length > 0 && (
@@ -180,6 +178,8 @@ export default function PassportDetail() {
         onClose={() => setQuizVisible(false)}
         onPassed={() => markQuizPassed(code)}
       />
+
+      <FindChallenge visible={findVisible} code={code} onClose={() => setFindVisible(false)} />
     </View>
   );
 }
