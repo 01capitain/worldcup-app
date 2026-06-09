@@ -51,6 +51,14 @@ export default function TabLayout() {
           tabBarIcon: ({ focused }) => <TabIcon emoji="🗺️" focused={focused} />,
         }}
       />
+      {/* TEMPORÄR: Schrift-Vergleich – nach Entscheidung wieder entfernen */}
+      <Tabs.Screen
+        name="fonts"
+        options={{
+          title: 'Schrift',
+          tabBarIcon: ({ focused }) => <TabIcon emoji="🔤" focused={focused} />,
+        }}
+      />
     </Tabs>
   );
 }
