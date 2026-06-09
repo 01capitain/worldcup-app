@@ -7,9 +7,11 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { Button, Card, Flag, Pill, SectionTitle } from '@/components/kit';
 import { spotlight, ui } from '@/content/de';
 import {
+  country,
   formatGermanDate,
   germanyNextMatch,
   germanyNextOpponent,
+  germanyNextOpponentCode,
   kickoffDate,
   nextMatchDay,
   team,
@@ -134,7 +136,9 @@ export default function HomeScreen() {
           </LinearGradient>
           <View style={styles.spotlightBody}>
             <Text style={styles.spotlightTitle}>{germanyNextOpponent?.name ?? 'Land entdecken'}</Text>
-            <Text style={styles.spotlightFact}>{spotlight.fact}</Text>
+            <Text style={styles.spotlightFact}>
+              {(germanyNextOpponentCode && country(germanyNextOpponentCode)?.funFacts[0]) ?? spotlight.fact}
+            </Text>
             <Button
               label={`🧭 ${ui.home.exploreCountry}`}
               variant="grass"

@@ -6,6 +6,7 @@
  * Spiele referenzieren `home`/`away` (Team-Kürzel) und `venue` (Venue-Key).
  * `date`/`time` sind bereits Europe/Berlin. Spielstände nur bei status "finished".
  */
+import countriesRaw from './countries.json';
 import raw from './schedule.json';
 
 export type Team = { name: string; flag: string; group: string };
@@ -46,6 +47,28 @@ const UNKNOWN_VENUE: Venue = { city: '???', stadium: '???' };
 
 export function team(code: string): Team {
   return data.teams[code] ?? UNKNOWN_TEAM;
+}
+
+export type Country = {
+  continent: string;
+  capital: string;
+  population: string;
+  language: string;
+  currency: string;
+  neighbors: string[];
+  funFacts: string[];
+  football: {
+    nickname: string;
+    famousPlayer: string;
+    bestWorldCup: string;
+    fact: string;
+  };
+};
+const countries = (countriesRaw as { countries: Record<string, Country> }).countries;
+
+/** Länder-Infos per Team-Kürzel; undefined wenn noch nicht erfasst. */
+export function country(code: string): Country | undefined {
+  return countries[code];
 }
 export function venue(key: string): Venue {
   return data.venues[key] ?? UNKNOWN_VENUE;
@@ -92,8 +115,13 @@ export const germanyNextMatch: Match | undefined = data.matches
   .sort(byDateTime)[0];
 
 /** Deutschlands nächster Gegner (für den Länder-Tipp). */
-export const germanyNextOpponent: Team | undefined = germanyNextMatch
-  ? team(germanyNextMatch.home === data.germanyCode ? germanyNextMatch.away : germanyNextMatch.home)
+export const germanyNextOpponentCode: string | undefined = germanyNextMatch
+  ? germanyNextMatch.home === data.germanyCode
+    ? germanyNextMatch.away
+    : germanyNextMatch.home
+  : undefined;
+export const germanyNextOpponent: Team | undefined = germanyNextOpponentCode
+  ? team(germanyNextOpponentCode)
   : undefined;
 
 /** Anstoß als echtes Datum (Berlin = CEST/+02:00 im Turniersommer). */

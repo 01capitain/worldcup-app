@@ -1,0 +1,41 @@
+{
+  "_README": "Länder-Infos, je Land per Team-Kürzel (gleiche Codes wie in schedule.json). name/flag stehen in schedule.json und müssen hier NICHT wiederholt werden. Alle Texte auf Deutsch, kindgerecht. Die Beispiel-Inhalte unten sind PLATZHALTER zum Prüfen/Ersetzen.",
+  "countries": {
+    "GER": {
+      "continent": "Europa",
+      "capital": "Berlin",
+      "population": "84 Mio.",
+      "language": "Deutsch",
+      "currency": "Euro (€)",
+      "neighbors": ["Frankreich", "Polen", "Österreich", "Schweiz", "Niederlande", "Belgien", "Tschechien", "Dänemark", "Luxemburg"],
+      "funFacts": [
+        "Deutschland wurde schon 4-mal Weltmeister! 🏆",
+        "In Deutschland gibt es über 1.500 verschiedene Wurstsorten. 🌭"
+      ],
+      "football": {
+        "nickname": "Die Mannschaft",
+        "famousPlayer": "Toni Kroos",
+        "bestWorldCup": "Weltmeister 1954, 1974, 1990 & 2014",
+        "fact": "Beim WM-Finale 2014 schoss Mario Götze das Siegtor."
+      }
+    },
+    "CUW": {
+      "continent": "Nordamerika (Karibik)",
+      "capital": "Willemstad",
+      "population": "150.000",
+      "language": "Niederländisch, Papiamentu",
+      "currency": "Antillen-Gulden",
+      "neighbors": ["Venezuela (in der Nähe)"],
+      "funFacts": [
+        "Curaçao ist eine kleine Karibikinsel mit bunten Häusern direkt am Meer! 🏝️",
+        "Es ist das kleinste Land bei dieser WM."
+      ],
+      "football": {
+        "nickname": "—",
+        "famousPlayer": "—",
+        "bestWorldCup": "Zum allerersten Mal bei einer WM dabei! 🎉",
+        "fact": "Curaçao hat weniger Einwohner als viele Stadtteile großer Städte."
+      }
+    }
+  }
+}
