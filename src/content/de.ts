@@ -28,7 +28,37 @@ export const ui = {
     hours: 'Std',
     minutes: 'Min',
   },
+  schedule: {
+    title: 'Spielplan',
+    subtitle: 'Alle Spiele der WM',
+  },
+  match: {
+    back: 'Zurück',
+    teams: 'Die Teams',
+    capital: 'Hauptstadt',
+    continent: 'Kontinent',
+    missions: 'Missionen',
+    missionsReward: 'Schließe alle Missionen ab und hol dir ein Abzeichen! 🏅',
+    watching: 'Schau-Modus',
+    watchingDesc: 'Großer Zweitbildschirm: Trikotnummern antippen, während du das Spiel schaust.',
+    soon: 'Bald',
+    result: 'Endstand',
+    kickoff: 'Anstoß',
+    exploreCountry: 'Land entdecken',
+    notFound: 'Spiel nicht gefunden.',
+    days: 'Tage',
+    hours: 'Std',
+    minutes: 'Min',
+  },
 };
+
+/** Statische Match-Missionen (noch nicht interaktiv). */
+export const matchMissions = [
+  { icon: '📍', title: 'Finde das Land auf der Karte' },
+  { icon: '🏙️', title: 'Lerne die Hauptstadt' },
+  { icon: '🧤', title: 'Entdecke den Torwart' },
+  { icon: '🔢', title: 'Finde 5 Trikotnummern' },
+];
 
 export const spotlight = {
   // Land + Fakten kommen später aus einem Länder-Datensatz; Land = Deutschlands nächster Gegner.

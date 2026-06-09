@@ -1,6 +1,294 @@
 {
-  "_README": "Länder-Infos, je Land per Team-Kürzel (gleiche Codes wie in schedule.json). name/flag stehen in schedule.json und müssen hier NICHT wiederholt werden. Alle Texte auf Deutsch, kindgerecht. Die Beispiel-Inhalte unten sind PLATZHALTER zum Prüfen/Ersetzen.",
+  "_README": "Länder-Infos, je Land per Team-Kürzel (gleiche Codes wie in schedule.json). name/flag stehen in schedule.json und müssen hier NICHT wiederholt werden. Alle Texte auf Deutsch, kindgerecht.",
   "countries": {
+    "MEX": {
+      "continent": "Nordamerika",
+      "capital": "Mexiko-Stadt",
+      "population": "130 Mio.",
+      "language": "Spanisch",
+      "currency": "Mexikanischer Peso ($)",
+      "neighbors": ["USA", "Guatemala", "Belize"],
+      "funFacts": [
+        "Mexiko-Stadt liegt sehr hoch in den Bergen, höher als viele Skiorte. ⛰️",
+        "Tacos, Kakao und Mais gehören zu Mexikos bekanntesten Leckereien. 🌮"
+      ],
+      "football": {
+        "nickname": "El Tri",
+        "famousPlayer": "Hugo Sánchez",
+        "bestWorldCup": "Viertelfinale 1970 & 1986",
+        "fact": "Mexiko ist 2026 Gastgeber: Deshalb spielen dort auch viele Teams aus anderen Ländern."
+      }
+    },
+    "KOR": {
+      "continent": "Asien",
+      "capital": "Seoul",
+      "population": "52 Mio.",
+      "language": "Koreanisch",
+      "currency": "Won (₩)",
+      "neighbors": ["Nordkorea"],
+      "funFacts": [
+        "In Südkorea gibt es superschnelles Internet und riesige Gaming-Turniere. 🎮",
+        "Kimchi ist ein berühmtes, würziges Gemüsegericht. 🥬"
+      ],
+      "football": {
+        "nickname": "Taegeuk Warriors",
+        "famousPlayer": "Son Heung-min",
+        "bestWorldCup": "4. Platz 2002",
+        "fact": "2002 feierte Südkorea zu Hause ein Fußballmärchen und kam bis ins Halbfinale."
+      }
+    },
+    "RSA": {
+      "continent": "Afrika",
+      "capital": "Pretoria, Kapstadt und Bloemfontein",
+      "population": "63 Mio.",
+      "language": "11 Amtssprachen, zum Beispiel Zulu, Xhosa und Englisch",
+      "currency": "Rand (R)",
+      "neighbors": ["Namibia", "Botswana", "Simbabwe", "Mosambik", "Eswatini", "Lesotho"],
+      "funFacts": [
+        "Südafrika hat drei Hauptstädte, weil Regierung, Parlament und Gerichte an verschiedenen Orten sind. 🏛️",
+        "Lesotho liegt komplett wie eine Insel aus Land in Südafrika."
+      ],
+      "football": {
+        "nickname": "Bafana Bafana",
+        "famousPlayer": "Benni McCarthy",
+        "bestWorldCup": "Gruppenphase 1998, 2002 & 2010",
+        "fact": "2010 war Südafrika das erste afrikanische Land, das eine Fußball-WM ausrichtete."
+      }
+    },
+    "CZE": {
+      "continent": "Europa",
+      "capital": "Prag",
+      "population": "11 Mio.",
+      "language": "Tschechisch",
+      "currency": "Tschechische Krone (Kč)",
+      "neighbors": ["Deutschland", "Polen", "Slowakei", "Österreich"],
+      "funFacts": [
+        "Prag hat eine sehr alte Burg, die über der Stadt steht. 🏰",
+        "In Tschechien gibt es viele Burgen und Schlösser."
+      ],
+      "football": {
+        "nickname": "Nároďák",
+        "famousPlayer": "Pavel Nedvěd",
+        "bestWorldCup": "Als Tschechoslowakei Vizeweltmeister 1934 & 1962",
+        "fact": "Tschechien und die Slowakei waren früher ein gemeinsames Land: die Tschechoslowakei."
+      }
+    },
+    "CAN": {
+      "continent": "Nordamerika",
+      "capital": "Ottawa",
+      "population": "41 Mio.",
+      "language": "Englisch und Französisch",
+      "currency": "Kanadischer Dollar ($)",
+      "neighbors": ["USA"],
+      "funFacts": [
+        "Kanada ist nach Fläche das zweitgrößte Land der Erde. 🗺️",
+        "Auf der Flagge ist ein Ahornblatt zu sehen. 🍁"
+      ],
+      "football": {
+        "nickname": "The Canucks",
+        "famousPlayer": "Alphonso Davies",
+        "bestWorldCup": "Gruppenphase 1986 & 2022",
+        "fact": "Kanada ist 2026 Gastgeber; trotzdem spielt seine Nationalmannschaft wie alle anderen um Punkte."
+      }
+    },
+    "SUI": {
+      "continent": "Europa",
+      "capital": "Bern",
+      "population": "9 Mio.",
+      "language": "Deutsch, Französisch, Italienisch und Rätoromanisch",
+      "currency": "Schweizer Franken (CHF)",
+      "neighbors": ["Deutschland", "Frankreich", "Italien", "Österreich", "Liechtenstein"],
+      "funFacts": [
+        "In der Schweiz gibt es viele hohe Alpenberge. 🏔️",
+        "Viele Züge fahren dort durch lange Tunnel mitten durch die Berge."
+      ],
+      "football": {
+        "nickname": "Nati",
+        "famousPlayer": "Granit Xhaka",
+        "bestWorldCup": "Viertelfinale 1934, 1938 & 1954",
+        "fact": "Die Schweizer Nati bringt Spieler aus mehreren Sprachregionen zusammen."
+      }
+    },
+    "QAT": {
+      "continent": "Asien",
+      "capital": "Doha",
+      "population": "3 Mio.",
+      "language": "Arabisch",
+      "currency": "Katar-Riyal (ر.ق)",
+      "neighbors": ["Saudi-Arabien"],
+      "funFacts": [
+        "Katar liegt auf einer kleinen Halbinsel am Persischen Golf. 🌊",
+        "In der Wüste kann es tagsüber sehr heiß werden."
+      ],
+      "football": {
+        "nickname": "The Maroons",
+        "famousPlayer": "Akram Afif",
+        "bestWorldCup": "Gruppenphase 2022",
+        "fact": "Katar war 2022 Gastgeber der WM; viele Fans reisten dafür in ein sehr kleines Land."
+      }
+    },
+    "BIH": {
+      "continent": "Europa",
+      "capital": "Sarajevo",
+      "population": "3 Mio.",
+      "language": "Bosnisch, Kroatisch und Serbisch",
+      "currency": "Konvertible Mark (KM)",
+      "neighbors": ["Kroatien", "Serbien", "Montenegro"],
+      "funFacts": [
+        "Sarajevo war 1984 Gastgeber der Olympischen Winterspiele. ❄️",
+        "Das Land hat Berge, Flüsse und ein kleines Stück Küste."
+      ],
+      "football": {
+        "nickname": "Zmajevi",
+        "famousPlayer": "Edin Džeko",
+        "bestWorldCup": "Gruppenphase 2014",
+        "fact": "Zmajevi bedeutet Drachen: ein starker Spitzname für ein Team."
+      }
+    },
+    "BRA": {
+      "continent": "Südamerika",
+      "capital": "Brasília",
+      "population": "212 Mio.",
+      "language": "Portugiesisch",
+      "currency": "Real (R$)",
+      "neighbors": ["Argentinien", "Bolivien", "Kolumbien", "Französisch-Guayana", "Guyana", "Paraguay", "Peru", "Suriname", "Uruguay", "Venezuela"],
+      "funFacts": [
+        "Brasilien ist das größte Land Südamerikas. 🌎",
+        "Im Amazonas-Regenwald leben unglaublich viele Pflanzen und Tiere."
+      ],
+      "football": {
+        "nickname": "Seleção",
+        "famousPlayer": "Pelé",
+        "bestWorldCup": "Weltmeister 1958, 1962, 1970, 1994 & 2002",
+        "fact": "Brasilien ist das einzige Land, das bisher bei jeder Männer-WM dabei war."
+      }
+    },
+    "MAR": {
+      "continent": "Afrika",
+      "capital": "Rabat",
+      "population": "38 Mio.",
+      "language": "Arabisch und Amazigh",
+      "currency": "Marokkanischer Dirham (DH)",
+      "neighbors": ["Algerien", "Westsahara"],
+      "funFacts": [
+        "In Marokko gibt es Wüste, Berge und Städte mit bunten Märkten. 🕌",
+        "Der Atlas ist ein langes Gebirge quer durch das Land."
+      ],
+      "football": {
+        "nickname": "Atlas-Löwen",
+        "famousPlayer": "Achraf Hakimi",
+        "bestWorldCup": "4. Platz 2022",
+        "fact": "Marokko war 2022 das erste afrikanische Team in einem WM-Halbfinale."
+      }
+    },
+    "SCO": {
+      "continent": "Europa",
+      "capital": "Edinburgh",
+      "population": "5,5 Mio.",
+      "language": "Englisch, Schottisch-Gälisch und Scots",
+      "currency": "Pfund Sterling (£)",
+      "neighbors": ["England"],
+      "funFacts": [
+        "Schottland ist Teil des Vereinigten Königreichs, hat im Fußball aber ein eigenes Team. ⚽",
+        "Dudelsäcke und Karomuster sind dort sehr bekannt."
+      ],
+      "football": {
+        "nickname": "Tartan Army",
+        "famousPlayer": "Kenny Dalglish",
+        "bestWorldCup": "Mehrfach Gruppenphase",
+        "fact": "Bei der WM spielen Fußballverbände: Darum können England und Schottland getrennt antreten."
+      }
+    },
+    "HAI": {
+      "continent": "Nordamerika (Karibik)",
+      "capital": "Port-au-Prince",
+      "population": "12 Mio.",
+      "language": "Haitianisch-Kreolisch und Französisch",
+      "currency": "Gourde (G)",
+      "neighbors": ["Dominikanische Republik"],
+      "funFacts": [
+        "Haiti teilt sich eine große Karibikinsel mit der Dominikanischen Republik. 🏝️",
+        "Haitianisch-Kreolisch wird von fast allen Menschen dort gesprochen."
+      ],
+      "football": {
+        "nickname": "Les Grenadiers",
+        "famousPlayer": "Emmanuel Sanon",
+        "bestWorldCup": "Gruppenphase 1974",
+        "fact": "Emmanuel Sanon schoss 1974 Haitis erstes WM-Tor."
+      }
+    },
+    "USA": {
+      "continent": "Nordamerika",
+      "capital": "Washington, D.C.",
+      "population": "335 Mio.",
+      "language": "Englisch",
+      "currency": "US-Dollar ($)",
+      "neighbors": ["Kanada", "Mexiko"],
+      "funFacts": [
+        "Die USA haben 50 Bundesstaaten: Staaten sind dort Teile eines Landes. 🧩",
+        "2026 wird in vielen US-Städten gespielt, obwohl die Teams aus der ganzen Welt kommen."
+      ],
+      "football": {
+        "nickname": "USMNT",
+        "famousPlayer": "Christian Pulisic",
+        "bestWorldCup": "3. Platz 1930",
+        "fact": "Die USA sind 2026 Gastgeber zusammen mit Kanada und Mexiko."
+      }
+    },
+    "AUS": {
+      "continent": "Ozeanien",
+      "capital": "Canberra",
+      "population": "27 Mio.",
+      "language": "Englisch",
+      "currency": "Australischer Dollar ($)",
+      "neighbors": ["Kein Land direkt, nur Meer"],
+      "funFacts": [
+        "Australien ist gleichzeitig Land und Kontinent. 🦘",
+        "Viele Menschen leben an der Küste, weil das Landesinnere sehr trocken ist."
+      ],
+      "football": {
+        "nickname": "Socceroos",
+        "famousPlayer": "Tim Cahill",
+        "bestWorldCup": "Achtelfinale 2006 & 2022",
+        "fact": "Australien spielt in der asiatischen Fußball-Qualifikation, obwohl es geografisch zu Ozeanien gehört."
+      }
+    },
+    "PAR": {
+      "continent": "Südamerika",
+      "capital": "Asunción",
+      "population": "7 Mio.",
+      "language": "Spanisch und Guaraní",
+      "currency": "Guaraní (₲)",
+      "neighbors": ["Argentinien", "Bolivien", "Brasilien"],
+      "funFacts": [
+        "Paraguay hat keinen Meeresstrand, aber große Flüsse. 🚤",
+        "Guaraní ist sowohl eine Sprache als auch der Name der Währung."
+      ],
+      "football": {
+        "nickname": "La Albirroja",
+        "famousPlayer": "Roque Santa Cruz",
+        "bestWorldCup": "Viertelfinale 2010",
+        "fact": "Paraguay ist oft für sehr kämpferische und gut organisierte Teams bekannt."
+      }
+    },
+    "TUR": {
+      "continent": "Europa und Asien",
+      "capital": "Ankara",
+      "population": "86 Mio.",
+      "language": "Türkisch",
+      "currency": "Türkische Lira (₺)",
+      "neighbors": ["Griechenland", "Bulgarien", "Georgien", "Armenien", "Aserbaidschan", "Iran", "Irak", "Syrien"],
+      "funFacts": [
+        "Istanbul liegt auf zwei Kontinenten: Europa und Asien. 🌉",
+        "In der Türkei gibt es sehr laute und bunte Fußballfans."
+      ],
+      "football": {
+        "nickname": "Ay-Yıldızlılar",
+        "famousPlayer": "Hakan Şükür",
+        "bestWorldCup": "3. Platz 2002",
+        "fact": "2002 gewann die Türkei das Spiel um Platz drei."
+      }
+    },
     "GER": {
       "continent": "Europa",
       "capital": "Berlin",
@@ -9,32 +297,572 @@
       "currency": "Euro (€)",
       "neighbors": ["Frankreich", "Polen", "Österreich", "Schweiz", "Niederlande", "Belgien", "Tschechien", "Dänemark", "Luxemburg"],
       "funFacts": [
-        "Deutschland wurde schon 4-mal Weltmeister! 🏆",
-        "In Deutschland gibt es über 1.500 verschiedene Wurstsorten. 🌭"
+        "Deutschland hat 16 Bundesländer: Das sind Teile eines Landes, keine eigenen WM-Teams. 🧩",
+        "Berlin ist eine Stadt und die Hauptstadt; Deutschland ist das Land."
       ],
       "football": {
         "nickname": "Die Mannschaft",
         "famousPlayer": "Toni Kroos",
         "bestWorldCup": "Weltmeister 1954, 1974, 1990 & 2014",
-        "fact": "Beim WM-Finale 2014 schoss Mario Götze das Siegtor."
+        "fact": "Beim WM-Finale 2014 schoss Mario Götze in der Verlängerung das Siegtor."
+      }
+    },
+    "ECU": {
+      "continent": "Südamerika",
+      "capital": "Quito",
+      "population": "18 Mio.",
+      "language": "Spanisch",
+      "currency": "US-Dollar ($)",
+      "neighbors": ["Kolumbien", "Peru"],
+      "funFacts": [
+        "Ecuador heißt so, weil der Äquator durch das Land läuft. 🌍",
+        "Die Galápagos-Inseln gehören zu Ecuador."
+      ],
+      "football": {
+        "nickname": "La Tri",
+        "famousPlayer": "Antonio Valencia",
+        "bestWorldCup": "Achtelfinale 2006",
+        "fact": "Viele Heimspiele in Quito sind besonders schwer, weil die Stadt hoch in den Anden liegt."
+      }
+    },
+    "CIV": {
+      "continent": "Afrika",
+      "capital": "Yamoussoukro",
+      "population": "31 Mio.",
+      "language": "Französisch",
+      "currency": "CFA-Franc (CFA)",
+      "neighbors": ["Liberia", "Guinea", "Mali", "Burkina Faso", "Ghana"],
+      "funFacts": [
+        "Die Elfenbeinküste ist einer der größten Kakao-Produzenten der Welt. 🍫",
+        "Viele Kinder kennen Kakao als Anfang von Schokolade."
+      ],
+      "football": {
+        "nickname": "Die Elefanten",
+        "famousPlayer": "Didier Drogba",
+        "bestWorldCup": "Gruppenphase 2006, 2010 & 2014",
+        "fact": "Didier Drogba war ein riesiger Star und half, Fußballfans im ganzen Land zu begeistern."
       }
     },
     "CUW": {
       "continent": "Nordamerika (Karibik)",
       "capital": "Willemstad",
       "population": "150.000",
-      "language": "Niederländisch, Papiamentu",
-      "currency": "Antillen-Gulden",
-      "neighbors": ["Venezuela (in der Nähe)"],
+      "language": "Papiamentu, Niederländisch und Englisch",
+      "currency": "Karibischer Gulden (Cg)",
+      "neighbors": ["Kein Land direkt, nur Meer", "Venezuela liegt in der Nähe"],
       "funFacts": [
-        "Curaçao ist eine kleine Karibikinsel mit bunten Häusern direkt am Meer! 🏝️",
-        "Es ist das kleinste Land bei dieser WM."
+        "Curaçao ist eine kleine Karibikinsel mit bunten Häusern direkt am Meer. 🏝️",
+        "Es gehört zum Königreich der Niederlande, hat aber eine eigene Fußball-Nationalmannschaft."
       ],
       "football": {
-        "nickname": "—",
-        "famousPlayer": "—",
-        "bestWorldCup": "Zum allerersten Mal bei einer WM dabei! 🎉",
-        "fact": "Curaçao hat weniger Einwohner als viele Stadtteile großer Städte."
+        "nickname": "La Familia Azul",
+        "famousPlayer": "Leandro Bacuna",
+        "bestWorldCup": "Erste WM-Teilnahme 2026",
+        "fact": "Curaçao zeigt gut: Im Fußball kann auch ein sehr kleiner Ort ein eigenes Team haben."
+      }
+    },
+    "NED": {
+      "continent": "Europa",
+      "capital": "Amsterdam",
+      "population": "18 Mio.",
+      "language": "Niederländisch",
+      "currency": "Euro (€)",
+      "neighbors": ["Deutschland", "Belgien"],
+      "funFacts": [
+        "Viele Teile der Niederlande liegen sehr niedrig, manche sogar unter dem Meeresspiegel. 🌊",
+        "Fahrräder sind dort ein besonders wichtiges Verkehrsmittel. 🚲"
+      ],
+      "football": {
+        "nickname": "Oranje",
+        "famousPlayer": "Johan Cruyff",
+        "bestWorldCup": "Vizeweltmeister 1974, 1978 & 2010",
+        "fact": "Die Fans tragen oft Orange, obwohl die Flagge rot-weiß-blau ist."
+      }
+    },
+    "JPN": {
+      "continent": "Asien",
+      "capital": "Tokio",
+      "population": "124 Mio.",
+      "language": "Japanisch",
+      "currency": "Yen (¥)",
+      "neighbors": ["Kein Land direkt, nur Meer"],
+      "funFacts": [
+        "Japan besteht aus vielen Inseln. 🗾",
+        "Shinkansen-Züge sind sehr schnelle Züge mit spitzer Nase. 🚄"
+      ],
+      "football": {
+        "nickname": "Samurai Blue",
+        "famousPlayer": "Hidetoshi Nakata",
+        "bestWorldCup": "Achtelfinale 2002, 2010, 2018 & 2022",
+        "fact": "Japanische Fans sind dafür bekannt, nach Spielen ihren Block sauber zu verlassen."
+      }
+    },
+    "TUN": {
+      "continent": "Afrika",
+      "capital": "Tunis",
+      "population": "12 Mio.",
+      "language": "Arabisch",
+      "currency": "Tunesischer Dinar (د.ت)",
+      "neighbors": ["Algerien", "Libyen"],
+      "funFacts": [
+        "Tunesien liegt am Mittelmeer und hat auch Wüste. 🏖️",
+        "Die alte Stadt Karthago lag in der Nähe des heutigen Tunis."
+      ],
+      "football": {
+        "nickname": "Adler von Karthago",
+        "famousPlayer": "Wahbi Khazri",
+        "bestWorldCup": "Mehrfach Gruppenphase",
+        "fact": "Der Spitzname erinnert an die alte Stadt Karthago."
+      }
+    },
+    "SWE": {
+      "continent": "Europa",
+      "capital": "Stockholm",
+      "population": "11 Mio.",
+      "language": "Schwedisch",
+      "currency": "Schwedische Krone (kr)",
+      "neighbors": ["Norwegen", "Finnland"],
+      "funFacts": [
+        "In Nordschweden kann man im Sommer sehr lange helle Nächte erleben. ☀️",
+        "Schweden hat viele Wälder und Seen."
+      ],
+      "football": {
+        "nickname": "Blågult",
+        "famousPlayer": "Zlatan Ibrahimović",
+        "bestWorldCup": "Vizeweltmeister 1958",
+        "fact": "Blågult bedeutet Blau-Gelb, die Farben der schwedischen Flagge."
+      }
+    },
+    "BEL": {
+      "continent": "Europa",
+      "capital": "Brüssel",
+      "population": "12 Mio.",
+      "language": "Niederländisch, Französisch und Deutsch",
+      "currency": "Euro (€)",
+      "neighbors": ["Frankreich", "Deutschland", "Luxemburg", "Niederlande"],
+      "funFacts": [
+        "Belgien ist berühmt für Waffeln, Pommes und Schokolade. 🧇",
+        "In Brüssel sitzen wichtige Einrichtungen der Europäischen Union."
+      ],
+      "football": {
+        "nickname": "Rote Teufel",
+        "famousPlayer": "Kevin De Bruyne",
+        "bestWorldCup": "3. Platz 2018",
+        "fact": "Belgien hat drei Amtssprachen, aber die Fußballfans jubeln für ein gemeinsames Team."
+      }
+    },
+    "IRN": {
+      "continent": "Asien",
+      "capital": "Teheran",
+      "population": "90 Mio.",
+      "language": "Persisch",
+      "currency": "Iranischer Rial (﷼)",
+      "neighbors": ["Irak", "Türkei", "Armenien", "Aserbaidschan", "Turkmenistan", "Afghanistan", "Pakistan"],
+      "funFacts": [
+        "Iran hat hohe Berge, Wüsten und alte Städte. 🏜️",
+        "Persische Teppiche sind auf der ganzen Welt bekannt."
+      ],
+      "football": {
+        "nickname": "Team Melli",
+        "famousPlayer": "Ali Daei",
+        "bestWorldCup": "Mehrfach Gruppenphase",
+        "fact": "Ali Daei war lange einer der erfolgreichsten Torschützen im Nationalteam-Fußball."
+      }
+    },
+    "EGY": {
+      "continent": "Afrika",
+      "capital": "Kairo",
+      "population": "112 Mio.",
+      "language": "Arabisch",
+      "currency": "Ägyptisches Pfund (£)",
+      "neighbors": ["Libyen", "Sudan", "Israel", "Palästinensische Gebiete"],
+      "funFacts": [
+        "Die Pyramiden von Gizeh stehen in Ägypten. 🔺",
+        "Der Nil ist einer der längsten Flüsse der Erde."
+      ],
+      "football": {
+        "nickname": "Die Pharaonen",
+        "famousPlayer": "Mohamed Salah",
+        "bestWorldCup": "Gruppenphase 1934, 1990 & 2018",
+        "fact": "Der Spitzname passt zu den berühmten Pharaonen aus dem alten Ägypten."
+      }
+    },
+    "NZL": {
+      "continent": "Ozeanien",
+      "capital": "Wellington",
+      "population": "5 Mio.",
+      "language": "Englisch und Māori",
+      "currency": "Neuseeland-Dollar ($)",
+      "neighbors": ["Kein Land direkt, nur Meer"],
+      "funFacts": [
+        "Neuseeland besteht aus zwei großen Hauptinseln und vielen kleineren Inseln. 🏝️",
+        "Der Kiwi ist ein Vogel und auch ein Spitzname für Menschen aus Neuseeland."
+      ],
+      "football": {
+        "nickname": "All Whites",
+        "famousPlayer": "Chris Wood",
+        "bestWorldCup": "Gruppenphase 1982 & 2010",
+        "fact": "2010 schied Neuseeland ungeschlagen aus: drei Spiele, drei Unentschieden."
+      }
+    },
+    "ESP": {
+      "continent": "Europa",
+      "capital": "Madrid",
+      "population": "49 Mio.",
+      "language": "Spanisch",
+      "currency": "Euro (€)",
+      "neighbors": ["Portugal", "Frankreich", "Andorra", "Gibraltar", "Marokko"],
+      "funFacts": [
+        "Spanien hat auch Inselgruppen wie die Kanaren und die Balearen. 🏖️",
+        "In vielen spanischen Städten gibt es große Plätze für Feste und Märkte."
+      ],
+      "football": {
+        "nickname": "La Roja",
+        "famousPlayer": "Andrés Iniesta",
+        "bestWorldCup": "Weltmeister 2010",
+        "fact": "Andrés Iniesta schoss 2010 im Finale das Siegtor für Spanien."
+      }
+    },
+    "URU": {
+      "continent": "Südamerika",
+      "capital": "Montevideo",
+      "population": "3,5 Mio.",
+      "language": "Spanisch",
+      "currency": "Uruguayischer Peso ($)",
+      "neighbors": ["Argentinien", "Brasilien"],
+      "funFacts": [
+        "Uruguay ist eines der kleineren Länder Südamerikas. 🌎",
+        "Viele Menschen leben in oder nahe der Hauptstadt Montevideo."
+      ],
+      "football": {
+        "nickname": "La Celeste",
+        "famousPlayer": "Luis Suárez",
+        "bestWorldCup": "Weltmeister 1930 & 1950",
+        "fact": "Uruguay gewann 1930 die allererste Fußball-WM."
+      }
+    },
+    "KSA": {
+      "continent": "Asien",
+      "capital": "Riad",
+      "population": "34 Mio.",
+      "language": "Arabisch",
+      "currency": "Saudi-Riyal (﷼)",
+      "neighbors": ["Jordanien", "Irak", "Kuwait", "Katar", "Vereinigte Arabische Emirate", "Oman", "Jemen", "Bahrain"],
+      "funFacts": [
+        "Ein großer Teil Saudi-Arabiens ist Wüste. 🏜️",
+        "Riad ist eine sehr große Stadt mitten im Land."
+      ],
+      "football": {
+        "nickname": "Grüne Falken",
+        "famousPlayer": "Sami Al-Jaber",
+        "bestWorldCup": "Achtelfinale 1994",
+        "fact": "2022 gewann Saudi-Arabien überraschend gegen den späteren Weltmeister Argentinien."
+      }
+    },
+    "CPV": {
+      "continent": "Afrika",
+      "capital": "Praia",
+      "population": "600.000",
+      "language": "Portugiesisch und Kapverdisches Kreol",
+      "currency": "Kap-Verde-Escudo (Esc)",
+      "neighbors": ["Kein Land direkt, nur Meer"],
+      "funFacts": [
+        "Kap Verde ist ein Inselstaat im Atlantik vor Afrika. 🏝️",
+        "Die Inseln sind vulkanisch entstanden."
+      ],
+      "football": {
+        "nickname": "Blaue Haie",
+        "famousPlayer": "Ryan Mendes",
+        "bestWorldCup": "Erste WM-Teilnahme 2026",
+        "fact": "Kap Verde zeigt, dass auch kleine Inselstaaten große Fußballträume haben."
+      }
+    },
+    "FRA": {
+      "continent": "Europa",
+      "capital": "Paris",
+      "population": "68 Mio.",
+      "language": "Französisch",
+      "currency": "Euro (€)",
+      "neighbors": ["Belgien", "Luxemburg", "Deutschland", "Schweiz", "Italien", "Monaco", "Spanien", "Andorra"],
+      "funFacts": [
+        "Der Eiffelturm steht in Paris. 🗼",
+        "Frankreich hat auch Gebiete weit weg von Europa, zum Beispiel in der Karibik."
+      ],
+      "football": {
+        "nickname": "Les Bleus",
+        "famousPlayer": "Kylian Mbappé",
+        "bestWorldCup": "Weltmeister 1998 & 2018",
+        "fact": "Mbappé schoss im WM-Finale 2022 drei Tore, obwohl Frankreich das Spiel verlor."
+      }
+    },
+    "SEN": {
+      "continent": "Afrika",
+      "capital": "Dakar",
+      "population": "18 Mio.",
+      "language": "Französisch",
+      "currency": "CFA-Franc (CFA)",
+      "neighbors": ["Mauretanien", "Mali", "Guinea", "Guinea-Bissau", "Gambia"],
+      "funFacts": [
+        "Gambia liegt wie ein schmaler Streifen fast ganz in Senegal. 🗺️",
+        "Dakar liegt direkt am Atlantik."
+      ],
+      "football": {
+        "nickname": "Löwen der Teranga",
+        "famousPlayer": "Sadio Mané",
+        "bestWorldCup": "Viertelfinale 2002",
+        "fact": "2002 besiegte Senegal im Eröffnungsspiel den damaligen Weltmeister Frankreich."
+      }
+    },
+    "NOR": {
+      "continent": "Europa",
+      "capital": "Oslo",
+      "population": "5,6 Mio.",
+      "language": "Norwegisch",
+      "currency": "Norwegische Krone (kr)",
+      "neighbors": ["Schweden", "Finnland", "Russland"],
+      "funFacts": [
+        "Norwegen hat viele tiefe Fjorde: Meeresarme zwischen Bergen. 🏞️",
+        "Im Norden kann man im Winter manchmal Polarlichter sehen."
+      ],
+      "football": {
+        "nickname": "Løvene",
+        "famousPlayer": "Erling Haaland",
+        "bestWorldCup": "Achtelfinale 1998",
+        "fact": "Erling Haaland ist für seine vielen Tore und seinen starken Antritt bekannt."
+      }
+    },
+    "IRQ": {
+      "continent": "Asien",
+      "capital": "Bagdad",
+      "population": "46 Mio.",
+      "language": "Arabisch und Kurdisch",
+      "currency": "Irakischer Dinar (ع.د)",
+      "neighbors": ["Türkei", "Iran", "Kuwait", "Saudi-Arabien", "Jordanien", "Syrien"],
+      "funFacts": [
+        "Zwischen Euphrat und Tigris entstanden sehr alte Städte. 🏛️",
+        "Bagdad war früher ein wichtiges Zentrum für Wissen und Bücher."
+      ],
+      "football": {
+        "nickname": "Löwen von Mesopotamien",
+        "famousPlayer": "Younis Mahmoud",
+        "bestWorldCup": "Gruppenphase 1986",
+        "fact": "Mesopotamien heißt ungefähr 'Land zwischen zwei Flüssen'."
+      }
+    },
+    "ARG": {
+      "continent": "Südamerika",
+      "capital": "Buenos Aires",
+      "population": "46 Mio.",
+      "language": "Spanisch",
+      "currency": "Argentinischer Peso ($)",
+      "neighbors": ["Chile", "Bolivien", "Paraguay", "Brasilien", "Uruguay"],
+      "funFacts": [
+        "Argentinien reicht von heißen Regionen bis weit in den kühlen Süden Patagoniens. 🧭",
+        "Tango-Musik und Fußball sind dort sehr wichtig."
+      ],
+      "football": {
+        "nickname": "La Albiceleste",
+        "famousPlayer": "Lionel Messi",
+        "bestWorldCup": "Weltmeister 1978, 1986 & 2022",
+        "fact": "Messi führte Argentinien 2022 zum WM-Titel."
+      }
+    },
+    "AUT": {
+      "continent": "Europa",
+      "capital": "Wien",
+      "population": "9 Mio.",
+      "language": "Deutsch",
+      "currency": "Euro (€)",
+      "neighbors": ["Deutschland", "Tschechien", "Slowakei", "Ungarn", "Slowenien", "Italien", "Schweiz", "Liechtenstein"],
+      "funFacts": [
+        "Österreich hat viele Alpenberge und Wintersportorte. ⛷️",
+        "Wien ist berühmt für Musik, alte Gebäude und Sachertorte."
+      ],
+      "football": {
+        "nickname": "Das Nationalteam",
+        "famousPlayer": "David Alaba",
+        "bestWorldCup": "3. Platz 1954",
+        "fact": "Österreich und Deutschland sind Nachbarn, treten bei der WM aber als eigene Länder an."
+      }
+    },
+    "ALG": {
+      "continent": "Afrika",
+      "capital": "Algier",
+      "population": "47 Mio.",
+      "language": "Arabisch und Amazigh",
+      "currency": "Algerischer Dinar (دج)",
+      "neighbors": ["Tunesien", "Libyen", "Niger", "Mali", "Mauretanien", "Westsahara", "Marokko"],
+      "funFacts": [
+        "Algerien ist das größte Land Afrikas. 🗺️",
+        "Ein großer Teil des Landes liegt in der Sahara."
+      ],
+      "football": {
+        "nickname": "Wüstenfüchse",
+        "famousPlayer": "Riyad Mahrez",
+        "bestWorldCup": "Achtelfinale 2014",
+        "fact": "2014 brachte Algerien Deutschland im Achtelfinale bis in die Verlängerung."
+      }
+    },
+    "JOR": {
+      "continent": "Asien",
+      "capital": "Amman",
+      "population": "11 Mio.",
+      "language": "Arabisch",
+      "currency": "Jordanischer Dinar (د.ا)",
+      "neighbors": ["Syrien", "Irak", "Saudi-Arabien", "Israel", "Palästinensische Gebiete"],
+      "funFacts": [
+        "Die Felsenstadt Petra ist eine der berühmtesten Sehenswürdigkeiten Jordaniens. 🏛️",
+        "Im Toten Meer kann man besonders leicht im Wasser treiben."
+      ],
+      "football": {
+        "nickname": "Al-Nashama",
+        "famousPlayer": "Musa Al-Taamari",
+        "bestWorldCup": "Erste WM-Teilnahme 2026",
+        "fact": "Jordanien zeigt, wie groß eine erste WM für ein ganzes Land sein kann."
+      }
+    },
+    "POR": {
+      "continent": "Europa",
+      "capital": "Lissabon",
+      "population": "10 Mio.",
+      "language": "Portugiesisch",
+      "currency": "Euro (€)",
+      "neighbors": ["Spanien"],
+      "funFacts": [
+        "Portugal liegt am Atlantik ganz im Westen Europas. 🌊",
+        "Die Azoren und Madeira gehören auch zu Portugal."
+      ],
+      "football": {
+        "nickname": "Seleção das Quinas",
+        "famousPlayer": "Cristiano Ronaldo",
+        "bestWorldCup": "3. Platz 1966",
+        "fact": "Cristiano Ronaldo traf bei fünf verschiedenen Weltmeisterschaften."
+      }
+    },
+    "COL": {
+      "continent": "Südamerika",
+      "capital": "Bogotá",
+      "population": "52 Mio.",
+      "language": "Spanisch",
+      "currency": "Kolumbianischer Peso ($)",
+      "neighbors": ["Panama", "Venezuela", "Brasilien", "Peru", "Ecuador"],
+      "funFacts": [
+        "Kolumbien hat Küsten am Pazifik und an der Karibik. 🌊",
+        "In den Anden liegen viele Städte sehr hoch."
+      ],
+      "football": {
+        "nickname": "Los Cafeteros",
+        "famousPlayer": "James Rodríguez",
+        "bestWorldCup": "Viertelfinale 2014",
+        "fact": "James Rodríguez schoss 2014 ein berühmtes Volley-Tor gegen Uruguay."
+      }
+    },
+    "UZB": {
+      "continent": "Asien",
+      "capital": "Taschkent",
+      "population": "37 Mio.",
+      "language": "Usbekisch",
+      "currency": "Soʻm",
+      "neighbors": ["Kasachstan", "Kirgisistan", "Tadschikistan", "Afghanistan", "Turkmenistan"],
+      "funFacts": [
+        "Usbekistan lag an der alten Seidenstraße. 🐫",
+        "Samarkand ist für blaue Kuppeln und alte Gebäude bekannt."
+      ],
+      "football": {
+        "nickname": "Weiße Wölfe",
+        "famousPlayer": "Eldor Shomurodov",
+        "bestWorldCup": "Erste WM-Teilnahme 2026",
+        "fact": "Für Usbekistan ist eine erste WM ein riesiger Schritt auf die Weltbühne."
+      }
+    },
+    "COD": {
+      "continent": "Afrika",
+      "capital": "Kinshasa",
+      "population": "105 Mio.",
+      "language": "Französisch",
+      "currency": "Kongo-Franc (FC)",
+      "neighbors": ["Republik Kongo", "Zentralafrikanische Republik", "Südsudan", "Uganda", "Ruanda", "Burundi", "Tansania", "Sambia", "Angola"],
+      "funFacts": [
+        "Die DR Kongo ist eines der größten Länder Afrikas. 🗺️",
+        "Der Kongo-Fluss ist einer der mächtigsten Flüsse der Welt."
+      ],
+      "football": {
+        "nickname": "Leoparden",
+        "famousPlayer": "Shabani Nonda",
+        "bestWorldCup": "Als Zaire Gruppenphase 1974",
+        "fact": "Das Land hieß früher Zaire und spielte unter diesem Namen bei der WM 1974."
+      }
+    },
+    "ENG": {
+      "continent": "Europa",
+      "capital": "London",
+      "population": "57 Mio.",
+      "language": "Englisch",
+      "currency": "Pfund Sterling (£)",
+      "neighbors": ["Schottland", "Wales"],
+      "funFacts": [
+        "England ist Teil des Vereinigten Königreichs, hat im Fußball aber ein eigenes Team. ⚽",
+        "London ist eine Stadt; England ist ein Landesteil; das Vereinigte Königreich ist der Staat."
+      ],
+      "football": {
+        "nickname": "Three Lions",
+        "famousPlayer": "Harry Kane",
+        "bestWorldCup": "Weltmeister 1966",
+        "fact": "England, Schottland, Wales und Nordirland haben eigene Fußballverbände und können getrennt spielen."
+      }
+    },
+    "CRO": {
+      "continent": "Europa",
+      "capital": "Zagreb",
+      "population": "4 Mio.",
+      "language": "Kroatisch",
+      "currency": "Euro (€)",
+      "neighbors": ["Slowenien", "Ungarn", "Serbien", "Bosnien und Herzegowina", "Montenegro"],
+      "funFacts": [
+        "Kroatien hat eine lange Küste mit vielen Inseln. 🏝️",
+        "Die Fußballtrikots mit Schachbrettmuster erkennt man sofort."
+      ],
+      "football": {
+        "nickname": "Vatreni",
+        "famousPlayer": "Luka Modrić",
+        "bestWorldCup": "Vizeweltmeister 2018",
+        "fact": "Kroatien ist ein kleines Land, kam aber 2018 bis ins WM-Finale."
+      }
+    },
+    "PAN": {
+      "continent": "Nordamerika",
+      "capital": "Panama-Stadt",
+      "population": "4,5 Mio.",
+      "language": "Spanisch",
+      "currency": "Balboa und US-Dollar ($)",
+      "neighbors": ["Costa Rica", "Kolumbien"],
+      "funFacts": [
+        "Der Panamakanal verbindet Atlantik und Pazifik für Schiffe. 🚢",
+        "Panama ist eine schmale Landbrücke zwischen Nord- und Südamerika."
+      ],
+      "football": {
+        "nickname": "Los Canaleros",
+        "famousPlayer": "Román Torres",
+        "bestWorldCup": "Gruppenphase 2018",
+        "fact": "Román Torres schoss das Tor, das Panama 2018 erstmals zur WM brachte."
+      }
+    },
+    "GHA": {
+      "continent": "Afrika",
+      "capital": "Accra",
+      "population": "34 Mio.",
+      "language": "Englisch",
+      "currency": "Cedi (₵)",
+      "neighbors": ["Elfenbeinküste", "Burkina Faso", "Togo"],
+      "funFacts": [
+        "Ghana liegt am Golf von Guinea in Westafrika. 🌊",
+        "Kente-Stoffe aus Ghana sind bunt und sehr bekannt."
+      ],
+      "football": {
+        "nickname": "Black Stars",
+        "famousPlayer": "Asamoah Gyan",
+        "bestWorldCup": "Viertelfinale 2010",
+        "fact": "2010 fehlte Ghana nur ganz wenig zum ersten afrikanischen WM-Halbfinale."
       }
     }
   }

@@ -3,7 +3,22 @@ import { Pressable, StyleSheet, Text, View, ViewStyle } from 'react-native';
 
 import { colors, radius, shadow } from '@/theme';
 
-export function Card({ children, style }: { children: ReactNode; style?: ViewStyle }) {
+export function Card({
+  children,
+  style,
+  onPress,
+}: {
+  children: ReactNode;
+  style?: ViewStyle;
+  onPress?: () => void;
+}) {
+  if (onPress) {
+    return (
+      <Pressable onPress={onPress} style={({ pressed }) => [styles.card, style, pressed && { opacity: 0.85 }]}>
+        {children}
+      </Pressable>
+    );
+  }
   return <View style={[styles.card, style]}>{children}</View>;
 }
 

@@ -1,10 +1,11 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
-import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button, Card, Flag, Pill, SectionTitle } from '@/components/kit';
+import { MatchCard } from '@/components/match-card';
+import { useCountdown } from '@/hooks/use-countdown';
 import { spotlight, ui } from '@/content/de';
 import {
   country,
@@ -18,29 +19,11 @@ import {
   todayMatches,
   venue,
   yesterdayMatches,
-  type Match,
 } from '@/data';
 import { colors, radius } from '@/theme';
 
-function useCountdown(target: Date | undefined) {
-  const [now, setNow] = useState(() => Date.now());
-  useEffect(() => {
-    const id = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(id);
-  }, []);
-  if (!target) return null;
-  let diff = Math.max(0, target.getTime() - now);
-  const days = Math.floor(diff / 86_400_000);
-  diff -= days * 86_400_000;
-  const hours = Math.floor(diff / 3_600_000);
-  diff -= hours * 3_600_000;
-  const minutes = Math.floor(diff / 60_000);
-  const pad = (n: number) => String(n).padStart(2, '0');
-  return { days: pad(days), hours: pad(hours), minutes: pad(minutes) };
-}
-
 export default function HomeScreen() {
-  const goMatch = () => router.push('/spiele');
+  const openMatch = (id: string) => router.push({ pathname: '/spiele/[id]', params: { id } });
   const gm = germanyNextMatch;
   const countdown = useCountdown(gm ? kickoffDate(gm) : undefined);
 
@@ -88,7 +71,7 @@ export default function HomeScreen() {
               <Text style={styles.heroMetaText}>🏟️ {venue(gm.venue).stadium}</Text>
             </View>
 
-            <Button label={`🎯 ${ui.home.prepare}`} variant="white" onPress={goMatch} />
+            <Button label={`🎯 ${ui.home.prepare}`} variant="white" onPress={() => openMatch(gm.id)} />
           </LinearGradient>
         )}
 
@@ -106,7 +89,7 @@ export default function HomeScreen() {
           />
           <View style={styles.list}>
             {dayMatches.map((m) => (
-              <MatchCard key={m.id} match={m} onPress={goMatch} />
+              <MatchCard key={m.id} match={m} onPress={() => openMatch(m.id)} />
             ))}
           </View>
         </View>
@@ -117,7 +100,7 @@ export default function HomeScreen() {
             <SectionTitle title={ui.home.yesterday} right={<Pill>{ui.home.results}</Pill>} />
             <View style={styles.list}>
               {yesterdayMatches.map((m) => (
-                <MatchCard key={m.id} match={m} onPress={goMatch} />
+                <MatchCard key={m.id} match={m} onPress={() => openMatch(m.id)} />
               ))}
             </View>
           </View>
@@ -172,44 +155,6 @@ function CountUnit({ value, label }: { value: string; label: string }) {
   );
 }
 
-function MatchCard({ match, onPress }: { match: Match; onPress?: () => void }) {
-  const finished = match.status === 'finished';
-  return (
-    <Card style={StyleSheet.flatten([styles.mcard, finished && styles.mcardFinished])}>
-      <View style={styles.mcardTime}>
-        <Text style={styles.mcardTimeBig} numberOfLines={1}>
-          {match.time}
-        </Text>
-      </View>
-      <View style={styles.mcardTeams}>
-        <TeamRow code={match.home} score={finished ? match.score.home : null} />
-        <TeamRow code={match.away} score={finished ? match.score.away : null} />
-      </View>
-      <View style={styles.mcardRight}>
-        <Text style={styles.mcardGroup} numberOfLines={1}>
-          Gruppe {match.group}
-        </Text>
-        <Text style={styles.chev} onPress={onPress}>
-          ›
-        </Text>
-      </View>
-    </Card>
-  );
-}
-
-function TeamRow({ code, score }: { code: string; score: number | null }) {
-  const t = team(code);
-  return (
-    <View style={styles.teamRow}>
-      <Flag emoji={t.flag} size={18} />
-      <Text style={styles.teamName} numberOfLines={1}>
-        {t.name}
-      </Text>
-      {score !== null && <Text style={styles.teamScore}>{score}</Text>}
-    </View>
-  );
-}
-
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.paper },
   scroll: { paddingBottom: 8 },
@@ -241,23 +186,6 @@ const styles = StyleSheet.create({
 
   // Match list
   list: { gap: 11 },
-  mcard: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 13 },
-  mcardFinished: { backgroundColor: '#fbfcfe' },
-  mcardTime: {
-    width: 64,
-    borderRightWidth: 1,
-    borderRightColor: colors.line,
-    paddingRight: 12,
-    alignItems: 'center',
-  },
-  mcardTimeBig: { fontSize: 16, fontWeight: '800', color: colors.ink },
-  mcardRight: { alignItems: 'flex-end', gap: 2 },
-  mcardGroup: { fontSize: 10, fontWeight: '800', color: colors.inkSoft, textAlign: 'right' },
-  mcardTeams: { flex: 1, gap: 8 },
-  teamRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  teamName: { fontSize: 15, fontWeight: '800', color: colors.ink, flexShrink: 1 },
-  teamScore: { marginLeft: 'auto', fontSize: 17, fontWeight: '800', color: colors.ink, paddingLeft: 8 },
-  chev: { fontSize: 26, color: colors.inkSoft, fontWeight: '400' },
 
   // Spotlight
   spotlight: { marginHorizontal: 18, overflow: 'hidden', padding: 0 },

@@ -74,6 +74,12 @@ export function venue(key: string): Venue {
   return data.venues[key] ?? UNKNOWN_VENUE;
 }
 
+export const allMatches: Match[] = data.matches;
+
+export function matchById(id: string): Match | undefined {
+  return data.matches.find((m) => m.id === id);
+}
+
 const byTime = (a: Match, b: Match) => a.time.localeCompare(b.time);
 const byDateTime = (a: Match, b: Match) =>
   `${a.date}T${a.time}`.localeCompare(`${b.date}T${b.time}`);
@@ -127,6 +133,15 @@ export const germanyNextOpponent: Team | undefined = germanyNextOpponentCode
 /** Anstoß als echtes Datum (Berlin = CEST/+02:00 im Turniersommer). */
 export function kickoffDate(m: Match): Date {
   return new Date(`${m.date}T${m.time}:00+02:00`);
+}
+
+/** Alle Spiele nach Tag gruppiert (chronologisch). */
+export function matchesByDay(): { date: string; matches: Match[] }[] {
+  const days = [...new Set(data.matches.map((m) => m.date))].sort();
+  return days.map((date) => ({
+    date,
+    matches: data.matches.filter((m) => m.date === date).sort(byTime),
+  }));
 }
 
 const WEEKDAYS_DE = ['So.', 'Mo.', 'Di.', 'Mi.', 'Do.', 'Fr.', 'Sa.'];
