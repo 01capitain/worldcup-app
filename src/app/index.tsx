@@ -176,17 +176,19 @@ function MatchCard({ match, onPress }: { match: Match; onPress?: () => void }) {
         <Text style={styles.mcardTimeBig} numberOfLines={1}>
           {match.time}
         </Text>
-        <Text style={styles.mcardGroup} numberOfLines={1}>
-          Gruppe {match.group}
-        </Text>
       </View>
       <View style={styles.mcardTeams}>
         <TeamRow code={match.home} score={finished ? match.score.home : null} />
         <TeamRow code={match.away} score={finished ? match.score.away : null} />
       </View>
-      <Text style={styles.chev} onPress={onPress}>
-        ›
-      </Text>
+      <View style={styles.mcardRight}>
+        <Text style={styles.mcardGroup} numberOfLines={1}>
+          Gruppe {match.group}
+        </Text>
+        <Text style={styles.chev} onPress={onPress}>
+          ›
+        </Text>
+      </View>
     </Card>
   );
 }
@@ -212,7 +214,7 @@ const styles = StyleSheet.create({
 
   // Hero
   hero: { marginHorizontal: 18, marginTop: 14, borderRadius: radius.xl, padding: 20 },
-  heroRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  heroRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'flex-end' },
   heroGroup: { color: '#fff', fontSize: 12, fontWeight: '800', opacity: 0.9 },
   vs: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 14, marginVertical: 14 },
   vsTeam: { flex: 1, alignItems: 'center', gap: 6 },
@@ -245,7 +247,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   mcardTimeBig: { fontSize: 16, fontWeight: '800', color: colors.ink },
-  mcardGroup: { fontSize: 10, fontWeight: '800', color: colors.inkSoft, marginTop: 3 },
+  mcardRight: { alignItems: 'flex-end', gap: 2 },
+  mcardGroup: { fontSize: 10, fontWeight: '800', color: colors.inkSoft, textAlign: 'right' },
   mcardTeams: { flex: 1, gap: 8 },
   teamRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
   teamName: { fontSize: 15, fontWeight: '800', color: colors.ink, flexShrink: 1 },
