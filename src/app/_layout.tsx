@@ -1,14 +1,28 @@
+import { Fredoka_500Medium, Fredoka_600SemiBold, Fredoka_700Bold } from '@expo-google-fonts/fredoka';
+import { Nunito_400Regular, Nunito_700Bold, Nunito_800ExtraBold } from '@expo-google-fonts/nunito';
+import { useFonts } from 'expo-font';
 import { Tabs } from 'expo-router';
-import { Text } from 'react-native';
+import { Text, View } from 'react-native';
 
-import { colors } from '@/theme';
 import { ui } from '@/content/de';
+import { colors, fonts } from '@/theme';
 
 function TabIcon({ emoji, focused }: { emoji: string; focused: boolean }) {
   return <Text style={{ fontSize: 22, opacity: focused ? 1 : 0.55 }}>{emoji}</Text>;
 }
 
 export default function TabLayout() {
+  const [loaded] = useFonts({
+    Fredoka_500Medium,
+    Fredoka_600SemiBold,
+    Fredoka_700Bold,
+    Nunito_400Regular,
+    Nunito_700Bold,
+    Nunito_800ExtraBold,
+  });
+
+  if (!loaded) return <View style={{ flex: 1, backgroundColor: colors.paper }} />;
+
   return (
     <Tabs
       screenOptions={{
@@ -21,7 +35,7 @@ export default function TabLayout() {
           height: 86,
           paddingTop: 8,
         },
-        tabBarLabelStyle: { fontSize: 11, fontWeight: '800', marginTop: 2 },
+        tabBarLabelStyle: { fontFamily: fonts.body, fontSize: 11, marginTop: 2 },
       }}>
       <Tabs.Screen
         name="index"
@@ -49,14 +63,6 @@ export default function TabLayout() {
         options={{
           title: ui.tabs.map,
           tabBarIcon: ({ focused }) => <TabIcon emoji="🗺️" focused={focused} />,
-        }}
-      />
-      {/* TEMPORÄR: Schrift-Vergleich – nach Entscheidung wieder entfernen */}
-      <Tabs.Screen
-        name="fonts"
-        options={{
-          title: 'Schrift',
-          tabBarIcon: ({ focused }) => <TabIcon emoji="🔤" focused={focused} />,
         }}
       />
     </Tabs>

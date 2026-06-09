@@ -1,7 +1,7 @@
 import { ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View, ViewStyle } from 'react-native';
 
-import { colors, radius, shadow } from '@/theme';
+import { colors, fonts, radius, shadow } from '@/theme';
 
 export function Card({
   children,
@@ -98,7 +98,7 @@ const styles = StyleSheet.create({
     paddingVertical: 6,
     paddingHorizontal: 11,
   },
-  pillText: { fontSize: 12, fontWeight: '800' },
+  pillText: { fontFamily: fonts.body, fontSize: 12 },
   flag: {
     alignItems: 'center',
     justifyContent: 'center',
@@ -111,7 +111,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  btnText: { fontSize: 17, fontWeight: '800' },
+  btnText: { fontFamily: fonts.display, fontSize: 17 },
   sectionTitle: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -120,5 +120,5 @@ const styles = StyleSheet.create({
     marginBottom: 12,
     paddingHorizontal: 4,
   },
-  sectionTitleText: { fontSize: 20, fontWeight: '800', color: colors.ink },
+  sectionTitleText: { fontFamily: fonts.display, fontSize: 20, color: colors.ink },
 });

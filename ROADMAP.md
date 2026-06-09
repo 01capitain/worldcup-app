@@ -39,6 +39,7 @@ score-prediction app. Feel: travel passport + sticker album.
 - `schedule.json` — full WM 2026: 48 teams (with group), 16 venues, 72 matches. Times pre-converted to Europe/Berlin.
 - `countries.json` — facts for **all 48** countries (continent, capital, population, language, currency, neighbors, funFacts[], football{}).
 - `quiz.json` — per-team-code MC quizzes: `{ question, choices[], correctAnswer }` (correctAnswer = exact choice string). Authored by Stephan.
+- `rosters.json` — current WM roster data per team: players with jersey number, name, primary position.
 - `index.ts` — selectors: today/yesterday/next matchday, Germany's next match & opponent, group-by-day, `matchById`, `team`/`venue`/`country` lookups, device-date logic, German date formatting.
 
 ### ✅ Home (`/`)
@@ -90,6 +91,14 @@ Second-screen live experience from `/spiele/[id]` (CTA currently marked *Bald*).
 - Refine **each mission type individually** as introduced (decided). Find-country (→ map challenge) and capital (→ quiz/passport) are covered; goalkeeper / shirt-numbers come with Watching Mode.
 - Completion persisted per match; feeds the "Match Master" badge.
 
+### Milestone E — Results update script ⬜
+Keep the "no live scores" rule, but stop hand-editing finished results once the tournament starts.
+- Add a script that fetches **official finished match results** and updates `schedule.json` only for matches that are over (`status: "finished"`, `score.home`, `score.away`). It must not show or depend on live in-progress scores.
+- Source preference: official FIFA match centre / official published match data. If unavailable or unstable, use a clearly documented fallback and keep the source URL in the script.
+- Validate once the **first real results are in**: run the script after the first completed match day and manually compare at least the first finished matches against the official site before trusting automated updates.
+- Script should print a dry-run summary before writing: changed match IDs, old score/status, new score/status, and source timestamp.
+- After updates, run the normal data validation: JSON parse, team-code checks, and app TypeScript check.
+
 ---
 
 ## 6. Cross-cutting (needed before A–D feel real)
@@ -97,7 +106,8 @@ Second-screen live experience from `/spiele/[id]` (CTA currently marked *Bald*).
 - **Persistence** ✅ decided — **AsyncStorage** (see Milestone 0 for shape). ⬜ to implement.
 - **Discovery-state engine** ✅ decided — rules locked (see Milestone 0). ⬜ to implement.
 - **Badges model** ⬜ — list of badges + unlock rules + where shown. Known so far: per-country "Länder-Abzeichen" (Completed), "Squad Spotter" (all 11 numbers), "Match Master" (all match missions).
-- **Fonts** ⬜ — currently system font. Add rounded playful font (Baloo 2 / Nunito via `@expo-google-fonts`) to match the mockups. Low effort, high impact.
+- **Official data refresh scripts** ⬜ — roster refresh exists; add results refresh before the first match and validate it once real finished scores exist.
+- **Fonts** ✅ — **Fredoka** (display: headings, numbers, banners, buttons) + **Nunito** (body), via `@expo-google-fonts`, loaded in `_layout.tsx`, tokens in `theme.ts`. Bundled = identical on iOS/Android.
 - **Android pass** ⬜ — verify layouts on Emma's Android (Expo Go), not just iPhone.
 
 ---
@@ -122,7 +132,6 @@ Second-screen live experience from `/spiele/[id]` (CTA currently marked *Bald*).
 - Onboarding (name entry, pick favourite team — currently hard-coded "Emma").
 - Notifications before Germany matches (Phase 2, needs standalone build).
 - Tournament progression beyond group stage (knockout bracket) — `schedule.json` `stage` field is ready.
-- Real schedule/score source instead of hand-maintained JSON.
 - Sound / haptics on rewards.
 
 ## 9. Phase 2 — getting it onto Emma's phone

@@ -2,7 +2,7 @@ import { StyleSheet, Text, View } from 'react-native';
 
 import { Card, Flag } from '@/components/kit';
 import { team, type Match } from '@/data';
-import { colors } from '@/theme';
+import { colors, fonts } from '@/theme';
 
 export function MatchCard({ match, onPress }: { match: Match; onPress?: () => void }) {
   const finished = match.status === 'finished';
@@ -50,12 +50,12 @@ const styles = StyleSheet.create({
     paddingRight: 12,
     alignItems: 'center',
   },
-  mcardTimeBig: { fontSize: 16, fontWeight: '800', color: colors.ink },
+  mcardTimeBig: { fontFamily: fonts.display, fontSize: 17, color: colors.ink },
   mcardTeams: { flex: 1, gap: 8 },
   teamRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  teamName: { fontSize: 15, fontWeight: '800', color: colors.ink, flexShrink: 1 },
-  teamScore: { marginLeft: 'auto', fontSize: 17, fontWeight: '800', color: colors.ink, paddingLeft: 8 },
+  teamName: { fontFamily: fonts.body, fontSize: 15, color: colors.ink, flexShrink: 1 },
+  teamScore: { fontFamily: fonts.display, marginLeft: 'auto', fontSize: 18, color: colors.ink, paddingLeft: 8 },
   mcardRight: { alignItems: 'flex-end', gap: 2 },
-  mcardGroup: { fontSize: 10, fontWeight: '800', color: colors.inkSoft, textAlign: 'right' },
+  mcardGroup: { fontFamily: fonts.body, fontSize: 10, color: colors.inkSoft, textAlign: 'right' },
   chev: { fontSize: 26, color: colors.inkSoft, fontWeight: '400' },
 });

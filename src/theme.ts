@@ -28,6 +28,19 @@ export const colors = {
   white: '#ffffff',
 };
 
+/**
+ * Schriften: Fredoka (Display — Überschriften, Zahlen, Banner) + Nunito (Fließtext).
+ * Auf Android IMMER die konkrete Gewichts-Familie nennen (fontWeight allein reicht nicht).
+ */
+export const fonts = {
+  display: 'Fredoka_700Bold',
+  displaySemi: 'Fredoka_600SemiBold',
+  displayMedium: 'Fredoka_500Medium',
+  body: 'Nunito_700Bold',
+  bodyRegular: 'Nunito_400Regular',
+  bodyExtra: 'Nunito_800ExtraBold',
+};
+
 export const radius = {
   sm: 14,
   md: 18,

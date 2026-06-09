@@ -47,4 +47,6 @@ sticker album**. Not a betting/score-prediction app.
 
 ## Current status
 ✅ Home, Match Center (schedule + detail), full data layer (48 teams/countries/quizzes), pastel theme, tabs.
-🟡 Pass & Karte placeholders, missions static, Watching Mode not built, system font (font set TBD next).
+🟡 Pass & Karte placeholders, missions static, Watching Mode not built.
+
+**Fonts:** Fredoka (display) + Nunito (body) — tokens in `src/theme.ts` (`fonts`), loaded in `_layout.tsx`. On Android always use the explicit weighted family (e.g. `Fredoka_700Bold`), not `fontWeight`.

@@ -7,7 +7,7 @@ import { Button, Card, Flag, Pill, SectionTitle } from '@/components/kit';
 import { matchMissions, ui } from '@/content/de';
 import { country, formatGermanDate, kickoffDate, matchById, team, venue } from '@/data';
 import { useCountdown } from '@/hooks/use-countdown';
-import { colors, radius } from '@/theme';
+import { colors, fonts, radius } from '@/theme';
 
 export default function MatchScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -192,19 +192,19 @@ const styles = StyleSheet.create({
   pad: { paddingHorizontal: 18 },
 
   notFound: { flex: 1, alignItems: 'center', justifyContent: 'center', gap: 16, padding: 24 },
-  notFoundText: { fontSize: 17, fontWeight: '800', color: colors.ink },
+  notFoundText: { fontFamily: fonts.display, fontSize: 17, color: colors.ink },
 
   // Header
   header: { paddingHorizontal: 18, paddingBottom: 22, borderBottomLeftRadius: 28, borderBottomRightRadius: 28 },
   nav: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 6 },
-  back: { color: '#fff', fontSize: 16, fontWeight: '800' },
+  back: { fontFamily: fonts.body, color: '#fff', fontSize: 16 },
   vs: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginTop: 14 },
   teamCol: { flex: 1, alignItems: 'center', gap: 7 },
-  teamColName: { color: '#fff', fontSize: 14, fontWeight: '800', textAlign: 'center' },
+  teamColName: { fontFamily: fonts.display, color: '#fff', fontSize: 15, textAlign: 'center' },
   center: { alignItems: 'center', paddingHorizontal: 8 },
-  kickoff: { color: '#fff', fontSize: 30, fontWeight: '800', lineHeight: 32 },
-  score: { color: '#fff', fontSize: 34, fontWeight: '800', lineHeight: 36 },
-  centerSub: { color: '#fff', fontSize: 11, fontWeight: '700', opacity: 0.8, marginTop: 3 },
+  kickoff: { fontFamily: fonts.display, color: '#fff', fontSize: 30, lineHeight: 34 },
+  score: { fontFamily: fonts.display, color: '#fff', fontSize: 34, lineHeight: 38 },
+  centerSub: { fontFamily: fonts.body, color: '#fff', fontSize: 11, opacity: 0.8, marginTop: 3 },
   countdown: { flexDirection: 'row', justifyContent: 'center', gap: 8, marginTop: 16 },
   countUnit: {
     width: 62,
@@ -215,21 +215,21 @@ const styles = StyleSheet.create({
     borderColor: 'rgba(255,255,255,0.26)',
     alignItems: 'center',
   },
-  countValue: { color: '#fff', fontSize: 22, fontWeight: '800', lineHeight: 24 },
-  countLabel: { color: '#fff', fontSize: 9, fontWeight: '700', opacity: 0.85, textTransform: 'uppercase', letterSpacing: 1 },
+  countValue: { fontFamily: fonts.display, color: '#fff', fontSize: 24, lineHeight: 28 },
+  countLabel: { fontFamily: fonts.body, color: '#fff', fontSize: 9, opacity: 0.85, textTransform: 'uppercase', letterSpacing: 1 },
   meta: { flexDirection: 'row', justifyContent: 'center', gap: 16, marginTop: 16 },
-  metaText: { color: '#fff', fontSize: 12, fontWeight: '700', opacity: 0.95 },
-  stadium: { color: '#fff', fontSize: 12, fontWeight: '700', opacity: 0.95, textAlign: 'center', marginTop: 5 },
+  metaText: { fontFamily: fonts.body, color: '#fff', fontSize: 12, opacity: 0.95 },
+  stadium: { fontFamily: fonts.body, color: '#fff', fontSize: 12, opacity: 0.95, textAlign: 'center', marginTop: 5 },
 
   // Team info cards
   infoCard: { padding: 16, gap: 12 },
   infoHead: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  infoName: { fontSize: 17, fontWeight: '800', color: colors.ink, flex: 1 },
+  infoName: { fontFamily: fonts.display, fontSize: 18, color: colors.ink, flex: 1 },
   factRow: { flexDirection: 'row', gap: 10 },
   fact: { flex: 1, backgroundColor: colors.paper, borderRadius: radius.sm, padding: 10 },
-  factLabel: { fontSize: 11, fontWeight: '800', color: colors.inkSoft, textTransform: 'uppercase' },
-  factValue: { fontSize: 14, fontWeight: '800', color: colors.ink, marginTop: 2 },
-  infoFact: { fontSize: 13.5, color: colors.inkSoft, lineHeight: 20 },
+  factLabel: { fontFamily: fonts.body, fontSize: 11, color: colors.inkSoft, textTransform: 'uppercase' },
+  factValue: { fontFamily: fonts.body, fontSize: 14, color: colors.ink, marginTop: 2 },
+  infoFact: { fontFamily: fonts.bodyRegular, fontSize: 13.5, color: colors.inkSoft, lineHeight: 20 },
 
   // Missions
   mission: { flexDirection: 'row', alignItems: 'center', gap: 13, padding: 13 },
@@ -241,7 +241,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  missionTitle: { flex: 1, fontSize: 15, fontWeight: '800', color: colors.ink },
+  missionTitle: { fontFamily: fonts.body, flex: 1, fontSize: 15, color: colors.ink },
   missionTodo: { fontSize: 20 },
   reward: {
     flexDirection: 'row',
@@ -253,11 +253,11 @@ const styles = StyleSheet.create({
     borderColor: '#ffe09a',
     padding: 14,
   },
-  rewardText: { flex: 1, fontSize: 13.5, fontWeight: '700', color: '#8a6a16' },
+  rewardText: { fontFamily: fonts.body, flex: 1, fontSize: 13.5, color: '#8a6a16' },
 
   // Watching mode
   watch: { borderRadius: radius.lg, padding: 18 },
   watchHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
-  watchTitle: { color: '#fff', fontSize: 18, fontWeight: '800' },
-  watchDesc: { color: '#fff', fontSize: 13.5, opacity: 0.95, marginTop: 6, lineHeight: 19 },
+  watchTitle: { fontFamily: fonts.display, color: '#fff', fontSize: 18 },
+  watchDesc: { fontFamily: fonts.body, color: '#fff', fontSize: 13.5, opacity: 0.95, marginTop: 6, lineHeight: 19 },
 });

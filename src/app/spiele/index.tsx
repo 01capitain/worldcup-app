@@ -5,7 +5,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { MatchCard } from '@/components/match-card';
 import { ui } from '@/content/de';
 import { formatGermanDate, matchesByDay, type Match } from '@/data';
-import { colors } from '@/theme';
+import { colors, fonts } from '@/theme';
 
 const sections = matchesByDay().map((d) => ({ title: d.date, data: d.matches }));
 
@@ -44,11 +44,11 @@ const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.paper },
   list: { paddingHorizontal: 18, paddingBottom: 24 },
   header: { marginTop: 6, marginBottom: 8 },
-  h1: { fontSize: 26, fontWeight: '800', color: colors.ink },
-  sub: { fontSize: 14, fontWeight: '700', color: colors.inkSoft, marginTop: 2 },
+  h1: { fontFamily: fonts.display, fontSize: 27, color: colors.ink },
+  sub: { fontFamily: fonts.body, fontSize: 14, color: colors.inkSoft, marginTop: 2 },
   dayHeader: {
+    fontFamily: fonts.body,
     fontSize: 14,
-    fontWeight: '800',
     color: colors.inkSoft,
     textTransform: 'uppercase',
     letterSpacing: 0.5,

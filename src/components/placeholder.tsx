@@ -1,7 +1,7 @@
 import { StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { colors } from '@/theme';
+import { colors, fonts } from '@/theme';
 
 export function Placeholder({ emoji, title, subtitle }: { emoji: string; title: string; subtitle: string }) {
   return (
@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.paper },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 32, gap: 8 },
   emoji: { fontSize: 64 },
-  title: { fontSize: 24, fontWeight: '800', color: colors.ink },
-  subtitle: { fontSize: 15, color: colors.inkSoft, textAlign: 'center', lineHeight: 22 },
-  soon: { marginTop: 12, fontSize: 13, fontWeight: '800', color: colors.skyDeep },
+  title: { fontFamily: fonts.display, fontSize: 24, color: colors.ink },
+  subtitle: { fontFamily: fonts.bodyRegular, fontSize: 15, color: colors.inkSoft, textAlign: 'center', lineHeight: 22 },
+  soon: { fontFamily: fonts.body, marginTop: 12, fontSize: 13, color: colors.skyDeep },
 });

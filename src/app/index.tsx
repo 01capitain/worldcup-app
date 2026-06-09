@@ -20,7 +20,7 @@ import {
   venue,
   yesterdayMatches,
 } from '@/data';
-import { colors, radius } from '@/theme';
+import { colors, fonts, radius } from '@/theme';
 
 export default function HomeScreen() {
   const openMatch = (id: string) => router.push({ pathname: '/spiele/[id]', params: { id } });
@@ -159,16 +159,16 @@ const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.paper },
   scroll: { paddingBottom: 8 },
   pad: { paddingHorizontal: 18 },
-  h1: { fontSize: 26, fontWeight: '800', color: colors.ink, marginTop: 8 },
+  h1: { fontFamily: fonts.display, fontSize: 27, color: colors.ink, marginTop: 8 },
 
   // Hero
   hero: { marginHorizontal: 18, marginTop: 14, borderRadius: radius.xl, padding: 20 },
   heroRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'flex-end' },
-  heroGroup: { color: '#fff', fontSize: 12, fontWeight: '800', opacity: 0.9 },
+  heroGroup: { fontFamily: fonts.body, color: '#fff', fontSize: 12, opacity: 0.9 },
   vs: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 14, marginVertical: 14 },
   vsTeam: { flex: 1, alignItems: 'center', gap: 6 },
-  vsName: { color: '#fff', fontSize: 15, fontWeight: '800', textAlign: 'center' },
-  vsText: { color: '#fff', fontSize: 18, fontWeight: '800', opacity: 0.85 },
+  vsName: { fontFamily: fonts.display, color: '#fff', fontSize: 15, textAlign: 'center' },
+  vsText: { fontFamily: fonts.display, color: '#fff', fontSize: 18, opacity: 0.85 },
   countdown: { flexDirection: 'row', justifyContent: 'center', gap: 8, marginBottom: 14 },
   countUnit: {
     width: 64,
@@ -179,10 +179,10 @@ const styles = StyleSheet.create({
     borderColor: 'rgba(255,255,255,0.28)',
     alignItems: 'center',
   },
-  countValue: { color: '#fff', fontSize: 24, fontWeight: '800', lineHeight: 26 },
-  countLabel: { color: '#fff', fontSize: 10, fontWeight: '700', opacity: 0.85, textTransform: 'uppercase', letterSpacing: 1 },
+  countValue: { fontFamily: fonts.display, color: '#fff', fontSize: 26, lineHeight: 30 },
+  countLabel: { fontFamily: fonts.body, color: '#fff', fontSize: 10, opacity: 0.85, textTransform: 'uppercase', letterSpacing: 1 },
   heroMeta: { flexDirection: 'row', justifyContent: 'center', gap: 16, marginBottom: 14 },
-  heroMetaText: { color: '#fff', fontSize: 12, fontWeight: '700', opacity: 0.95 },
+  heroMetaText: { fontFamily: fonts.body, color: '#fff', fontSize: 12, opacity: 0.95 },
 
   // Match list
   list: { gap: 11 },
@@ -202,8 +202,8 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
     paddingHorizontal: 10,
   },
-  stampText: { color: '#fff', fontWeight: '800', fontSize: 11, letterSpacing: 1 },
+  stampText: { fontFamily: fonts.display, color: '#fff', fontSize: 11, letterSpacing: 1 },
   spotlightBody: { padding: 16 },
-  spotlightTitle: { fontSize: 19, fontWeight: '800', color: colors.ink },
-  spotlightFact: { fontSize: 13.5, color: colors.inkSoft, lineHeight: 20, marginVertical: 8 },
+  spotlightTitle: { fontFamily: fonts.display, fontSize: 20, color: colors.ink },
+  spotlightFact: { fontFamily: fonts.bodyRegular, fontSize: 13.5, color: colors.inkSoft, lineHeight: 20, marginVertical: 8 },
 });
