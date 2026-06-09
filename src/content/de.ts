@@ -99,6 +99,16 @@ export const mapUi = {
   cancel: 'Abbrechen',
 };
 
+export const watchUi = {
+  title: 'Schau-Modus',
+  subtitle: 'Tippe die Nummern an, die du im Spiel entdeckst',
+  found: (f: number, n: number) => `${f} / ${n} gefunden`,
+  remaining: (r: number) => `Noch ${r} Nummern bis zum Abzeichen!`,
+  squadTitle: 'Squad Spotter',
+  squadDone: (name: string) => `Alle 11 von ${name} gefunden! 🏆`,
+  done: 'Fertig',
+};
+
 /** Statische Match-Missionen (noch nicht interaktiv). */
 export const matchMissions = [
   { icon: '📍', title: 'Finde das Land auf der Karte' },

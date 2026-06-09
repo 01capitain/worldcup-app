@@ -118,15 +118,17 @@ export default function MatchScreen() {
 
         {/* Schau-Modus */}
         <View style={styles.pad}>
-          <LinearGradient colors={['#9b8fe0', '#b0a6e6']} style={styles.watch}>
-            <View style={styles.watchHead}>
-              <Text style={styles.watchTitle}>👀 {ui.match.watching}</Text>
-              <Pill bg="rgba(255,255,255,0.28)" color="#fff">
-                {ui.match.soon}
-              </Pill>
-            </View>
-            <Text style={styles.watchDesc}>{ui.match.watchingDesc}</Text>
-          </LinearGradient>
+          <Pressable
+            onPress={() => router.push({ pathname: '/spiele/[id]/watch', params: { id: match.id } })}
+            style={({ pressed }) => (pressed ? { opacity: 0.9 } : null)}>
+            <LinearGradient colors={['#9b8fe0', '#b0a6e6']} style={styles.watch}>
+              <View style={styles.watchHead}>
+                <Text style={styles.watchTitle}>👀 {ui.match.watching}</Text>
+                <Text style={styles.watchOpen}>›</Text>
+              </View>
+              <Text style={styles.watchDesc}>{ui.match.watchingDesc}</Text>
+            </LinearGradient>
+          </Pressable>
         </View>
 
         <View style={{ height: 20 }} />
@@ -271,5 +273,6 @@ const styles = StyleSheet.create({
   watch: { borderRadius: radius.lg, padding: 18 },
   watchHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   watchTitle: { fontFamily: fonts.display, color: '#fff', fontSize: 18 },
+  watchOpen: { color: '#fff', fontSize: 24 },
   watchDesc: { fontFamily: fonts.body, color: '#fff', fontSize: 13.5, opacity: 0.95, marginTop: 6, lineHeight: 19 },
 });

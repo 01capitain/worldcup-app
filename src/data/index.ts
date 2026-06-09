@@ -8,6 +8,7 @@
  */
 import countriesRaw from './countries.json';
 import quizRaw from './quiz.json';
+import rostersRaw from './rosters.json';
 import raw from './schedule.json';
 
 export type Team = { name: string; flag: string; group: string };
@@ -70,6 +71,12 @@ const countries = (countriesRaw as { countries: Record<string, Country> }).count
 /** Länder-Infos per Team-Kürzel; undefined wenn noch nicht erfasst. */
 export function country(code: string): Country | undefined {
   return countries[code];
+}
+
+export type Player = { jerseyNumber: number; name: string; primaryPosition: string };
+const rosters = (rostersRaw as { rosters: Record<string, { players: Player[] }> }).rosters;
+export function playerByNumber(code: string, n: number): Player | undefined {
+  return rosters[code]?.players?.find((p) => p.jerseyNumber === n);
 }
 
 export type QuizQuestion = { question: string; choices: string[]; correctAnswer: string };
