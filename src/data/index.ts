@@ -32,7 +32,7 @@ export type Match = {
 type Schedule = {
   tournament: string;
   germanyCode: string;
-  today: string;
+  today?: string; // optionaler Test-Override; sonst nutzt die App das Gerätedatum
   timeZone?: string;
   teams: Record<string, Team>;
   venues: Record<string, Venue>;
@@ -61,8 +61,16 @@ function previousDay(iso: string): string {
   return d.toISOString().slice(0, 10);
 }
 
-/** Demo-Bezugstag aus der JSON. Für „live" hier new Date().toISOString().slice(0,10) nutzen. */
-export const today = data.today;
+/**
+ * „Heute" als Berliner Kalendertag. Standardmäßig das Gerätedatum (das Gerät
+ * steht in DE auf Berliner Zeit). `today` in der JSON ist nur ein Test-Override.
+ */
+function deviceToday(): string {
+  const d = new Date();
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+export const today = data.today ?? deviceToday();
 
 export const todayMatches: Match[] = data.matches.filter((m) => m.date === today).sort(byTime);
 
