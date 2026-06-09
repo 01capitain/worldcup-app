@@ -1,92 +1,128 @@
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
+import { useEffect, useState } from 'react';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button, Card, Flag, Pill, SectionTitle } from '@/components/kit';
+import { spotlight, ui } from '@/content/de';
 import {
-  germanyNextMatch as gm,
-  spotlight,
+  formatGermanDate,
+  germanyNextMatch,
+  germanyNextOpponent,
+  kickoffDate,
+  nextMatchDay,
+  team,
   todayMatches,
-  ui,
+  venue,
   yesterdayMatches,
   type Match,
-} from '@/content/de';
+} from '@/data';
 import { colors, radius } from '@/theme';
+
+function useCountdown(target: Date | undefined) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    const id = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, []);
+  if (!target) return null;
+  let diff = Math.max(0, target.getTime() - now);
+  const days = Math.floor(diff / 86_400_000);
+  diff -= days * 86_400_000;
+  const hours = Math.floor(diff / 3_600_000);
+  diff -= hours * 3_600_000;
+  const minutes = Math.floor(diff / 60_000);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return { days: pad(days), hours: pad(hours), minutes: pad(minutes) };
+}
 
 export default function HomeScreen() {
   const goMatch = () => router.push('/spiele');
+  const gm = germanyNextMatch;
+  const countdown = useCountdown(gm ? kickoffDate(gm) : undefined);
+
+  // Heute Spiele? Sonst den nächsten Spieltag zeigen.
+  const hasToday = todayMatches.length > 0;
+  const dayMatches = hasToday ? todayMatches : nextMatchDay?.matches ?? [];
+  const dayTitle = hasToday ? ui.home.todayMatches : ui.home.nextMatches;
+  const daySubtitle = !hasToday && nextMatchDay ? formatGermanDate(nextMatchDay.date) : null;
 
   return (
     <SafeAreaView style={styles.safe} edges={['top']}>
       <ScrollView contentContainerStyle={styles.scroll} showsVerticalScrollIndicator={false}>
         {/* Begrüßung */}
         <View style={styles.pad}>
-          <Text style={styles.eyebrow}>DONNERSTAG, 11. JUNI · SPIELTAG 3</Text>
           <Text style={styles.h1}>{ui.home.greeting} 👋⚽</Text>
         </View>
 
         {/* Deutschland-Banner */}
-        <LinearGradient
-          colors={['#5d88c2', '#7ea7da', '#93b7e4']}
-          start={{ x: 0, y: 0 }}
-          end={{ x: 1, y: 1 }}
-          style={styles.hero}>
-          <View style={styles.heroRow}>
-            <Pill bg="rgba(255,255,255,0.2)" color="#fff">
-              🇩🇪 {ui.home.germanyNext}
-            </Pill>
-            <Text style={styles.heroGroup}>{gm.group}</Text>
-          </View>
-
-          <View style={styles.vs}>
-            <View style={styles.vsTeam}>
-              <Flag emoji={gm.home.flag} size={42} />
-              <Text style={styles.vsName}>{gm.home.name}</Text>
+        {gm && (
+          <LinearGradient
+            colors={['#5d88c2', '#7ea7da', '#93b7e4']}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 1 }}
+            style={styles.hero}>
+            <View style={styles.heroRow}>
+              <Pill bg="rgba(255,255,255,0.2)" color="#fff">
+                🇩🇪 {ui.home.germanyNext}
+              </Pill>
+              <Text style={styles.heroGroup}>Gruppe {gm.group}</Text>
             </View>
-            <Text style={styles.vsText}>VS</Text>
-            <View style={styles.vsTeam}>
-              <Flag emoji={gm.away.flag} size={42} />
-              <Text style={styles.vsName}>{gm.away.name}</Text>
+
+            <View style={styles.vs}>
+              <TeamColumn code={gm.home} />
+              <Text style={styles.vsText}>VS</Text>
+              <TeamColumn code={gm.away} />
             </View>
-          </View>
 
-          <View style={styles.countdown}>
-            <CountUnit value={gm.countdown.days} label={ui.home.days} />
-            <CountUnit value={gm.countdown.hours} label={ui.home.hours} />
-            <CountUnit value={gm.countdown.minutes} label={ui.home.minutes} />
-          </View>
+            {countdown && (
+              <View style={styles.countdown}>
+                <CountUnit value={countdown.days} label={ui.home.days} />
+                <CountUnit value={countdown.hours} label={ui.home.hours} />
+                <CountUnit value={countdown.minutes} label={ui.home.minutes} />
+              </View>
+            )}
 
-          <View style={styles.heroMeta}>
-            <Text style={styles.heroMetaText}>📍 {gm.city}</Text>
-            <Text style={styles.heroMetaText}>🏟️ {gm.stadium}</Text>
-          </View>
+            <View style={styles.heroMeta}>
+              <Text style={styles.heroMetaText}>📍 {venue(gm.venue).city}</Text>
+              <Text style={styles.heroMetaText}>🏟️ {venue(gm.venue).stadium}</Text>
+            </View>
 
-          <Button label={`🎯 ${ui.home.prepare}`} variant="white" onPress={goMatch} />
-        </LinearGradient>
+            <Button label={`🎯 ${ui.home.prepare}`} variant="white" onPress={goMatch} />
+          </LinearGradient>
+        )}
 
-        {/* Spiele heute */}
+        {/* Spiele heute (oder nächster Spieltag) */}
         <View style={styles.pad}>
           <SectionTitle
-            title={ui.home.todayMatches}
-            right={<Pill>{ui.home.games(todayMatches.length)}</Pill>}
+            title={dayTitle}
+            right={
+              daySubtitle ? (
+                <Pill>{daySubtitle}</Pill>
+              ) : (
+                <Pill>{ui.home.games(dayMatches.length)}</Pill>
+              )
+            }
           />
           <View style={styles.list}>
-            {todayMatches.map((m) => (
+            {dayMatches.map((m) => (
               <MatchCard key={m.id} match={m} onPress={goMatch} />
             ))}
           </View>
         </View>
 
         {/* Gestern (mit Ergebnis) */}
-        <View style={styles.pad}>
-          <SectionTitle title={ui.home.yesterday} right={<Pill>{ui.home.results}</Pill>} />
-          <View style={styles.list}>
-            {yesterdayMatches.map((m) => (
-              <MatchCard key={m.id} match={m} result onPress={goMatch} />
-            ))}
+        {yesterdayMatches.length > 0 && (
+          <View style={styles.pad}>
+            <SectionTitle title={ui.home.yesterday} right={<Pill>{ui.home.results}</Pill>} />
+            <View style={styles.list}>
+              {yesterdayMatches.map((m) => (
+                <MatchCard key={m.id} match={m} onPress={goMatch} />
+              ))}
+            </View>
           </View>
-        </View>
+        )}
 
         {/* Länder-Tipp */}
         <View style={styles.pad}>
@@ -97,10 +133,10 @@ export default function HomeScreen() {
             <View style={styles.stamp}>
               <Text style={styles.stampText}>{ui.home.discover}</Text>
             </View>
-            <Flag emoji={spotlight.flag} size={30} />
+            <Flag emoji={germanyNextOpponent?.flag ?? '🌍'} size={30} />
           </LinearGradient>
           <View style={styles.spotlightBody}>
-            <Text style={styles.spotlightTitle}>{spotlight.country}</Text>
+            <Text style={styles.spotlightTitle}>{germanyNextOpponent?.name ?? 'Land entdecken'}</Text>
             <Text style={styles.spotlightFact}>{spotlight.fact}</Text>
             <Button
               label={`🧭 ${ui.home.exploreCountry}`}
@@ -116,6 +152,16 @@ export default function HomeScreen() {
   );
 }
 
+function TeamColumn({ code }: { code: string }) {
+  const t = team(code);
+  return (
+    <View style={styles.vsTeam}>
+      <Flag emoji={t.flag} size={42} />
+      <Text style={styles.vsName}>{t.name}</Text>
+    </View>
+  );
+}
+
 function CountUnit({ value, label }: { value: string; label: string }) {
   return (
     <View style={styles.countUnit}>
@@ -125,24 +171,18 @@ function CountUnit({ value, label }: { value: string; label: string }) {
   );
 }
 
-function MatchCard({
-  match,
-  result,
-  onPress,
-}: {
-  match: Match;
-  result?: boolean;
-  onPress?: () => void;
-}) {
+function MatchCard({ match, onPress }: { match: Match; onPress?: () => void }) {
+  const finished = match.status === 'finished';
   return (
-    <Card style={StyleSheet.flatten([styles.mcard, result && styles.mcardResult])}>
+    <Card style={StyleSheet.flatten([styles.mcard, finished && styles.mcardFinished])}>
       <View style={styles.mcardTime}>
-        <Text style={styles.mcardTimeBig}>{match.time}</Text>
-        <Text style={styles.mcardTimeSub}>{result ? ui.home.final : ui.home.localTime}</Text>
+        <Text style={styles.mcardTimeBig} numberOfLines={1}>
+          {match.time}
+        </Text>
       </View>
       <View style={styles.mcardTeams}>
-        <TeamRow team={match.home} score={match.homeScore} />
-        <TeamRow team={match.away} score={match.awayScore} />
+        <TeamRow code={match.home} score={finished ? match.score.home : null} />
+        <TeamRow code={match.away} score={finished ? match.score.away : null} />
       </View>
       <Text style={styles.chev} onPress={onPress}>
         ›
@@ -151,12 +191,15 @@ function MatchCard({
   );
 }
 
-function TeamRow({ team, score }: { team: { name: string; flag: string }; score?: number }) {
+function TeamRow({ code, score }: { code: string; score: number | null }) {
+  const t = team(code);
   return (
     <View style={styles.teamRow}>
-      <Flag emoji={team.flag} size={18} />
-      <Text style={styles.teamName}>{team.name}</Text>
-      {score !== undefined && <Text style={styles.teamScore}>{score}</Text>}
+      <Flag emoji={t.flag} size={18} />
+      <Text style={styles.teamName} numberOfLines={1}>
+        {t.name}
+      </Text>
+      {score !== null && <Text style={styles.teamScore}>{score}</Text>}
     </View>
   );
 }
@@ -165,21 +208,15 @@ const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.paper },
   scroll: { paddingBottom: 8 },
   pad: { paddingHorizontal: 18 },
-  eyebrow: { fontSize: 12, fontWeight: '800', letterSpacing: 1.2, color: colors.inkSoft, marginTop: 6 },
-  h1: { fontSize: 26, fontWeight: '800', color: colors.ink, marginTop: 2 },
+  h1: { fontSize: 26, fontWeight: '800', color: colors.ink, marginTop: 8 },
 
   // Hero
-  hero: {
-    marginHorizontal: 18,
-    marginTop: 12,
-    borderRadius: radius.xl,
-    padding: 20,
-  },
+  hero: { marginHorizontal: 18, marginTop: 14, borderRadius: radius.xl, padding: 20 },
   heroRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   heroGroup: { color: '#fff', fontSize: 12, fontWeight: '800', opacity: 0.9 },
   vs: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 14, marginVertical: 14 },
   vsTeam: { flex: 1, alignItems: 'center', gap: 6 },
-  vsName: { color: '#fff', fontSize: 15, fontWeight: '800' },
+  vsName: { color: '#fff', fontSize: 15, fontWeight: '800', textAlign: 'center' },
   vsText: { color: '#fff', fontSize: 18, fontWeight: '800', opacity: 0.85 },
   countdown: { flexDirection: 'row', justifyContent: 'center', gap: 8, marginBottom: 14 },
   countUnit: {
@@ -199,20 +236,19 @@ const styles = StyleSheet.create({
   // Match list
   list: { gap: 11 },
   mcard: { flexDirection: 'row', alignItems: 'center', gap: 14, padding: 13 },
-  mcardResult: { backgroundColor: '#fbfcfe' },
+  mcardFinished: { backgroundColor: '#fbfcfe' },
   mcardTime: {
-    width: 54,
+    width: 48,
     borderRightWidth: 1,
     borderRightColor: colors.line,
     paddingRight: 12,
     alignItems: 'center',
   },
-  mcardTimeBig: { fontSize: 19, fontWeight: '800', color: colors.ink },
-  mcardTimeSub: { fontSize: 10, fontWeight: '800', color: colors.inkSoft, textTransform: 'uppercase', letterSpacing: 0.5, marginTop: 2 },
+  mcardTimeBig: { fontSize: 16, fontWeight: '800', color: colors.ink },
   mcardTeams: { flex: 1, gap: 8 },
   teamRow: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  teamName: { fontSize: 15, fontWeight: '800', color: colors.ink },
-  teamScore: { marginLeft: 'auto', fontSize: 17, fontWeight: '800', color: colors.ink },
+  teamName: { fontSize: 15, fontWeight: '800', color: colors.ink, flexShrink: 1 },
+  teamScore: { marginLeft: 'auto', fontSize: 17, fontWeight: '800', color: colors.ink, paddingLeft: 8 },
   chev: { fontSize: 26, color: colors.inkSoft, fontWeight: '400' },
 
   // Spotlight

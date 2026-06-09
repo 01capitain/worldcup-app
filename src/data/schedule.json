@@ -1,0 +1,1516 @@
+{
+  "tournament": "WM 2026",
+  "germanyCode": "GER",
+  "today": "2026-06-09",
+  "timeZone": "Europe/Berlin",
+  "teams": {
+    "MEX": {
+      "name": "Mexiko",
+      "flag": "🇲🇽",
+      "group": "A"
+    },
+    "KOR": {
+      "name": "Südkorea",
+      "flag": "🇰🇷",
+      "group": "A"
+    },
+    "RSA": {
+      "name": "Südafrika",
+      "flag": "🇿🇦",
+      "group": "A"
+    },
+    "CZE": {
+      "name": "Tschechien",
+      "flag": "🇨🇿",
+      "group": "A"
+    },
+    "CAN": {
+      "name": "Kanada",
+      "flag": "🇨🇦",
+      "group": "B"
+    },
+    "SUI": {
+      "name": "Schweiz",
+      "flag": "🇨🇭",
+      "group": "B"
+    },
+    "QAT": {
+      "name": "Katar",
+      "flag": "🇶🇦",
+      "group": "B"
+    },
+    "BIH": {
+      "name": "Bosnien und Herzegowina",
+      "flag": "🇧🇦",
+      "group": "B"
+    },
+    "BRA": {
+      "name": "Brasilien",
+      "flag": "🇧🇷",
+      "group": "C"
+    },
+    "MAR": {
+      "name": "Marokko",
+      "flag": "🇲🇦",
+      "group": "C"
+    },
+    "SCO": {
+      "name": "Schottland",
+      "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "group": "C"
+    },
+    "HAI": {
+      "name": "Haiti",
+      "flag": "🇭🇹",
+      "group": "C"
+    },
+    "USA": {
+      "name": "USA",
+      "flag": "🇺🇸",
+      "group": "D"
+    },
+    "AUS": {
+      "name": "Australien",
+      "flag": "🇦🇺",
+      "group": "D"
+    },
+    "PAR": {
+      "name": "Paraguay",
+      "flag": "🇵🇾",
+      "group": "D"
+    },
+    "TUR": {
+      "name": "Türkei",
+      "flag": "🇹🇷",
+      "group": "D"
+    },
+    "GER": {
+      "name": "Deutschland",
+      "flag": "🇩🇪",
+      "group": "E"
+    },
+    "ECU": {
+      "name": "Ecuador",
+      "flag": "🇪🇨",
+      "group": "E"
+    },
+    "CIV": {
+      "name": "Elfenbeinküste",
+      "flag": "🇨🇮",
+      "group": "E"
+    },
+    "CUW": {
+      "name": "Curaçao",
+      "flag": "🇨🇼",
+      "group": "E"
+    },
+    "NED": {
+      "name": "Niederlande",
+      "flag": "🇳🇱",
+      "group": "F"
+    },
+    "JPN": {
+      "name": "Japan",
+      "flag": "🇯🇵",
+      "group": "F"
+    },
+    "TUN": {
+      "name": "Tunesien",
+      "flag": "🇹🇳",
+      "group": "F"
+    },
+    "SWE": {
+      "name": "Schweden",
+      "flag": "🇸🇪",
+      "group": "F"
+    },
+    "BEL": {
+      "name": "Belgien",
+      "flag": "🇧🇪",
+      "group": "G"
+    },
+    "IRN": {
+      "name": "Iran",
+      "flag": "🇮🇷",
+      "group": "G"
+    },
+    "EGY": {
+      "name": "Ägypten",
+      "flag": "🇪🇬",
+      "group": "G"
+    },
+    "NZL": {
+      "name": "Neuseeland",
+      "flag": "🇳🇿",
+      "group": "G"
+    },
+    "ESP": {
+      "name": "Spanien",
+      "flag": "🇪🇸",
+      "group": "H"
+    },
+    "URU": {
+      "name": "Uruguay",
+      "flag": "🇺🇾",
+      "group": "H"
+    },
+    "KSA": {
+      "name": "Saudi-Arabien",
+      "flag": "🇸🇦",
+      "group": "H"
+    },
+    "CPV": {
+      "name": "Kap Verde",
+      "flag": "🇨🇻",
+      "group": "H"
+    },
+    "FRA": {
+      "name": "Frankreich",
+      "flag": "🇫🇷",
+      "group": "I"
+    },
+    "SEN": {
+      "name": "Senegal",
+      "flag": "🇸🇳",
+      "group": "I"
+    },
+    "NOR": {
+      "name": "Norwegen",
+      "flag": "🇳🇴",
+      "group": "I"
+    },
+    "IRQ": {
+      "name": "Irak",
+      "flag": "🇮🇶",
+      "group": "I"
+    },
+    "ARG": {
+      "name": "Argentinien",
+      "flag": "🇦🇷",
+      "group": "J"
+    },
+    "AUT": {
+      "name": "Österreich",
+      "flag": "🇦🇹",
+      "group": "J"
+    },
+    "ALG": {
+      "name": "Algerien",
+      "flag": "🇩🇿",
+      "group": "J"
+    },
+    "JOR": {
+      "name": "Jordanien",
+      "flag": "🇯🇴",
+      "group": "J"
+    },
+    "POR": {
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "group": "K"
+    },
+    "COL": {
+      "name": "Kolumbien",
+      "flag": "🇨🇴",
+      "group": "K"
+    },
+    "UZB": {
+      "name": "Usbekistan",
+      "flag": "🇺🇿",
+      "group": "K"
+    },
+    "COD": {
+      "name": "DR Kongo",
+      "flag": "🇨🇩",
+      "group": "K"
+    },
+    "ENG": {
+      "name": "England",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "group": "L"
+    },
+    "CRO": {
+      "name": "Kroatien",
+      "flag": "🇭🇷",
+      "group": "L"
+    },
+    "PAN": {
+      "name": "Panama",
+      "flag": "🇵🇦",
+      "group": "L"
+    },
+    "GHA": {
+      "name": "Ghana",
+      "flag": "🇬🇭",
+      "group": "L"
+    }
+  },
+  "venues": {
+    "atlanta": {
+      "city": "Atlanta",
+      "stadium": "Mercedes-Benz Stadium",
+      "fifaName": "Atlanta Stadium",
+      "country": "USA",
+      "capacity": 71000
+    },
+    "boston": {
+      "city": "Boston",
+      "stadium": "Gillette Stadium",
+      "fifaName": "Boston Stadium",
+      "country": "USA",
+      "capacity": 64628
+    },
+    "dallas": {
+      "city": "Dallas",
+      "stadium": "AT&T Stadium",
+      "fifaName": "Dallas Stadium",
+      "country": "USA",
+      "capacity": 92967
+    },
+    "guadalajara": {
+      "city": "Guadalajara",
+      "stadium": "Estadio Akron",
+      "fifaName": "Guadalajara Stadium",
+      "country": "Mexiko",
+      "capacity": 48000
+    },
+    "houston": {
+      "city": "Houston",
+      "stadium": "NRG Stadium",
+      "fifaName": "Houston Stadium",
+      "country": "USA",
+      "capacity": 72220
+    },
+    "kansas-city": {
+      "city": "Kansas City",
+      "stadium": "GEHA Field at Arrowhead Stadium",
+      "fifaName": "Kansas City Stadium",
+      "country": "USA",
+      "capacity": 76640
+    },
+    "los-angeles": {
+      "city": "Los Angeles",
+      "stadium": "SoFi Stadium",
+      "fifaName": "Los Angeles Stadium",
+      "country": "USA",
+      "capacity": 70240
+    },
+    "mexico-city": {
+      "city": "Mexiko-Stadt",
+      "stadium": "Estadio Azteca",
+      "fifaName": "Mexico City Stadium",
+      "country": "Mexiko",
+      "capacity": 87500
+    },
+    "miami": {
+      "city": "Miami",
+      "stadium": "Hard Rock Stadium",
+      "fifaName": "Miami Stadium",
+      "country": "USA",
+      "capacity": 65000
+    },
+    "monterrey": {
+      "city": "Monterrey",
+      "stadium": "Estadio BBVA",
+      "fifaName": "Monterrey Stadium",
+      "country": "Mexiko",
+      "capacity": 53500
+    },
+    "new-york-new-jersey": {
+      "city": "New York/New Jersey",
+      "stadium": "MetLife Stadium",
+      "fifaName": "New York New Jersey Stadium",
+      "country": "USA",
+      "capacity": 82500
+    },
+    "philadelphia": {
+      "city": "Philadelphia",
+      "stadium": "Lincoln Financial Field",
+      "fifaName": "Philadelphia Stadium",
+      "country": "USA",
+      "capacity": 69328
+    },
+    "san-francisco-bay-area": {
+      "city": "San Francisco Bay Area",
+      "stadium": "Levi's Stadium",
+      "fifaName": "San Francisco Bay Area Stadium",
+      "country": "USA",
+      "capacity": 70909
+    },
+    "seattle": {
+      "city": "Seattle",
+      "stadium": "Lumen Field",
+      "fifaName": "Seattle Stadium",
+      "country": "USA",
+      "capacity": 68740
+    },
+    "toronto": {
+      "city": "Toronto",
+      "stadium": "BMO Field",
+      "fifaName": "Toronto Stadium",
+      "country": "Kanada",
+      "capacity": 45736
+    },
+    "vancouver": {
+      "city": "Vancouver",
+      "stadium": "BC Place",
+      "fifaName": "BC Place Vancouver",
+      "country": "Kanada",
+      "capacity": 54500
+    }
+  },
+  "matches": [
+    {
+      "id": "mex-rsa-0611",
+      "date": "2026-06-11",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "A",
+      "home": "MEX",
+      "away": "RSA",
+      "venue": "mexico-city",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "kor-cze-0612",
+      "date": "2026-06-12",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "A",
+      "home": "KOR",
+      "away": "CZE",
+      "venue": "guadalajara",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "can-bih-0612",
+      "date": "2026-06-12",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "B",
+      "home": "CAN",
+      "away": "BIH",
+      "venue": "toronto",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "qat-sui-0613",
+      "date": "2026-06-13",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "B",
+      "home": "QAT",
+      "away": "SUI",
+      "venue": "san-francisco-bay-area",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "bra-mar-0614",
+      "date": "2026-06-14",
+      "time": "00:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "C",
+      "home": "BRA",
+      "away": "MAR",
+      "venue": "new-york-new-jersey",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "hai-sco-0614",
+      "date": "2026-06-14",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "C",
+      "home": "HAI",
+      "away": "SCO",
+      "venue": "boston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "usa-par-0613",
+      "date": "2026-06-13",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "D",
+      "home": "USA",
+      "away": "PAR",
+      "venue": "los-angeles",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "aus-tur-0613",
+      "date": "2026-06-13",
+      "time": "06:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "D",
+      "home": "AUS",
+      "away": "TUR",
+      "venue": "vancouver",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "ger-cuw-0614",
+      "date": "2026-06-14",
+      "time": "19:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "E",
+      "home": "GER",
+      "away": "CUW",
+      "venue": "houston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "civ-ecu-0615",
+      "date": "2026-06-15",
+      "time": "01:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "E",
+      "home": "CIV",
+      "away": "ECU",
+      "venue": "philadelphia",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "ned-jpn-0614",
+      "date": "2026-06-14",
+      "time": "22:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "F",
+      "home": "NED",
+      "away": "JPN",
+      "venue": "dallas",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "swe-tun-0615",
+      "date": "2026-06-15",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "F",
+      "home": "SWE",
+      "away": "TUN",
+      "venue": "monterrey",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "irn-nzl-0616",
+      "date": "2026-06-16",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "G",
+      "home": "IRN",
+      "away": "NZL",
+      "venue": "los-angeles",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "bel-egy-0615",
+      "date": "2026-06-15",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "G",
+      "home": "BEL",
+      "away": "EGY",
+      "venue": "seattle",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "esp-cpv-0615",
+      "date": "2026-06-15",
+      "time": "18:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "H",
+      "home": "ESP",
+      "away": "CPV",
+      "venue": "atlanta",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "ksa-uru-0616",
+      "date": "2026-06-16",
+      "time": "00:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "H",
+      "home": "KSA",
+      "away": "URU",
+      "venue": "miami",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "fra-sen-0616",
+      "date": "2026-06-16",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "I",
+      "home": "FRA",
+      "away": "SEN",
+      "venue": "new-york-new-jersey",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "irq-nor-0617",
+      "date": "2026-06-17",
+      "time": "00:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "I",
+      "home": "IRQ",
+      "away": "NOR",
+      "venue": "boston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "arg-alg-0617",
+      "date": "2026-06-17",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "J",
+      "home": "ARG",
+      "away": "ALG",
+      "venue": "kansas-city",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "aut-jor-0617",
+      "date": "2026-06-17",
+      "time": "06:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "J",
+      "home": "AUT",
+      "away": "JOR",
+      "venue": "san-francisco-bay-area",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "por-cod-0617",
+      "date": "2026-06-17",
+      "time": "19:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "K",
+      "home": "POR",
+      "away": "COD",
+      "venue": "houston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "uzb-col-0618",
+      "date": "2026-06-18",
+      "time": "04:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "K",
+      "home": "UZB",
+      "away": "COL",
+      "venue": "mexico-city",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "eng-cro-0617",
+      "date": "2026-06-17",
+      "time": "22:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "L",
+      "home": "ENG",
+      "away": "CRO",
+      "venue": "dallas",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "gha-pan-0618",
+      "date": "2026-06-18",
+      "time": "01:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "L",
+      "home": "GHA",
+      "away": "PAN",
+      "venue": "toronto",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "cze-rsa-0618",
+      "date": "2026-06-18",
+      "time": "18:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "A",
+      "home": "CZE",
+      "away": "RSA",
+      "venue": "atlanta",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "mex-kor-0619",
+      "date": "2026-06-19",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "A",
+      "home": "MEX",
+      "away": "KOR",
+      "venue": "guadalajara",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "sui-bih-0618",
+      "date": "2026-06-18",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "B",
+      "home": "SUI",
+      "away": "BIH",
+      "venue": "los-angeles",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "can-qat-0619",
+      "date": "2026-06-19",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "B",
+      "home": "CAN",
+      "away": "QAT",
+      "venue": "vancouver",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "sco-mar-0620",
+      "date": "2026-06-20",
+      "time": "00:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "C",
+      "home": "SCO",
+      "away": "MAR",
+      "venue": "boston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "bra-hai-0620",
+      "date": "2026-06-20",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "C",
+      "home": "BRA",
+      "away": "HAI",
+      "venue": "philadelphia",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "usa-aus-0619",
+      "date": "2026-06-19",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "D",
+      "home": "USA",
+      "away": "AUS",
+      "venue": "seattle",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "tur-par-0620",
+      "date": "2026-06-20",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "D",
+      "home": "TUR",
+      "away": "PAR",
+      "venue": "san-francisco-bay-area",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "ger-civ-0620",
+      "date": "2026-06-20",
+      "time": "22:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "E",
+      "home": "GER",
+      "away": "CIV",
+      "venue": "toronto",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "ecu-cuw-0621",
+      "date": "2026-06-21",
+      "time": "02:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "E",
+      "home": "ECU",
+      "away": "CUW",
+      "venue": "kansas-city",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "ned-swe-0620",
+      "date": "2026-06-20",
+      "time": "19:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "F",
+      "home": "NED",
+      "away": "SWE",
+      "venue": "houston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "tun-jpn-0621",
+      "date": "2026-06-21",
+      "time": "06:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "F",
+      "home": "TUN",
+      "away": "JPN",
+      "venue": "monterrey",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "bel-irn-0621",
+      "date": "2026-06-21",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "G",
+      "home": "BEL",
+      "away": "IRN",
+      "venue": "los-angeles",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "nzl-egy-0622",
+      "date": "2026-06-22",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "G",
+      "home": "NZL",
+      "away": "EGY",
+      "venue": "vancouver",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "esp-ksa-0621",
+      "date": "2026-06-21",
+      "time": "18:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "H",
+      "home": "ESP",
+      "away": "KSA",
+      "venue": "atlanta",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "uru-cpv-0622",
+      "date": "2026-06-22",
+      "time": "00:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "H",
+      "home": "URU",
+      "away": "CPV",
+      "venue": "miami",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "fra-irq-0622",
+      "date": "2026-06-22",
+      "time": "23:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "I",
+      "home": "FRA",
+      "away": "IRQ",
+      "venue": "philadelphia",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "nor-sen-0623",
+      "date": "2026-06-23",
+      "time": "02:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "I",
+      "home": "NOR",
+      "away": "SEN",
+      "venue": "new-york-new-jersey",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "arg-aut-0622",
+      "date": "2026-06-22",
+      "time": "19:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "J",
+      "home": "ARG",
+      "away": "AUT",
+      "venue": "dallas",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "jor-alg-0623",
+      "date": "2026-06-23",
+      "time": "05:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "J",
+      "home": "JOR",
+      "away": "ALG",
+      "venue": "san-francisco-bay-area",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "por-uzb-0623",
+      "date": "2026-06-23",
+      "time": "19:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "K",
+      "home": "POR",
+      "away": "UZB",
+      "venue": "houston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "col-cod-0624",
+      "date": "2026-06-24",
+      "time": "04:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "K",
+      "home": "COL",
+      "away": "COD",
+      "venue": "guadalajara",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "eng-gha-0623",
+      "date": "2026-06-23",
+      "time": "22:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "L",
+      "home": "ENG",
+      "away": "GHA",
+      "venue": "boston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "pan-cro-0624",
+      "date": "2026-06-24",
+      "time": "01:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "L",
+      "home": "PAN",
+      "away": "CRO",
+      "venue": "toronto",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "cze-mex-0625",
+      "date": "2026-06-25",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "A",
+      "home": "CZE",
+      "away": "MEX",
+      "venue": "mexico-city",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "rsa-kor-0625",
+      "date": "2026-06-25",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "A",
+      "home": "RSA",
+      "away": "KOR",
+      "venue": "monterrey",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "sui-can-0625",
+      "date": "2026-06-25",
+      "time": "03:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "B",
+      "home": "SUI",
+      "away": "CAN",
+      "venue": "vancouver",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "bih-qat-0624",
+      "date": "2026-06-24",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "B",
+      "home": "BIH",
+      "away": "QAT",
+      "venue": "seattle",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "sco-bra-0625",
+      "date": "2026-06-25",
+      "time": "00:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "C",
+      "home": "SCO",
+      "away": "BRA",
+      "venue": "miami",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "mar-hai-0625",
+      "date": "2026-06-25",
+      "time": "00:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "C",
+      "home": "MAR",
+      "away": "HAI",
+      "venue": "atlanta",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "tur-usa-0626",
+      "date": "2026-06-26",
+      "time": "04:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "D",
+      "home": "TUR",
+      "away": "USA",
+      "venue": "los-angeles",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "par-aus-0626",
+      "date": "2026-06-26",
+      "time": "04:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "D",
+      "home": "PAR",
+      "away": "AUS",
+      "venue": "san-francisco-bay-area",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "ecu-ger-0625",
+      "date": "2026-06-25",
+      "time": "22:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "E",
+      "home": "ECU",
+      "away": "GER",
+      "venue": "new-york-new-jersey",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "cuw-civ-0625",
+      "date": "2026-06-25",
+      "time": "22:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "E",
+      "home": "CUW",
+      "away": "CIV",
+      "venue": "philadelphia",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "jpn-swe-0626",
+      "date": "2026-06-26",
+      "time": "01:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "F",
+      "home": "JPN",
+      "away": "SWE",
+      "venue": "dallas",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "tun-ned-0626",
+      "date": "2026-06-26",
+      "time": "01:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "F",
+      "home": "TUN",
+      "away": "NED",
+      "venue": "kansas-city",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "egy-irn-0627",
+      "date": "2026-06-27",
+      "time": "05:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "G",
+      "home": "EGY",
+      "away": "IRN",
+      "venue": "seattle",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "nzl-bel-0627",
+      "date": "2026-06-27",
+      "time": "05:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "G",
+      "home": "NZL",
+      "away": "BEL",
+      "venue": "vancouver",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "cpv-ksa-0627",
+      "date": "2026-06-27",
+      "time": "02:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "H",
+      "home": "CPV",
+      "away": "KSA",
+      "venue": "houston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "uru-esp-0627",
+      "date": "2026-06-27",
+      "time": "02:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "H",
+      "home": "URU",
+      "away": "ESP",
+      "venue": "guadalajara",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "nor-fra-0626",
+      "date": "2026-06-26",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "I",
+      "home": "NOR",
+      "away": "FRA",
+      "venue": "boston",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "sen-irq-0626",
+      "date": "2026-06-26",
+      "time": "21:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "I",
+      "home": "SEN",
+      "away": "IRQ",
+      "venue": "toronto",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "alg-aut-0628",
+      "date": "2026-06-28",
+      "time": "04:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "J",
+      "home": "ALG",
+      "away": "AUT",
+      "venue": "kansas-city",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "jor-arg-0628",
+      "date": "2026-06-28",
+      "time": "04:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "J",
+      "home": "JOR",
+      "away": "ARG",
+      "venue": "dallas",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "col-por-0628",
+      "date": "2026-06-28",
+      "time": "01:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "K",
+      "home": "COL",
+      "away": "POR",
+      "venue": "miami",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "cod-uzb-0628",
+      "date": "2026-06-28",
+      "time": "01:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "K",
+      "home": "COD",
+      "away": "UZB",
+      "venue": "atlanta",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "pan-eng-0627",
+      "date": "2026-06-27",
+      "time": "23:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "L",
+      "home": "PAN",
+      "away": "ENG",
+      "venue": "new-york-new-jersey",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": "cro-gha-0627",
+      "date": "2026-06-27",
+      "time": "23:00",
+      "timeZone": "Europe/Berlin",
+      "stage": "group",
+      "group": "L",
+      "home": "CRO",
+      "away": "GHA",
+      "venue": "philadelphia",
+      "status": "scheduled",
+      "score": {
+        "home": null,
+        "away": null
+      }
+    }
+  ]
+}

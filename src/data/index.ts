@@ -1,0 +1,104 @@
+/**
+ * Spielplan-Datenschicht.
+ * Echte Daten liegen in `schedule.json`.
+ *
+ * Struktur: Teams (mit Gruppe) und Venues sind Lexika (per Kürzel/Key).
+ * Spiele referenzieren `home`/`away` (Team-Kürzel) und `venue` (Venue-Key).
+ * `date`/`time` sind bereits Europe/Berlin. Spielstände nur bei status "finished".
+ */
+import raw from './schedule.json';
+
+export type Team = { name: string; flag: string; group: string };
+export type Venue = {
+  city: string;
+  stadium: string;
+  fifaName?: string;
+  country?: string;
+  capacity?: number;
+};
+export type Match = {
+  id: string;
+  date: string; // YYYY-MM-DD (Berlin)
+  time: string; // HH:MM (Berlin)
+  timeZone?: string;
+  stage: string;
+  group: string;
+  home: string; // team code
+  away: string; // team code
+  venue: string; // venue key
+  status: 'scheduled' | 'finished';
+  score: { home: number | null; away: number | null };
+};
+type Schedule = {
+  tournament: string;
+  germanyCode: string;
+  today: string;
+  timeZone?: string;
+  teams: Record<string, Team>;
+  venues: Record<string, Venue>;
+  matches: Match[];
+};
+
+const data = raw as Schedule;
+
+const UNKNOWN_TEAM: Team = { name: '???', flag: '🏳️', group: '?' };
+const UNKNOWN_VENUE: Venue = { city: '???', stadium: '???' };
+
+export function team(code: string): Team {
+  return data.teams[code] ?? UNKNOWN_TEAM;
+}
+export function venue(key: string): Venue {
+  return data.venues[key] ?? UNKNOWN_VENUE;
+}
+
+const byTime = (a: Match, b: Match) => a.time.localeCompare(b.time);
+const byDateTime = (a: Match, b: Match) =>
+  `${a.date}T${a.time}`.localeCompare(`${b.date}T${b.time}`);
+
+function previousDay(iso: string): string {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() - 1);
+  return d.toISOString().slice(0, 10);
+}
+
+/** Demo-Bezugstag aus der JSON. Für „live" hier new Date().toISOString().slice(0,10) nutzen. */
+export const today = data.today;
+
+export const todayMatches: Match[] = data.matches.filter((m) => m.date === today).sort(byTime);
+
+export const yesterdayMatches: Match[] = data.matches
+  .filter((m) => m.date === previousDay(today))
+  .sort(byTime);
+
+/** Falls heute keine Spiele sind: der nächste Tag mit Spielen (ab heute). */
+export const nextMatchDay: { date: string; matches: Match[] } | null = (() => {
+  const dates = [...new Set(data.matches.filter((m) => m.date >= today).map((m) => m.date))].sort();
+  const d = dates[0];
+  if (!d) return null;
+  return { date: d, matches: data.matches.filter((m) => m.date === d).sort(byTime) };
+})();
+
+/** Nächstes (noch nicht gespieltes) Deutschland-Spiel. */
+export const germanyNextMatch: Match | undefined = data.matches
+  .filter((m) => (m.home === data.germanyCode || m.away === data.germanyCode) && m.status !== 'finished')
+  .sort(byDateTime)[0];
+
+/** Deutschlands nächster Gegner (für den Länder-Tipp). */
+export const germanyNextOpponent: Team | undefined = germanyNextMatch
+  ? team(germanyNextMatch.home === data.germanyCode ? germanyNextMatch.away : germanyNextMatch.home)
+  : undefined;
+
+/** Anstoß als echtes Datum (Berlin = CEST/+02:00 im Turniersommer). */
+export function kickoffDate(m: Match): Date {
+  return new Date(`${m.date}T${m.time}:00+02:00`);
+}
+
+const WEEKDAYS_DE = ['So.', 'Mo.', 'Di.', 'Mi.', 'Do.', 'Fr.', 'Sa.'];
+const MONTHS_DE = [
+  'Januar', 'Februar', 'März', 'April', 'Mai', 'Juni',
+  'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember',
+];
+export function formatGermanDate(iso: string): string {
+  const d = new Date(`${iso}T12:00:00Z`);
+  return `${WEEKDAYS_DE[d.getUTCDay()]} ${d.getUTCDate()}. ${MONTHS_DE[d.getUTCMonth()]}`;
+}
