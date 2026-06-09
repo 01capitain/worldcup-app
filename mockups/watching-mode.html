@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Cup Explorer — Watching Mode</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  .screen.watch{ background:#0e1a2e; padding-bottom:0; }
+  .wbar{ display:flex; align-items:center; justify-content:space-between; padding:8px 18px; color:#fff; }
+  .wbar .close{ font-size:22px; opacity:.8; }
+  .scoreband{
+    margin:4px 16px 14px; border-radius:20px; padding:14px 18px; color:#fff;
+    background:linear-gradient(135deg,#1466d6,#2e8bff);
+    display:flex; align-items:center; justify-content:space-between;
+    box-shadow:0 10px 26px rgba(20,102,214,.45);
+  }
+  .scoreband .side{ text-align:center; }
+  .scoreband .side .flag{ width:40px;height:40px;font-size:28px; margin:0 auto 4px; }
+  .scoreband .side b{ font-size:13px; }
+  .scoreband .mid{ text-align:center; }
+  .scoreband .mid .sc{ font-family:'Baloo 2'; font-size:34px; font-weight:800; line-height:1; }
+  .scoreband .mid .pill{ background:#ff6b5e; color:#fff; margin-top:4px; }
+
+  .teamtog{ display:flex; gap:8px; padding:0 16px 12px; }
+  .teamtog button{
+    flex:1; border:none; cursor:pointer; padding:11px; border-radius:14px;
+    font-family:'Baloo 2'; font-weight:700; font-size:15px; color:#fff;
+    background:rgba(255,255,255,.1);
+  }
+  .teamtog button.on{ background:#fff; color:#0e1a2e; }
+
+  .tracker{ padding:0 16px; }
+  .tracker .head{ display:flex; align-items:center; justify-content:space-between; color:#fff; margin-bottom:12px; }
+  .tracker .head h2{ font-size:20px; } .tracker .head .count{ font-family:'Baloo 2'; font-weight:800; font-size:18px; color:var(--gold); }
+  .numgrid{ display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .num{
+    aspect-ratio:1; border-radius:18px; border:2px solid rgba(255,255,255,.18);
+    background:rgba(255,255,255,.06); color:rgba(255,255,255,.5);
+    font-family:'Baloo 2'; font-weight:800; font-size:30px;
+    display:flex; align-items:center; justify-content:center; cursor:pointer;
+    position:relative; transition:transform .1s;
+  }
+  .num:active{ transform:scale(.92); }
+  .num.found{
+    background:linear-gradient(135deg,#2fbf6b,#1f9c54); color:#fff; border-color:#5fe39a;
+    box-shadow:0 8px 18px rgba(47,191,107,.4);
+  }
+  .num.found::after{ content:'✓'; position:absolute; top:5px; right:8px; font-size:13px; }
+
+  .wprogress{ margin:16px; }
+  .wprogress .bar{ height:14px; }
+  .wprogress .bar > span{ background:linear-gradient(90deg,var(--gold),var(--gold-deep)); }
+  .wprogress p{ color:#fff; font-size:13px; font-weight:700; margin-top:8px; text-align:center; opacity:.85; }
+
+  .toast{
+    margin:0 16px 18px; border-radius:18px; padding:14px 16px;
+    background:linear-gradient(135deg,#ffc83d,#f2a900); color:#3a2a00;
+    display:flex; align-items:center; gap:12px;
+  }
+  .toast .b{ font-size:34px; }
+  .toast b{ font-size:15px; display:block; } .toast span{ font-size:12.5px; font-weight:700; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div>
+  <div class="phone">
+    <div class="screen watch">
+
+      <div class="statusbar" style="color:#fff;"><span>9:41</span><span class="dots">📶 🔋</span></div>
+      <div class="wbar">
+        <span class="close">✕ Close</span>
+        <span class="pill live">LIVE · 2nd half</span>
+      </div>
+
+      <!-- Score band -->
+      <div class="scoreband">
+        <div class="side"><div class="flag">🇩🇪</div><b>Germany</b></div>
+        <div class="mid"><div class="sc">1 — 0</div><div class="pill">67'</div></div>
+        <div class="side"><div class="flag">🇲🇽</div><b>Mexico</b></div>
+      </div>
+
+      <!-- Team toggle -->
+      <div class="teamtog">
+        <button class="on">🇩🇪 Germany</button>
+        <button>🇲🇽 Mexico</button>
+      </div>
+
+      <!-- Number tracker -->
+      <div class="tracker">
+        <div class="head">
+          <h2>Spot the players!</h2>
+          <span class="count">8 / 11</span>
+        </div>
+        <div class="numgrid">
+          <div class="num found">1</div>
+          <div class="num found">2</div>
+          <div class="num">3</div>
+          <div class="num found">4</div>
+          <div class="num found">5</div>
+          <div class="num">6</div>
+          <div class="num found">7</div>
+          <div class="num found">8</div>
+          <div class="num found">9</div>
+          <div class="num">10</div>
+          <div class="num found">11</div>
+          <div class="num" style="visibility:hidden;"></div>
+        </div>
+      </div>
+
+      <!-- Progress -->
+      <div class="wprogress">
+        <div class="progress bar"><span style="width:72%;"></span></div>
+        <p>3 more numbers to unlock the badge!</p>
+      </div>
+
+      <!-- Achievement toast -->
+      <div class="toast">
+        <span class="b">🏆</span>
+        <div><b>Almost there — Squad Spotter!</b><span>Find all 11 Germany numbers to earn it.</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="caption">
+    <span class="tag">SCREEN 2b / 5 · Watching Mode</span>
+    <h3>Watching Mode</h3>
+    <p>A focused dark second screen for live games. Huge number buttons tap to "found", progress fills toward a badge — minimal navigation, made for a kid watching the TV.</p>
+  </div>
+  </div>
+</div>
+</body>
+</html>

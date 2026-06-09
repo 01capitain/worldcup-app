@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Cup Explorer — World Map</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  .screen.map{ background:linear-gradient(180deg,#bfe3ff,#dff0ff 40%,#f4f7fc); padding-bottom:96px; }
+  .map-top{ padding:6px 18px 0; }
+  .map-top h1{ font-size:26px; } .map-top p{ font-size:13px; color:var(--ink-soft); font-weight:700; }
+
+  /* Stylised ocean canvas with continent blobs */
+  .globe{
+    margin:14px 14px 0; height:300px; border-radius:24px; position:relative; overflow:hidden;
+    background:linear-gradient(160deg,#7ec8ff,#4aa8ff); border:1px solid #bfe0ff;
+    box-shadow:var(--shadow-sm);
+  }
+  .globe .wave{ position:absolute; inset:0; opacity:.25;
+    background:radial-gradient(120px 120px at 30% 80%, #fff, transparent 60%),
+               radial-gradient(160px 160px at 80% 20%, #fff, transparent 60%); }
+  /* continent shapes */
+  .cont{ position:absolute; background:#cfe6c9; border-radius:46% 54% 50% 50%/55% 50% 50% 45%; }
+  .c-na{ width:96px;height:110px; left:18px; top:34px; border-radius:50% 50% 46% 54%/60% 55% 45% 40%; }
+  .c-sa{ width:64px;height:96px; left:78px; top:150px; border-radius:50% 50% 50% 50%/45% 45% 60% 55%; }
+  .c-eu{ width:64px;height:54px; left:176px; top:40px; }
+  .c-af{ width:78px;height:108px; left:178px; top:104px; border-radius:50% 50% 50% 50%/40% 45% 60% 55%; }
+  .c-as{ width:118px;height:92px; left:248px; top:42px; }
+  .c-oc{ width:64px;height:52px; left:300px; top:182px; }
+
+  /* country stickers */
+  .ct{ position:absolute; width:30px;height:30px; border-radius:50%; transform:translate(-50%,-50%);
+    display:flex;align-items:center;justify-content:center; font-size:15px; cursor:pointer;
+    box-shadow:0 3px 7px rgba(0,0,0,.25); border:2.5px solid #fff; transition:transform .12s; }
+  .ct:active{ transform:translate(-50%,-50%) scale(.85); }
+  .ct.unknown{ background:var(--state-unknown); color:#fff; }
+  .ct.discovered{ background:var(--state-discovered); }
+  .ct.explored{ background:var(--state-explored); }
+  .ct.completed{ background:var(--state-completed); box-shadow:0 0 0 4px rgba(255,200,61,.35),0 3px 7px rgba(0,0,0,.25); }
+  .ct .ring{ position:absolute; }
+
+  /* selected popup */
+  .pop{ position:absolute; left:50%; bottom:14px; transform:translateX(-50%);
+    background:#fff; border-radius:16px; padding:9px 14px; display:flex; align-items:center; gap:10px;
+    box-shadow:var(--shadow); }
+  .pop .flag{ width:30px;height:30px;font-size:20px; }
+  .pop b{ font-size:14px; } .pop span{ font-size:11px; color:var(--ink-soft); font-weight:800; display:block; }
+  .pop .go{ margin-left:6px; background:var(--sky); color:#fff; border-radius:10px; padding:6px 10px; font-size:12px; font-weight:800; font-family:'Baloo 2'; }
+
+  /* legend */
+  .legend{ display:flex; gap:8px; padding:14px 16px 4px; flex-wrap:wrap; }
+  .legend .l{ display:flex; align-items:center; gap:6px; font-size:11.5px; font-weight:800; color:var(--ink-soft); }
+  .legend .l i{ width:14px;height:14px;border-radius:50%; display:inline-block; border:2px solid #fff; box-shadow:0 1px 3px rgba(0,0,0,.2); }
+
+  /* progress summary */
+  .stats{ display:grid; grid-template-columns:repeat(2,1fr); gap:12px; padding:8px 16px 0; }
+  .stat{ padding:14px; display:flex; align-items:center; gap:12px; }
+  .stat .ic{ width:44px;height:44px;border-radius:13px; display:flex;align-items:center;justify-content:center; font-size:22px; }
+  .stat b{ font-family:'Baloo 2'; font-size:24px; line-height:1; display:block; }
+  .stat span{ font-size:11.5px; color:var(--ink-soft); font-weight:800; }
+  .stat.d .ic{ background:#e2eeff; } .stat.e .ic{ background:#e3f7ec; }
+  .stat.c .ic{ background:#fff2cf; } .stat.b .ic{ background:#efeaff; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div>
+  <div class="phone">
+    <div class="screen map">
+
+      <div class="statusbar"><span>9:41</span><span class="dots">📶 🔋</span></div>
+      <div class="map-top">
+        <h1>My World 🗺️</h1>
+        <p>Tap a country to open its passport</p>
+      </div>
+
+      <!-- Map -->
+      <div class="globe">
+        <div class="wave"></div>
+        <div class="cont c-na"></div><div class="cont c-sa"></div><div class="cont c-eu"></div>
+        <div class="cont c-af"></div><div class="cont c-as"></div><div class="cont c-oc"></div>
+
+        <!-- stickers (left=continent, state by color) -->
+        <div class="ct completed" style="left:48px; top:78px;">🇩🇪</div>
+        <div class="ct explored"  style="left:60px; top:110px;">🇲🇽</div>
+        <div class="ct discovered" style="left:38px; top:130px;">🇺🇸</div>
+        <div class="ct discovered" style="left:108px; top:200px;">🇧🇷</div>
+        <div class="ct unknown"   style="left:96px; top:236px;">?</div>
+        <div class="ct explored"  style="left:196px; top:60px;">🇫🇷</div>
+        <div class="ct discovered" style="left:214px; top:140px;">🇳🇬</div>
+        <div class="ct unknown"   style="left:200px; top:190px;">?</div>
+        <div class="ct completed" style="left:300px; top:70px;">🇯🇵</div>
+        <div class="ct discovered" style="left:262px; top:96px;">🇰🇷</div>
+        <div class="ct unknown"   style="left:330px; top:200px;">?</div>
+
+        <!-- selected popup -->
+        <div class="pop">
+          <span class="flag">🇩🇪</span>
+          <div><b>Germany</b><span>🥇 Completed</span></div>
+          <span class="go">Open ›</span>
+        </div>
+      </div>
+
+      <!-- Legend -->
+      <div class="legend">
+        <span class="l"><i style="background:var(--state-unknown)"></i>Unknown</span>
+        <span class="l"><i style="background:var(--state-discovered)"></i>Discovered</span>
+        <span class="l"><i style="background:var(--state-explored)"></i>Explored</span>
+        <span class="l"><i style="background:var(--state-completed)"></i>Completed</span>
+      </div>
+
+      <!-- Progress summary -->
+      <div class="pad"><div class="section-title"><h2>Your Progress</h2><span class="pill">Level 4 Explorer</span></div></div>
+      <div class="stats">
+        <div class="card stat d"><div class="ic">🔵</div><div><b>9</b><span>Discovered</span></div></div>
+        <div class="card stat e"><div class="ic">🟢</div><div><b>4</b><span>Explored</span></div></div>
+        <div class="card stat c"><div class="ic">🥇</div><div><b>2</b><span>Completed</span></div></div>
+        <div class="card stat b"><div class="ic">🏅</div><div><b>6</b><span>Badges</span></div></div>
+      </div>
+
+      <div style="height:18px;"></div>
+    </div>
+
+    <nav class="tabbar">
+      <a href="home.html"><span class="ic">🏠</span>Home</a>
+      <a href="match-center.html"><span class="ic">⚽</span>Matches</a>
+      <a href="country-explorer.html"><span class="ic">🛂</span>Passport</a>
+      <a class="active" href="world-map.html"><span class="ic">🗺️</span>Map</a>
+    </nav>
+  </div>
+
+  <div class="caption">
+    <span class="tag">SCREEN 4 / 5</span>
+    <h3>World Map</h3>
+    <p>The collection album. A playful stylised globe with country stickers that change colour as they're discovered, explored and completed — progress at a glance.</p>
+  </div>
+  </div>
+</div>
+</body>
+</html>

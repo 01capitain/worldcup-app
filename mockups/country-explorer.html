@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Cup Explorer — Country Explorer</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  .screen.passport{ background:#f1ecdf; } /* warm paper tone */
+  .pp-head{
+    background:linear-gradient(135deg,#2fbf6b,#1f9c54); color:#fff;
+    padding:18px 20px 24px; border-radius:0 0 28px 28px; position:relative; overflow:hidden;
+  }
+  .pp-head::before{ content:'PASSPORT'; position:absolute; right:14px; top:40px;
+    font-family:'Baloo 2'; font-weight:800; font-size:40px; color:rgba(255,255,255,.12);
+    transform:rotate(8deg); letter-spacing:2px; }
+  .pp-head .nav{ display:flex; justify-content:space-between; align-items:center; }
+  .pp-head .id{ display:flex; align-items:center; gap:14px; margin-top:14px; }
+  .pp-head .id .flag{ width:64px;height:64px;font-size:44px; border:3px solid rgba(255,255,255,.6); }
+  .pp-head .id h1{ font-size:26px; } .pp-head .id .sub{ font-size:13px; opacity:.92; font-weight:700; }
+  .levelbar{ margin-top:14px; }
+  .levelbar .row{ display:flex; justify-content:space-between; font-size:12px; font-weight:800; margin-bottom:6px; }
+  .levelbar .progress{ background:rgba(255,255,255,.25); }
+  .levelbar .progress > span{ background:#fff; }
+
+  .sect{ margin:16px 16px 0; padding:16px; }
+  .sect h3{ font-size:16px; margin-bottom:12px; display:flex; align-items:center; gap:8px; }
+  .factgrid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .factgrid .f{ background:var(--paper); border-radius:14px; padding:10px 12px; }
+  .factgrid .f span{ font-size:11px; color:var(--ink-soft); font-weight:800; text-transform:uppercase; }
+  .factgrid .f b{ display:block; font-size:15px; margin-top:2px; }
+
+  .map-box{ height:130px; border-radius:14px; background:
+    linear-gradient(135deg,#dff0ff,#bfe0ff);
+    display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; }
+  .map-box .pin{ font-size:34px; filter:drop-shadow(0 4px 6px rgba(0,0,0,.2)); }
+  .map-box .nb{ position:absolute; font-size:11px; font-weight:800; color:#4a6b9a; }
+
+  .foot .player{ display:flex; align-items:center; gap:12px; background:var(--paper); border-radius:14px; padding:11px; margin-bottom:10px; }
+  .foot .player .av{ width:44px;height:44px;border-radius:12px; background:#16233a; display:flex;align-items:center;justify-content:center; font-size:24px; }
+  .foot .player b{ font-size:14px; display:block; } .foot .player span{ font-size:12px; color:var(--ink-soft); }
+  .foot .tagrow{ display:flex; gap:8px; flex-wrap:wrap; }
+
+  .checklist .item{ display:flex; align-items:center; gap:12px; padding:11px 0; border-bottom:1px solid var(--line); }
+  .checklist .item:last-child{ border:0; }
+  .checklist .box{ width:26px;height:26px;border-radius:8px; display:flex;align-items:center;justify-content:center; font-size:15px; flex:none; }
+  .checklist .box.on{ background:var(--grass); color:#fff; } .checklist .box.off{ background:#e7edf6; }
+  .checklist .item b{ font-size:14px; } .checklist .item.off b{ color:var(--ink-soft); }
+
+  .badge-card{
+    margin:16px; border-radius:22px; padding:22px; text-align:center; color:#3a2a00;
+    background:linear-gradient(135deg,#fff3cf,#ffe39a); border:2px dashed #e3b94a;
+  }
+  .badge-card .seal{ font-size:64px; filter:drop-shadow(0 6px 10px rgba(0,0,0,.15)); }
+  .badge-card h3{ font-size:20px; margin:6px 0 2px; }
+  .badge-card p{ font-size:13px; font-weight:700; color:#8a6a16; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div>
+  <div class="phone">
+    <div class="screen passport">
+
+      <!-- Header -->
+      <div class="pp-head">
+        <div class="statusbar" style="padding:0; color:#fff;"><span>9:41</span><span class="dots">📶 🔋</span></div>
+        <div class="nav" style="margin-top:8px;"><span style="font-size:18px;">‹ Back</span><span class="pill" style="background:rgba(255,255,255,.2);color:#fff;">🟢 Explored</span></div>
+        <div class="id">
+          <div class="flag">🇲🇽</div>
+          <div><h1>Mexico</h1><div class="sub">North America · El Tri</div></div>
+        </div>
+        <div class="levelbar">
+          <div class="row"><span>Passport progress</span><span>3 / 5 stamps</span></div>
+          <div class="progress"><span style="width:60%;"></span></div>
+        </div>
+      </div>
+
+      <!-- Facts -->
+      <div class="card sect">
+        <h3>📖 Country Facts</h3>
+        <div class="factgrid">
+          <div class="f"><span>Capital</span><b>Mexico City</b></div>
+          <div class="f"><span>Population</span><b>130 M</b></div>
+          <div class="f"><span>Language</span><b>Spanish</b></div>
+          <div class="f"><span>Continent</span><b>N. America</b></div>
+          <div class="f"><span>Currency</span><b>Peso 💰</b></div>
+          <div class="f"><span>Famous for</span><b>Tacos 🌮</b></div>
+        </div>
+      </div>
+
+      <!-- Geography -->
+      <div class="card sect">
+        <h3>🗺️ Geography</h3>
+        <div class="map-box">
+          <span class="nb" style="top:18px; left:24px;">🇺🇸 USA</span>
+          <span class="nb" style="bottom:16px; right:30px;">🇬🇹 Guatemala</span>
+          <span class="pin">📍</span>
+        </div>
+      </div>
+
+      <!-- Football -->
+      <div class="card sect foot">
+        <h3>⚽ Football</h3>
+        <div class="player">
+          <div class="av">🧑🏽</div>
+          <div><b>Hugo Sánchez</b><span>Legendary striker · bicycle kicks!</span></div>
+        </div>
+        <div class="tagrow">
+          <span class="pill">🏆 Best: Quarter-finals</span>
+          <span class="pill">🟢 Nickname: El Tri</span>
+          <span class="pill">📅 17 World Cups</span>
+        </div>
+      </div>
+
+      <!-- Checklist -->
+      <div class="card sect checklist">
+        <h3>✅ Progress Checklist</h3>
+        <div class="item"><div class="box on">✓</div><b>Read country facts</b></div>
+        <div class="item"><div class="box on">✓</div><b>Found on the world map</b></div>
+        <div class="item"><div class="box on">✓</div><b>Watched a match</b></div>
+        <div class="item off"><div class="box off"></div><b>Completed all missions</b></div>
+        <div class="item off"><div class="box off"></div><b>Found all 11 shirt numbers</b></div>
+      </div>
+
+      <!-- Passport badge -->
+      <div class="badge-card">
+        <div class="seal">🏅</div>
+        <h3>Mexico Explorer</h3>
+        <p>Finish 2 more stamps to earn this badge!</p>
+      </div>
+
+      <div style="height:18px;"></div>
+    </div>
+
+    <nav class="tabbar">
+      <a href="home.html"><span class="ic">🏠</span>Home</a>
+      <a href="match-center.html"><span class="ic">⚽</span>Matches</a>
+      <a class="active" href="country-explorer.html"><span class="ic">🛂</span>Passport</a>
+      <a href="world-map.html"><span class="ic">🗺️</span>Map</a>
+    </nav>
+  </div>
+
+  <div class="caption">
+    <span class="tag">SCREEN 3 / 5</span>
+    <h3>Country Explorer</h3>
+    <p>A collectible passport page per country. Warm paper tone, stamps and a checklist drive completion, ending in a shiny earnable badge.</p>
+  </div>
+  </div>
+</div>
+</body>
+</html>

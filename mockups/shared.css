@@ -1,0 +1,186 @@
+/* =========================================================
+   World Cup Explorer — shared design language
+   Aesthetic: travel passport + sticker album + football
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+  /* Brand palette — soft pastels so the gold badges stay the loudest thing on screen */
+  --sky:        #7ea7da;   /* dusty pastel blue   */
+  --sky-deep:   #5d88c2;
+  --sky-tint:   #e9f1fb;
+  --grass:      #87c9a4;   /* soft sage green     */
+  --grass-deep: #63ad84;
+  --grass-tint: #e7f5ee;
+  --coral:      #efa59b;   /* muted blush coral   */
+  --coral-tint: #fceae6;
+  --grape:      #b0a6e6;   /* soft lavender       */
+  --grape-tint: #eee9fb;
+
+  /* Reward gold — kept rich & saturated on purpose: this is the prize colour */
+  --gold:       #ffc83d;
+  --gold-deep:  #f2a900;
+  --gold-tint:  #fff4d6;
+
+  /* Discovery states (World Map) — muted until Completed (gold) earns the spotlight */
+  --state-unknown:    #d2dae6;
+  --state-discovered: #7ea7da;
+  --state-explored:   #87c9a4;
+  --state-completed:  #ffc83d;
+
+  /* Neutrals */
+  --ink:      #2a3850;
+  --ink-soft: #74849c;
+  --paper:    #f6f8fc;
+  --card:     #ffffff;
+  --line:     #eaeff6;
+
+  --radius:    22px;
+  --radius-sm: 14px;
+  --shadow:    0 10px 30px rgba(22, 35, 58, .10);
+  --shadow-sm: 0 4px 14px rgba(22, 35, 58, .08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Nunito', system-ui, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .display { font-family: 'Baloo 2', system-ui, sans-serif; }
+
+/* ---------- Phone frame for showcase ---------- */
+.stage {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 20% -10%, #eaf2fb 0%, transparent 60%),
+    radial-gradient(1000px 600px at 110% 10%, #fbf3df 0%, transparent 55%),
+    #eef2f8;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 48px 24px 80px;
+}
+
+.phone {
+  width: 390px;
+  height: 844px;
+  background: var(--paper);
+  border-radius: 46px;
+  border: 12px solid #0e1a2e;
+  box-shadow: 0 40px 80px rgba(14, 26, 46, .35), inset 0 0 0 2px #2a3a55;
+  overflow: hidden;
+  position: relative;
+}
+
+.phone::before { /* notch */
+  content: '';
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 150px; height: 26px;
+  background: #0e1a2e;
+  border-radius: 0 0 18px 18px;
+  z-index: 50;
+}
+
+.screen {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  padding-bottom: 96px; /* room for tab bar */
+}
+.screen::-webkit-scrollbar { width: 0; }
+
+/* ---------- Status bar ---------- */
+.statusbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 14px 26px 4px;
+  font-size: 13px; font-weight: 800; color: var(--ink);
+}
+.statusbar .dots { letter-spacing: 2px; }
+
+/* ---------- Generic building blocks ---------- */
+.pad { padding: 0 18px; }
+
+.eyebrow {
+  font-size: 12px; font-weight: 800; letter-spacing: 1.5px;
+  text-transform: uppercase; color: var(--ink-soft);
+}
+
+.section-title {
+  display: flex; align-items: center; justify-content: space-between;
+  margin: 22px 4px 12px;
+}
+.section-title h2 { font-size: 20px; font-weight: 800; }
+.section-title a { font-size: 13px; font-weight: 800; color: var(--sky); text-decoration: none; }
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--line);
+}
+
+.flag {
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 8px; overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,.18);
+  font-size: 22px; line-height: 1;
+  background: #fff;
+}
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  border: none; cursor: pointer;
+  font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 17px;
+  color: #fff; background: var(--sky);
+  padding: 15px 22px; border-radius: 16px; width: 100%;
+  box-shadow: 0 8px 18px rgba(94,136,194,.30);
+}
+.btn.gold  { background: var(--gold-deep); box-shadow: 0 8px 20px rgba(242,169,0,.40); color:#4a3500; }
+.btn.grass { background: var(--grass-deep); box-shadow: 0 8px 18px rgba(99,173,132,.30); }
+.btn.ghost { background: #fff; color: var(--sky); box-shadow: var(--shadow-sm); border: 1px solid var(--line); }
+
+.pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12px; font-weight: 800;
+  padding: 6px 11px; border-radius: 999px;
+  background: var(--sky-tint); color: var(--ink-soft);
+}
+
+.progress { height: 10px; border-radius: 999px; background: #e9eef6; overflow: hidden; }
+.progress > span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--grass), var(--grass-deep)); }
+
+/* ---------- Bottom tab bar ---------- */
+.tabbar {
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 40;
+  display: flex; justify-content: space-around; align-items: center;
+  padding: 10px 8px 22px;
+  background: rgba(255,255,255,.92);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--line);
+}
+.tabbar a {
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  font-size: 10px; font-weight: 800; color: var(--ink-soft); text-decoration: none;
+}
+.tabbar a .ic { font-size: 22px; filter: grayscale(.2) opacity(.65); }
+.tabbar a.active { color: var(--sky); }
+.tabbar a.active .ic { filter: none; }
+
+/* ---------- Showcase chrome (outside phone) ---------- */
+.caption {
+  width: 390px; text-align: center; margin-top: 18px;
+}
+.caption h3 { font-size: 22px; color: #0e1a2e; }
+.caption p  { font-size: 14px; color: #46587a; margin-top: 4px; line-height: 1.5; }
+.caption .tag {
+  display:inline-block; margin-top:10px; padding:5px 12px; border-radius:999px;
+  background:#0e1a2e; color:#fff; font-size:11px; font-weight:800; letter-spacing:1px;
+}

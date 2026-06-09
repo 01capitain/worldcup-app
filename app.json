@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "wc-tmp",
-    "slug": "wc-tmp",
+    "name": "WM-Entdecker",
+    "slug": "worldcup-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "wctmp",
-    "userInterfaceStyle": "automatic",
+    "scheme": "wmentdecker",
+    "userInterfaceStyle": "light",
     "ios": {
       "icon": "./assets/expo.icon"
     },

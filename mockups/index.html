@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Cup Explorer — Mockups</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  body{ background:#0e1a2e; }
+  .wrap{ max-width:1080px; margin:0 auto; padding:56px 24px 80px; }
+  .lead{ text-align:center; color:#fff; margin-bottom:40px; }
+  .lead .kicker{ color:var(--gold); font-weight:800; letter-spacing:2px; text-transform:uppercase; font-size:13px; }
+  .lead h1{ font-size:44px; margin:6px 0 10px; }
+  .lead p{ color:#9fb2d4; font-size:16px; max-width:560px; margin:0 auto; line-height:1.6; }
+  .palette{ display:flex; gap:8px; justify-content:center; margin-top:20px; }
+  .palette i{ width:30px;height:30px;border-radius:9px; display:block; box-shadow:0 3px 8px rgba(0,0,0,.3); }
+
+  .grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px; }
+  .tile{
+    display:block; text-decoration:none; color:#fff; border-radius:22px; overflow:hidden;
+    background:#16233a; border:1px solid #28395a; transition:transform .15s, box-shadow .15s;
+  }
+  .tile:hover{ transform:translateY(-4px); box-shadow:0 18px 40px rgba(0,0,0,.4); }
+  .tile .vis{ height:160px; display:flex; align-items:center; justify-content:center; font-size:64px; position:relative; }
+  .tile .vis .n{ position:absolute; top:12px; left:14px; font-family:'Baloo 2'; font-weight:800; font-size:13px;
+    background:rgba(0,0,0,.3); padding:4px 10px; border-radius:999px; }
+  .tile .body{ padding:16px 18px 20px; }
+  .tile .body h3{ font-size:21px; } .tile .body p{ color:#9fb2d4; font-size:13.5px; margin-top:5px; line-height:1.5; }
+  .v1{ background:linear-gradient(135deg,#1466d6,#2e8bff); }
+  .v2{ background:linear-gradient(135deg,#16233a,#243a5e); }
+  .v3{ background:linear-gradient(135deg,#7a5cff,#9b7bff); }
+  .v4{ background:linear-gradient(135deg,#2fbf6b,#1f9c54); }
+  .v5{ background:linear-gradient(135deg,#7ec8ff,#4aa8ff); }
+  .foot{ text-align:center; color:#5c6f92; font-size:13px; margin-top:46px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="lead">
+      <div class="kicker">⚽ Product Mockups · v0</div>
+      <h1>World Cup Explorer</h1>
+      <p>Five clickable HTML mockups exploring a passport + sticker-album direction for a 9-year-old football fan. Tap a screen to open it full size, then we refine.</p>
+      <div class="palette">
+        <i style="background:#2e8bff"></i><i style="background:#2fbf6b"></i>
+        <i style="background:#ffc83d"></i><i style="background:#ff6b5e"></i><i style="background:#7a5cff"></i>
+      </div>
+    </div>
+
+    <div class="grid">
+      <a class="tile" href="home.html">
+        <div class="vis v1"><span class="n">01</span>🏠⚽</div>
+        <div class="body"><h3>Home</h3><p>Germany hero banner with live countdown, today's matches, country spotlight.</p></div>
+      </a>
+      <a class="tile" href="match-center.html">
+        <div class="vis v2"><span class="n">02</span>🎯</div>
+        <div class="body"><h3>Match Center</h3><p>Opponent preview, learning missions, and the door into Watching Mode.</p></div>
+      </a>
+      <a class="tile" href="watching-mode.html">
+        <div class="vis v3"><span class="n">02b</span>👀🔢</div>
+        <div class="body"><h3>Watching Mode</h3><p>Live second screen — tap shirt numbers as you spot players to earn a badge.</p></div>
+      </a>
+      <a class="tile" href="country-explorer.html">
+        <div class="vis v4"><span class="n">03</span>🛂</div>
+        <div class="body"><h3>Country Explorer</h3><p>A collectible passport page: facts, geography, football, stamps & a badge.</p></div>
+      </a>
+      <a class="tile" href="world-map.html">
+        <div class="vis v5"><span class="n">04</span>🗺️</div>
+        <div class="body"><h3>World Map</h3><p>The collection album — stickers change colour by discovery state.</p></div>
+      </a>
+    </div>
+
+    <p class="foot">Built as static HTML · open any file directly in a browser · designed for a 390×844 phone frame</p>
+  </div>
+</body>
+</html>
